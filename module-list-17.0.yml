@@ -3,258 +3,306 @@ akretion:
   - account_move_csv_import
   odoo-import-helper:
   - account_import_helper
+  odoo-usability:
+  - account_bank_journal_balance
 forgeflow:
   stock-rma:
-  - rma_repair
-  - rma_account
-  - rma_repair_refurbish
-  - rma_filter_lot
-  - rma_sale_force_invoiced
   - rma_purchase
-  - rma
   - rma_reason_code
   - rma_sale
+  - rma_repair
+  - rma
+  - rma_sale_force_invoiced
+  - rma_filter_lot
+  - rma_repair_refurbish
+  - rma_account
 oca:
   account-analytic:
   - sale_analytic_tag
-  - pos_analytic_by_config
-  - account_analytic_account_tag
-  - purchase_stock_analytic
-  - account_analytic_distribution_manual
   - account_move_update_analytic
-  - purchase_analytic_tag
-  - account_analytic_parent
-  - account_analytic_distribution_manual_date
-  - stock_picking_analytic
-  - purchase_analytic
-  - analytic_base_department
-  - account_analytic_organization
-  - account_analytic_sequence
-  - account_analytic_spread_by_tag
-  - mrp_stock_analytic
-  - stock_analytic
-  - stock_landed_costs_analytic
-  - analytic_partner
-  - account_analytic_document_date
   - account_analytic_required
+  - analytic_base_department
+  - account_analytic_distribution_manual
+  - analytic_partner
+  - purchase_stock_analytic
+  - account_analytic_parent
   - account_analytic_distribution_widget_rebalance
   - account_analytic_tag
-  - purchase_request_analytic
   - stock_analytic_rule
+  - account_analytic_sequence
+  - stock_landed_costs_analytic
+  - account_analytic_distribution_manual_date
+  - mrp_stock_analytic
+  - stock_analytic
+  - purchase_analytic
+  - account_analytic_document_date
   - product_analytic
+  - purchase_request_analytic
   - hr_timesheet_analytic_tag
+  - account_analytic_account_tag
+  - account_analytic_spread_by_tag
+  - pos_analytic_by_config
+  - account_analytic_line_name_text
+  - account_analytic_organization
+  - purchase_analytic_tag
   - account_analytic_distribution_model_recalculate
+  - stock_picking_analytic
   account-budgeting:
   - account_budget_oca
   account-closing:
-  - account_cutoff_picking
-  - account_cutoff_base
-  - account_invoice_start_end_dates
-  - account_cutoff_accrual_subscription
+  - account_move_cutoff
   - account_cutoff_start_end_dates
+  - account_cutoff_base
+  - account_cutoff_accrual_subscription
+  - account_invoice_start_end_dates
+  - account_cutoff_picking
   account-consolidation: []
   account-financial-reporting:
-  - account_purchase_stock_report_non_billed
-  - account_move_line_report_xls
   - account_financial_report
+  - account_sale_stock_report_non_billed
   - mis_template_financial_report
+  - account_purchase_stock_report_non_billed
+  - account_move_line_cumulated_balance
+  - account_move_line_report_xls
   - account_tax_balance
   - mis_builder_cash_flow
-  - account_sale_stock_report_non_billed
   - partner_statement
   account-financial-tools:
-  - account_move_line_tax_editable
-  - account_lock_date_update
-  - account_loan
-  - account_asset_management
-  - account_lock_to_date
-  - account_asset_management_stock_lot
-  - account_chart_update
-  - account_spread_cost_revenue
-  - account_sequence_option
-  - purchase_unreconciled
   - account_move_print
-  - account_move_budget
-  - account_journal_restrict_mode
-  - account_netting
-  - account_partner_required
-  - account_fiscal_year
-  - account_check_deposit
-  - account_move_name_sequence
-  - account_journal_lock_date
-  - account_move_template
+  - account_asset_management
   - account_usability
   - account_move_post_date_user
   - account_move_line_purchase_info
-  - account_move_line_sale_info
-  - account_account_tag_code
   - account_tax_repartition_line_tax_group_account
-  - account_asset_force_account
-  - mail_template_substitute_account_move
+  - account_fiscal_month
+  - account_move_name_sequence
+  - account_check_deposit
+  - account_spread_cost_revenue
+  - account_bank_statement_chatter
+  - account_spread_cost_revenue_enhanced
   - account_chart_update_l10n_eu_oss
+  - account_chart_update
+  - account_asset_management_stock_lot
+  - account_journal_lock_date
+  - mail_template_substitute_account_move
+  - account_loan
+  - account_move_budget
+  - account_sequence_option
+  - account_asset_force_account
+  - account_account_tag_code
+  - account_lock_to_date
+  - account_journal_restrict_mode
+  - account_fiscal_year
+  - account_partner_required
+  - account_netting
+  - account_move_line_tax_editable
+  - account_move_template
+  - purchase_unreconciled
+  - account_move_line_sale_info
+  - account_payroll_sheet_import
+  - account_lock_date_update
   account-fiscal-rule:
-  - account_avatax_oca
-  - account_ecotax_sale
   - account_avatax_sale_oca
-  - account_ecotax
-  - account_fiscal_position_partner_type
-  - l10n_eu_oss_oca
+  - account_ecotax_tax
+  - account_ecotax_sale
   - account_avatax_website_sale
+  - account_ecotax
+  - l10n_eu_oss_oca
+  - account_avatax_oca
+  - account_fiscal_position_partner_type
   - account_fiscal_position_autodetect_optional_vies
   account-invoice-reporting:
-  - account_comment_template
-  - partner_time_to_pay
-  - account_invoice_report_grouped_by_picking
+  - account_invoice_line_sale_line_position
+  - account_invoice_report_printed_flag
   - account_invoice_line_report
   - account_invoice_production_lot
+  - account_invoice_report_grouped_by_picking
   - account_invoice_bank_details
+  - partner_time_to_pay
+  - account_comment_template
   account-invoicing:
-  - account_invoice_section_sale_order
-  - account_move_tier_validation
-  - sale_order_invoicing_grouping_criteria
-  - account_invoice_transmit_method
-  - purchase_stock_picking_return_invoicing
-  - sale_order_whole_delivered_invoiceability
-  - account_invoice_refund_link
-  - portal_account_personal_data_only
-  - sale_invoicing_date_selection
-  - account_invoice_block_payment
-  - stock_account_move_reset_to_draft
-  - stock_picking_invoicing
-  - account_invoice_crm_tag
-  - sale_timesheet_invoice_description
-  - account_invoice_supplier_ref_unique
-  - account_move_tag
-  - account_invoice_fixed_discount
-  - stock_picking_return_refund_option
-  - account_invoice_auto_send_by_email
-  - account_global_discount
-  - account_invoice_show_currency_rate
-  - account_invoice_warn_message
-  - account_move_cancel_confirm
-  - account_manual_currency
-  - account_invoice_pricelist
-  - partner_invoicing_mode
-  - product_form_account_move_line_link
-  - sale_order_type_whole_delivered_invoiceability
-  - account_invoice_customer_no_autofollow
-  - account_invoice_blocking
-  - account_invoice_supplierinfo_update
-  - account_invoice_discount_display_amount
   - account_invoice_subscription_per_contact
   - sale_order_invoicing_qty_percentage
-  - account_invoice_date_due
+  - account_invoice_customer_no_autofollow
+  - account_move_tier_validation
+  - account_invoice_supplier_ref_unique
+  - purchase_stock_picking_return_invoicing
+  - sale_order_whole_delivered_invoiceability
+  - product_average_price_invoice
+  - account_invoice_pricelist
+  - account_invoice_fixed_discount
+  - sale_invoicing_date_selection
+  - sale_timesheet_invoice_description
+  - account_invoice_section_sale_order
+  - account_mail_autosubscribe
+  - account_move_cancel_confirm
+  - account_manual_currency
+  - account_invoice_warn_message
+  - account_invoice_crm_tag
+  - account_move_tag
+  - account_invoice_currency_by_partner
+  - account_invoice_supplierinfo_update
+  - account_invoice_blocking
+  - account_invoice_auto_send_by_email
+  - stock_picking_invoicing
+  - account_invoice_refund_link
+  - account_invoice_show_currency_rate
+  - account_invoice_tax_required
+  - account_invoice_transmit_method
   - account_invoice_mass_sending
+  - partner_invoicing_mode
+  - account_invoice_date_due
+  - stock_account_move_reset_to_draft
+  - account_invoice_block_payment
+  - sale_order_type_whole_delivered_invoiceability
+  - portal_account_personal_data_only
+  - account_global_discount
+  - product_form_account_move_line_link
+  - stock_picking_invoicing_incoterm
+  - sale_order_invoicing_grouping_criteria
+  - stock_picking_return_refund_option
+  - account_invoice_discount_display_amount
+  - account_invoice_tax_note
+  - account_invoice_triple_discount
+  - account_menu_invoice_refund
   account-payment:
-  - account_payment_return
-  - partner_restrict_payment_acquirer
-  - account_due_list
-  - account_payment_return_import
+  - partner_aging
   - account_payment_return_import_iso20022
-  - account_payment_term_security
   - account_payment_widget_amount
-  - account_payment_term_extension
-  - account_payment_multi_deduction
+  - account_due_list_aging_comment
+  - account_payment_return_import
+  - account_payment_return
+  - account_payment_term_security
   - sale_payment_term_security
   - account_due_list_payment_mode
   - product_restrict_payment_acquirer
-  - partner_aging
+  - account_payment_multi_deduction
+  - account_payment_promissory_note
+  - account_due_list
+  - partner_restrict_payment_acquirer
+  - account_move_reconcile_export
+  - account_payment_term_partner_paydays
+  - account_payment_term_extension
   account-reconcile:
-  - account_partner_reconcile
-  - account_statement_base
   - account_reconcile_model_oca
   - account_in_payment
-  - account_mass_reconcile
   - account_reconcile_oca
+  - account_partner_reconcile
+  - account_mass_reconcile
+  - account_statement_base
+  - account_move_reconcile_helper
   agreement:
-  - agreement_account
+  - agreement_project
   - agreement
   - agreement_sale
+  - agreement_account
   - agreement_legal
   - agreement_repair
+  ai:
+  - ai_oca_bridge_document_page
+  - ai_oca_bridge_chatter
+  - ai_oca_bridge
+  - ai_oca_bridge_extra_parameters
   apps-store: []
   automation:
   - automation_oca
   bank-payment:
-  - account_banking_mandate_sale
   - account_payment_order_grouped_output
   - account_banking_pain_base
-  - account_banking_mandate_sale_contact
   - account_banking_sepa_credit_transfer
-  - account_banking_mandate_contact
-  - account_banking_mandate
-  - account_payment_order_notification
-  - account_vendor_bank_account_default
-  - account_payment_mode
-  - account_banking_sepa_direct_debit
-  - account_vendor_bank_account_default_purchase
   - account_payment_purchase
-  - account_payment_partner
-  - account_payment_order_return
-  - account_payment_purchase_stock
+  - account_vendor_bank_account_default_purchase
+  - account_banking_mandate_contact
   - account_payment_order
+  - account_payment_partner
+  - account_banking_international_credit_transfer
+  - account_payment_order_notification
+  - account_payment_mode
+  - account_banking_mandate_sale_contact
+  - account_banking_mandate_sale
+  - account_banking_sepa_direct_debit
   - account_payment_sale
+  - account_payment_purchase_stock
+  - account_payment_order_return
+  - account_vendor_bank_account_default
+  - account_banking_mandate
   bank-statement-import:
+  - account_statement_import_online_gocardless
+  - account_statement_import_online_paypal
+  - account_statement_import_online
+  - account_statement_import_ofx
+  - account_statement_import_online_plaid
   - account_statement_import_online_ponto
   - account_statement_import_file_reconcile_oca
-  - account_statement_import_camt54
-  - account_statement_import_online
+  - account_statement_import_online_stripe
+  - account_statement_import_move_line
+  - account_statement_import_file
+  - account_statement_import_ofx_by_acctid
+  - account_statement_import_sheet_file
+  - account_statement_import_camt
   - account_statement_import_paypal
   - account_statement_import_base
-  - account_statement_import_move_line
-  - account_statement_import_camt
-  - account_statement_import_file
-  - account_statement_import_sheet_file
-  - account_statement_import_ofx
-  - account_statement_import_online_gocardless
-  - account_statement_import_online_stripe
+  - account_statement_import_camt54
+  barcode-interface: []
   brand:
-  - sale_brand
-  - brand
-  - analytic_brand
-  - product_brand
+  - product_brand_stock_account
+  - partner_brand
   - account_brand
+  - sale_brand
+  - product_brand_mrp
+  - analytic_brand
+  - product_brand_stock
+  - product_brand_purchase
+  - product_brand
+  - product_brand_tag
+  - brand
   business-requirement: []
   calendar:
+  - calendar_event_description_layout
   - resource_booking
+  cim: []
   commission:
+  - commission_formula
+  - account_commission
+  - sale_commission_pricelist
+  - hr_commission
   - commission
   - sale_commission_salesman
-  - commission_formula
   - sale_commission
-  - hr_commission
-  - sale_commission_pricelist
-  - account_commission
   community-data-files:
-  - account_payment_unece
-  - company_sanitary_registry
-  - product_fao_fishing
   - base_currency_iso_4217
-  - base_iso3166
-  - base_bank_from_iban
-  - uom_unece
-  - account_tax_unece
-  - l10n_eu_product_adr
-  - base_unece
+  - product_fao_fishing
   - l10n_eu_nace
+  - account_tax_unece
+  - base_bank_from_iban
+  - base_unece
+  - uom_unece
+  - company_sanitary_registry
+  - l10n_eu_product_adr
+  - l10n_eu_product_adr_dangerous_goods
+  - account_payment_unece
+  - base_iso3166
   connector:
-  - connector
-  - test_component
-  - connector_base_product
   - test_connector
-  - component
   - component_event
+  - test_component
+  - component
+  - connector_base_product
+  - connector
   connector-accountedge: []
   connector-cmis: []
   connector-ecommerce: []
   connector-infor: []
   connector-interfaces:
-  - connector_importer
   - connector_importer_product
-  connector-jira: []
+  - connector_importer
+  connector-jira:
+  - connector_jira_servicedesk
+  - connector_jira
   connector-lengow: []
   connector-lims: []
   connector-magento: []
+  connector-mautic: []
   connector-odoo2odoo: []
   connector-prestashop: []
   connector-redmine: []
@@ -262,1402 +310,1727 @@ oca:
   connector-salesforce: []
   connector-spscommerce: []
   connector-telephony:
-  - base_phone
   - voip_oca
   - asterisk_click2dial
+  - base_phone
   connector-woocommerce: []
   contract:
+  - contract_sale
+  - contract_variable_qty_timesheet
+  - subscription_oca
   - contract_invoice_auto_validate
   - contract_sale_invoicing
   - product_contract
-  - contract_price_revision
-  - contract_variable_quantity
-  - subscription_oca
-  - contract_update_last_date_invoiced
-  - contract_queue_job
-  - contract_payment_mode
   - contract_invoice_start_end_dates
-  - contract
-  - contract_variable_qty_timesheet
+  - contract_queue_job
   - contract_mandate
   - contract_analytic_tag
-  - contract_sale
+  - contract_variable_quantity
+  - contract_sale_generation
+  - contract_payment_mode
+  - contract
+  - contract_price_revision
+  - contract_update_last_date_invoiced
   cooperative: []
   credit-control:
+  - sale_financial_risk_info
+  - sale_financial_risk
+  - account_invoice_overdue_warn
+  - account_financial_risk
   - account_payment_return_financial_risk
   - account_invoice_overdue_warn_sale
-  - sale_financial_risk
-  - partner_risk_insurance
-  - account_credit_control
-  - sale_financial_risk_info
-  - account_financial_risk
   - account_credit_control_dunning_fees
-  - account_invoice_overdue_warn
+  - account_invoice_overdue_reminder
+  - account_credit_control
+  - partner_risk_insurance
   crm:
-  - crm_lead_vat
-  - crm_partner_assign
-  - crm_salesperson_planner
-  - crm_lead_firstname
-  - crm_phonecall
-  - marketing_crm_partner
-  - crm_lead_to_task
-  - crm_phonecall_summary_predefined
-  - crm_claim
-  - crm_lead_product
-  - crm_industry
-  - crm_project_task
-  - crm_location
-  - crm_lead_currency
-  - crm_stage_probability
   - crm_lead_code
+  - marketing_crm_partner
+  - crm_lead_product
+  - crm_location
+  - crm_phonecall_planner
+  - crm_claim_type
+  - crm_lead_to_task
+  - crm_lead_firstname
+  - crm_exception
+  - crm_claim_code
+  - crm_lost_reason_required
+  - crm_project_task
+  - crm_claim
+  - crm_partner_assign
+  - crm_lead_vat
+  - crm_phonecall_summary_predefined
+  - crm_stage_probability
+  - crm_industry
+  - crm_salesperson_planner
+  - crm_phonecall
+  - crm_lead_currency
+  crowdfunding: []
   currency:
-  - currency_rate_update
   - currency_rate_update_xe
+  - currency_rate_update
   data-protection:
-  - privacy_partner_to_be_forgotten
-  - privacy
   - privacy_consent
+  - privacy
+  - privacy_partner_to_be_forgotten
   ddmrp:
+  - ddmrp_history
   - ddmrp_chatter
-  - ddmrp_report_part_flow_index
-  - ddmrp_exclude_moves_adu_calc
-  - ddmrp_adjustment
+  - ddmrp
   - ddmrp_cron_actions_as_job
   - ddmrp_warning
-  - ddmrp_history
-  - ddmrp_product_replace
-  - ddmrp_warning_as_job
-  - ddmrp_exclude_moves_adu_calc_sales
+  - ddmrp_adjustment
   - ddmrp_include_location_final
-  - ddmrp
+  - ddmrp_warning_as_job
+  - ddmrp_exclude_moves_adu_calc
+  - ddmrp_exclude_moves_adu_calc_sales
+  - ddmrp_product_replace
+  - ddmrp_report_part_flow_index
   delivery-carrier:
+  - delivery_carrier_account
+  - delivery_multi_destination
+  - delivery_carrier_partner
+  - delivery_roulier
+  - delivery_carrier_multi_zip
+  - base_delivery_carrier_label
+  - delivery_state
   - delivery_purchase
+  - sale_order_warehouse_from_delivery_carrier
+  - delivery_carrier_manual_weight
+  - delivery_ups_oca
+  - stock_picking_report_delivery_cost
+  - partner_delivery_info
+  - delivery_carrier_info
+  - delivery_schenker
+  - delivery_easypost_oca
+  - delivery_roulier_option
+  - delivery_package_number
+  - partner_delivery_zone
+  - delivery_carrier_global_manifest
+  - delivery_free_fee_removal
   - delivery_correos_express
   - delivery_cttexpress
-  - delivery_roulier_option
-  - delivery_auto_refresh
-  - delivery_multi_destination
-  - delivery_package_number
+  - delivery_roulier_chronopost_fr
   - delivery_carrier_manual_price
-  - partner_delivery_schedule
   - delivery_sendcloud_oca
-  - delivery_purchase_multi_destination
-  - delivery_cbl
-  - base_delivery_carrier_label
-  - delivery_carrier_multi_zip
-  - delivery_free_fee_removal
-  - partner_delivery_info
-  - delivery_carrier_global_manifest
-  - delivery_carrier_info
-  - delivery_roulier
-  - sale_order_warehouse_from_delivery_carrier
-  - delivery_carrier_partner
   - delivery_price_method
-  - delivery_carrier_manual_weight
-  - partner_delivery_zone
-  - delivery_ups_oca
-  - delivery_state
-  - delivery_carrier_account
+  - delivery_driver
+  - delivery_package_type_number_parcels
+  - delivery_cbl
+  - delivery_carrier_agency
+  - delivery_auto_refresh
+  - delivery_purchase_multi_destination
+  - partner_delivery_schedule
+  - delivery_estimated_package_quantity_by_weight
   department: []
   dms:
   - dms_storage
+  - dms_file_sequence
+  - dms_action
   - dms
   - dms_attachment_link
   donation: []
   dotnet: []
   e-commerce:
   - website_sale_resource_booking
-  - website_sale_product_minimal_price
-  - website_sale_hide_price
+  - website_sale_wishlist_keep
   - website_sale_product_detail_attribute_image
+  - website_sale_product_matrix_hide_price
+  - website_sale_product_reference_displayed
+  - website_sale_comparison_hide_price
   - website_sale_product_description
-  - website_sale_require_legal
-  - website_sale_product_attribute_filter_category
-  - website_sale_secondary_unit
+  - website_sale_product_minimal_price
   - website_snippet_product_category
-  - website_sale_secondary_unit_product_matrix
-  - website_sale_checkout_skip_payment
-  - website_sale_vat_required
-  - website_sale_stock_provisioning_date
-  - website_sale_order_type
+  - website_sale_product_attribute_filter_category
+  - website_sale_hide_price
+  - website_sale_product_attribute_filter_order
+  - website_sale_suggest_create_account
+  - website_sale_stock_available
   - website_sale_hide_empty_category
   - website_sale_stock_product_matrix
-  - website_sale_product_reference_displayed
-  - website_sale_suggest_create_account
+  - website_sale_require_legal
   - website_sale_product_attribute_value_filter_existing
-  - website_sale_stock_available
-  - website_sale_product_attribute_filter_order
-  - website_sale_b2x_alt_price
-  - website_sale_product_brand
-  - website_sale_wishlist_keep
-  - website_sale_menu_partner_top_selling
-  - website_sale_product_matrix
+  - website_sale_product_minimal_price_hide_price
   - website_sale_product_attachment
+  - website_sale_affiliate
+  - website_sale_secondary_unit_product_matrix
+  - website_sale_checkout_skip_payment
+  - website_sale_barcode_search
+  - website_sale_vat_required
+  - website_sale_cart_add_product_xlsx_csv
+  - website_sale_menu_partner_top_selling
+  - website_sale_wishlist_hide_price
+  - website_sale_product_matrix
+  - website_sale_stock_provisioning_date
+  - website_sale_secondary_unit
+  - website_sale_order_type
+  - website_sale_empty_cart
+  - website_sale_product_brand
+  - website_sale_b2x_alt_price
+  - website_sale_product_multi_website
   e-learning:
   - website_sale_slides_order_line_link
   edi:
-  - pdf_helper
-  - account_invoice_export
-  - base_import_pdf_by_template_account
-  - base_business_document_import
-  - base_edi
-  - account_einvoice_generate
-  - base_import_pdf_by_template
+  - base_facturx
+  - account_invoice_facturx
   - base_ebill_payment_contract
   - base_ubl
+  - base_import_pdf_by_template
+  - account_invoice_export
+  - base_import_pdf_by_template_account
+  - account_einvoice_generate
+  - base_edi
+  - pdf_helper
+  - base_business_document_import
   - test_base_import_pdf_by_template
-  - account_invoice_facturx
-  - base_facturx
+  edi-ediversa:
+  - edi_ediversa_oca_sale_order_import
+  - edi_ediversa_oca
+  - edi_ediversa_oca_invoice_send
   edi-framework:
-  - edi_account_oca
-  - edi_oca
-  - edi_project_oca
-  - edi_endpoint_oca
   - edi_storage_oca
+  - edi_oca
+  - edi_endpoint_oca
+  - edi_project_oca
+  - edi_account_oca
+  - edi_exchange_template_oca
   - edi_record_metadata_oca
   - edi_webservice_oca
-  - edi_exchange_template_oca
+  edi-voxel:
+  - edi_voxel_sale_order_import_oca
+  - edi_voxel_account_invoice_oca
+  - edi_voxel_oca
   event:
+  - event_track_location_overlap
+  - event_sale_update_qty
+  - website_event_membership_restriction
   - website_event_filter_city
+  - event_registration_partner_unique
+  - event_registration_cancel_reason
+  - partner_event
+  - event_mail
+  - website_event_ribbon
+  - event_sale_reservation
+  - crm_event
+  - website_event_require_legal
+  - event_email_reminder
+  - event_sale_free_no_invoiceable
+  - website_event_require_login
   - website_event_sale_b2x_alt_price
   - event_min_seat
-  - event_track_location_overlap
-  - website_event_membership_restriction
   - website_event_track_stage_cancelled
-  - event_registration_partner_unique
   - website_event_questions_by_ticket
-  - sale_crm_event_reservation
-  - partner_event
-  - website_event_require_login
-  - event_email_reminder
-  - event_mail
-  - event_project
-  - event_sale_reservation
-  - website_event_require_legal
-  - event_registration_cancel_reason
-  - crm_event
-  - event_sale_free_no_invoiceable
-  - event_stage_cancelled
   - website_event_crm_invitation
+  - event_project
+  - sale_crm_event_reservation
+  - event_stage_cancelled
   field-service:
-  - fieldservice_portal
-  - fieldservice_sale_agreement_equipment_stock
-  - fieldservice_stage_validation
-  - fieldservice_repair
-  - fieldservice_timeline
-  - fieldservice_recurring
-  - fieldservice_availability
-  - fieldservice_kanban_info
   - fieldservice_activity
-  - fieldservice_calendar
-  - fieldservice_route
-  - fieldservice_equipment_stock_return
   - fieldservice_sale_stock
-  - fieldservice
-  - base_territory
   - fieldservice_stock_request
-  - fieldservice_address_no_change
-  - fieldservice_sale
-  - fieldservice_sale_recurring
-  - fieldservice_crm
-  - fieldservice_sale_agreement
-  - fieldservice_account
-  - fieldservice_repair_order_template
-  - fieldservice_stage_server_action
-  - fieldservice_agreement
-  - fieldservice_route_availability
   - fieldservice_size
-  - fieldservice_account_analytic
-  - fieldservice_project
+  - base_territory
+  - fieldservice_sale_recurring
+  - fieldservice_stage_validation
+  - fieldservice_agreement
+  - fieldservice_stage_server_action
+  - fieldservice_calendar
+  - fieldservice_route_availability
+  - fieldservice_availability
+  - fieldservice_route
+  - fieldservice_timeline
   - fieldservice_current_location
-  - fieldservice_geoengine
-  - fieldservice_equipment_stock
+  - fieldservice_recurring
+  - fieldservice_base_location
+  - fieldservice_kanban_info
+  - fieldservice_account
   - fieldservice_skill
+  - fieldservice_maintenance
+  - fieldservice_sale
+  - fieldservice
+  - fieldservice_project
+  - fieldservice_equipment_stock
   - fieldservice_vehicle
+  - fieldservice_portal
   - fieldservice_stock_scrap
-  - fieldservice_sale_stock_from_pos
+  - fieldservice_order_property
+  - fieldservice_sale_agreement_equipment_stock
+  - fieldservice_address_no_change
   - fieldservice_isp_flow
+  - fieldservice_account_analytic
+  - fieldservice_agreement_repair
+  - fieldservice_sale_agreement
+  - fieldservice_crm
+  - fieldservice_repair_order_template
+  - fieldservice_fleet
   - fieldservice_stock
+  - fieldservice_equipment_stock_return
+  - fieldservice_geoengine
+  - fieldservice_repair
+  - fieldservice_sale_stock_from_pos
   fleet:
+  - fleet_vehicle_inspection
+  - fleet_vehicle_history_date_end
   - fleet_vehicle_fuel_capacity
   - fleet_vehicle_category
-  - fleet_vehicle_history_date_end
-  - fleet_vehicle_usage
   - fleet_vehicle_service_services
+  - fleet_vehicle_usage
+  - fleet_vehicle_inspection_template
   geospatial:
-  - base_geoengine_demo
   - geoengine_base_geolocalize
   - web_leaflet_lib
-  - geoengine_partner
   - base_geoengine
+  - geoengine_partner
+  - base_geoengine_demo
   helpdesk:
-  - helpdesk_ticket_close_inactive
+  - helpdesk_mgmt_team_partner
+  - helpdesk_mgmt_project_domain
+  - helpdesk_mgmtsystem_nonconformity
+  - helpdesk_type
+  - helpdesk_mgmt_portal_follower
+  - helpdesk_mgmt_assign_method
+  - helpdesk_mgmt_rating
+  - helpdesk_mgmt_crm
+  - helpdesk_ticket_related
   - helpdesk_mgmt_project
-  - helpdesk_mgmt
   - helpdesk_mgmt_timesheet
   - helpdesk_ticket_open_tab
-  - helpdesk_timesheet_time_type
-  - helpdesk_mgmt_portal_follower
-  - helpdesk_mgmt_crm
-  - helpdesk_type
   - helpdesk_ticket_partner_response
+  - helpdesk_ticket_close_inactive
   - helpdesk_mgmt_sale
+  - helpdesk_mgmt_template
+  - helpdesk_timesheet_time_type_non_billable
+  - helpdesk_mgmt_partner_dashboard
+  - helpdesk_mgmt
+  - helpdesk_mgmt_assign_method_hr_holidays
+  - helpdesk_timesheet_time_type
+  - helpdesk_mgmt_sla
+  - helpdesk_mgmt_activity
+  - helpdesk_mgmt_merge
   - helpdesk_mgmt_stage_validation
-  - helpdesk_mgmtsystem_nonconformity
   - helpdesk_portal_restriction
-  - helpdesk_ticket_related
   hr:
-  - hr_employee_partner_external
-  - hr_department_code
-  - hr_employee_age
-  - hr_employee_firstname
-  - hr_employee_relative
-  - hr_employee_language
-  - hr_contract_bonus
-  - hr_employee_calendar_planning
-  - hr_employee_second_lastname
-  - hr_announcement
-  - hr_employee_document
-  - hr_work_entry_profile
-  - hr_job_category
   - hr_course
-  - hr_employee_ppe
-  - hr_personal_equipment_request
-  - hr_professional_category
   - hr_study
+  - hr_employee_document
+  - hr_employee_partner_external
+  - hr_employee_second_lastname
+  - hr_professional_category
+  - hr_employee_age
+  - hr_employee_ppe
   - hr_employee_medical_examination
+  - hr_employee_firstname
+  - hr_employee_document_from_applicant
+  - hr_announcement
   - hr_employee_ssn
+  - hr_contract_bonus
+  - hr_employee_relative
+  - hr_employee_calendar_planning
+  - hr_personal_equipment_request
+  - hr_accident
+  - hr_employee_language
+  - hr_job_category
+  - hr_department_code
+  - hr_employee_id
+  - hr_personal_equipment_request_tier_validation
+  - hr_work_entry_profile
   hr-attendance:
+  - hr_attendance_calendar_view
   - hr_attendance_autoclose
+  - hr_attendance_modification_tracking
+  - hr_contract_update_overtime
+  - hr_attendance_rfid
+  - hr_attendance_geolocation_required
   - hr_attendance_reason
   - hr_attendance_report_theoretical_time
-  - hr_attendance_calendar_view
-  - hr_attendance_rfid
   hr-expense:
+  - hr_expense_sequence
   - hr_expense_invoice
-  - hr_expense_cancel
+  - hr_expense_journal
   - hr_expense_payment
   - hr_expense_employee_analytic_default
+  - hr_expense_advance_clearing_sequence
+  - hr_expense_sequence_option
+  - hr_expense_cancel
   - hr_expense_tier_validation
   - hr_expense_advance_clearing
-  - hr_expense_advance_clearing_sequence
-  - hr_expense_sequence
-  - hr_expense_journal
   hr-holidays:
+  - hr_holidays_leave_report_calendar_type
+  - hr_holidays_public
   - hr_holidays_public_city
   - hr_holidays_settings
-  - hr_holidays_natural_period
   - hr_leave_custom_hour_interval
-  - hr_holidays_public
+  - hr_holidays_natural_period
   infrastructure: []
-  interface-github:
+  interface-git:
   - github_connector_odoo
   - github_connector
   intrastat-extrastat:
-  - intrastat_product
-  - product_harmonized_system_stock
-  - product_harmonized_system_delivery
   - product_harmonized_system
+  - product_harmonized_system_delivery
   - intrastat_product_hscodes_import
+  - intrastat_product
   - intrastat_product_generic
+  - product_harmonized_system_stock
   - intrastat_base
   iot:
-  - iot_output_oca
-  - iot_input_oca
-  - iot_amqp_oca
-  - iot_rule
   - iot_template_oca
   - iot_oca
+  - iot_output_oca
+  - iot_amqp_oca
+  - iot_input_oca
+  - iot_rule
   knowledge:
-  - document_page
-  - document_knowledge
-  - document_page_group
-  - document_url
-  - document_page_reference
-  - document_page_project
-  - document_page_tag
-  - attachment_category
   - document_page_tag_print_control
   - document_page_approval
   - document_page_access_group
+  - document_page_product
+  - document_page_tag
+  - document_knowledge
+  - document_page_group
   - attachment_zipped_download
+  - document_url
   - document_page_partner
+  - document_page_project
+  - document_page
+  - attachment_category
+  - document_page_reference
   l10n-brazil:
-  - l10n_br_nfe_spec
-  - l10n_br_currency_rate_update
-  - l10n_br_nfse
-  - l10n_br_fiscal
-  - l10n_br_crm
-  - l10n_br_fiscal_certificate
-  - l10n_br_nfse_focus
+  - l10n_br_sale_commission
   - l10n_br_hr_contract
-  - l10n_br_mdfe_spec
-  - l10n_br_cte_spec
-  - l10n_br_base
-  - l10n_br_nfe
-  - l10n_br_account_due_list
-  - l10n_br_fiscal_edi
-  - l10n_br_zip
-  - l10n_br_fiscal_dfe
-  - spec_driven_model
+  - l10n_br_coa_simple
+  - l10n_br_account_nfe
+  - l10n_br_stock
+  - l10n_br_purchase
+  - l10n_br_resource
+  - l10n_br_crm_cnpj_search
+  - l10n_br_cte
   - l10n_br_hr
+  - l10n_br_nfe
+  - l10n_br_fiscal_edi
+  - l10n_br_cte_spec
+  - l10n_br_cnpj_search
+  - l10n_br_fiscal_closing
+  - l10n_br_product_contract
+  - l10n_br_fiscal
+  - l10n_br_fiscal_subsequent_document
+  - l10n_br_coa
+  - l10n_br_nfse
+  - l10n_br_stock_account_report
+  - l10n_br_account_payment_order
+  - l10n_br_setup_tests
+  - l10n_br_sale_invoice_plan
+  - l10n_br_base
+  - l10n_br_stock_account
+  - l10n_br_contract
+  - l10n_br_nfse_focus
+  - l10n_br_nfe_dfe
+  - l10n_br_mis_report
+  - l10n_br_fiscal_notification
+  - l10n_br_fiscal_dfe_mock
+  - l10n_br_account_due_list
+  - l10n_br_account_fleet
+  - l10n_br_sale_blanket_order
+  - l10n_br_zip
+  - l10n_br_coa_generic
+  - l10n_br_purchase_request
+  - l10n_br_currency_rate_update
+  - l10n_br_sale
+  - l10n_br_portal
+  - l10n_br_account
+  - l10n_br_mdfe_spec
+  - l10n_br_hr_expense_invoice
+  - l10n_br_fiscal_dfe
+  - l10n_br_fiscal_certificate
+  - l10n_br_crm
+  - l10n_br_ie_search
+  - l10n_br_sped_base
+  - l10n_br_nfse_paulistana
+  - l10n_br_purchase_requisition
+  - spec_driven_model
+  - l10n_br_nfe_spec
+  - l10n_br_mdfe
   l10n-france:
-  - l10n_fr_intrastat_product
-  - l10n_fr_account_tax_unece
-  - l10n_fr_chorus_account
-  - l10n_fr_chorus_sale
-  - l10n_fr_account_invoice_facturx
+  - l10n_fr_department_oversea
   - account_statement_import_fr_cfonb
-  - l10n_fr_siret
-  - l10n_fr_cog
+  - l10n_fr_intrastat_service
+  - l10n_fr_chorus_facturx
   - l10n_fr_pos_caisse_ap_ip
   - account_banking_fr_lcr
-  - l10n_fr_state
-  - l10n_fr_intrastat_service
+  - l10n_fr_chorus_account
+  - l10n_fr_account_invoice_facturx
+  - l10n_fr_chorus_sale
+  - l10n_fr_siret
+  - l10n_fr_mis_reports
+  - l10n_fr_das2
   - l10n_fr_department
   - l10n_fr_hr_check_ssnid
-  - l10n_fr_department_oversea
-  - l10n_fr_chorus_facturx
-  - l10n_fr_das2
-  - l10n_fr_mis_reports
+  - l10n_fr_account_tax_unece
+  - l10n_fr_intrastat_product
+  - l10n_fr_state
+  - l10n_fr_cog
+  mail:
+  - mail_notification_link
+  - mail_message_search
+  - mail_sent_history
+  - mail_activity_plan_domain
+  - mail_attachment_xml_preview
+  - mail_activity_future_counter
+  - mail_notify_employee_leave
+  - mail_notification_sound_volume
+  - mail_chatter_split
+  - mail_template_domain
   maintenance:
-  - maintenance_request_purchase
-  - maintenance_equipment_contract
-  - maintenance_equipment_usage
   - maintenance_timesheet
-  - maintenance_location
-  - maintenance_equipment_sequence
-  - maintenance_equipment_hierarchy
-  - maintenance_equipment_status
-  - maintenance_project
-  - base_maintenance
-  - maintenance_timesheet_time_control
   - maintenance_equipment_category_hierarchy
-  - maintenance_plan
-  - maintenance_account
+  - maintenance_timesheet_time_control
+  - maintenance_equipment_sequence
+  - maintenance_location
   - maintenance_product
+  - maintenance_equipment_status
+  - maintenance_equipment_hierarchy
+  - maintenance_project
+  - maintenance_equipment_usage
+  - maintenance_inspection
   - maintenance_request_employee
+  - maintenance_equipment_contract
+  - maintenance_plan
+  - base_maintenance
+  - maintenance_request_purchase
+  - maintenance_account
   management-system:
-  - mgmtsystem_quality
-  - mgmtsystem_nonconformity_quality_control_oca
-  - mgmtsystem_nonconformity_product
-  - document_page_work_instruction
-  - mgmtsystem_nonconformity_repair
-  - mgmtsystem_nonconformity
-  - document_page_environment_manual
-  - mgmtsystem
-  - mgmtsystem_review
-  - mgmtsystem_info_security_manual
-  - mgmtsystem_partner
-  - document_page_health_safety_manual
-  - mgmtsystem_audit
-  - mgmtsystem_nonconformity_maintenance_equipment
-  - mgmtsystem_hazard_risk
-  - mgmtsystem_action_template
-  - mgmtsystem_hazard
-  - document_page_environmental_aspect
-  - document_page_quality_manual
-  - document_page_procedure
-  - mgmtsystem_nonconformity_hazard
-  - mgmtsystem_survey
-  - mgmtsystem_action_efficacy
-  - mgmtsystem_review_survey
   - mgmtsystem_nonconformity_hr
-  - mgmtsystem_action
-  - mgmtsystem_manual
-  - mgmtsystem_nonconformity_type
+  - mgmtsystem_quality
+  - document_page_procedure
+  - mgmtsystem_nonconformity
+  - document_page_work_instruction
   - mgmtsystem_nonconformity_mrp
+  - mgmtsystem_review
+  - mgmtsystem_action_template
+  - mgmtsystem_info_security_manual
+  - document_page_health_safety_manual
+  - mgmtsystem_nonconformity_type
+  - mgmtsystem_hazard_risk
+  - mgmtsystem_survey
+  - mgmtsystem_action
+  - mgmtsystem_review_survey
+  - mgmtsystem
+  - document_page_environment_manual
+  - mgmtsystem_nonconformity_repair
+  - mgmtsystem_audit
+  - mgmtsystem_nonconformity_quality_control_oca
+  - mgmtsystem_action_efficacy
+  - mgmtsystem_manual
+  - mgmtsystem_hazard
+  - document_page_quality_manual
+  - mgmtsystem_nonconformity_product
+  - mgmtsystem_nonconformity_maintenance_equipment
+  - mgmtsystem_health_safety
+  - mgmtsystem_partner
+  - mgmtsystem_nonconformity_hazard
+  - document_page_environmental_aspect
   manufacture:
   - mrp_production_serial_matrix
+  - mrp_lot_production_date
+  - mrp_production_serial_matrix_import_xlsx
+  - mrp_subcontracting_purchase_link
+  - purchase_mrp_distribution
+  - quality_control_oca
+  - mrp_warehouse_calendar
+  - quality_control_mrp_oca
+  - mrp_sale_info
+  - mrp_production_quant_manual_assign
   - stock_replenishment_mrp_bom_selection
   - mrp_planned_order_matrix
-  - mrp_production_quant_manual_assign
-  - account_move_line_mrp_info
-  - mrp_lot_production_date
-  - mrp_repair_order
-  - mrp_mass_production_order
-  - mrp_sale_info
-  - mrp_multi_level_estimate
-  - mrp_subcontracting_purchase_link
-  - mrp_bom_tracking
-  - mrp_tag
-  - mrp_production_generator_by_date_interval
-  - quality_control_oca
-  - mrp_workorder_sequence
-  - mrp_bom_attribute_match
-  - mrp_bom_hierarchy
-  - mrp_component_operation_scrap_reason
-  - mrp_multi_level
-  - mrp_warehouse_calendar
-  - mrp_production_picking_type_from_route
-  - mrp_production_back_to_draft
-  - mrp_production_note
-  - mrp_subcontracting_bom_dual_use
-  - quality_control_oca_timesheet
   - mrp_component_operation
-  - mrp_bom_component_menu
-  - quality_control_stock_oca
-  - mrp_lot_number_propagation
-  - purchase_mrp_distribution
+  - mrp_product_lot_sequence
   - mrp_attachment_mgmt
-  - quality_control_mrp_oca
+  - mrp_production_back_to_draft
+  - mrp_subcontracting_bom_dual_use
+  - mrp_production_picking_type_from_route
+  - mrp_lot_number_propagation
+  - mrp_bom_tracking
+  - mrp_production_serial_matrix_queue_job
+  - mrp_production_serial_matrix_subcontracting
+  - mrp_multi_level_estimate
+  - mrp_bom_component_mass_change
+  - mrp_subcontracting_inhibit
+  - mrp_bom_hierarchy
+  - account_move_line_mrp_info
+  - mrp_production_generator_by_date_interval
+  - mrp_workorder_sequence
+  - mrp_component_operation_scrap_reason
+  - mrp_subcontracting_skip_no_negative
+  - mrp_bom_widget_section_and_note_one2many
+  - mrp_tag
+  - mrp_mass_production_order
+  - quality_control_stock_oca
+  - quality_control_oca_timesheet
+  - mrp_multi_level
+  - mrp_bom_attribute_match
+  - mrp_production_note
+  - mrp_bom_component_menu
+  - mrp_repair_order
   manufacture-reporting:
-  - mrp_bom_structure_xlsx
   - mrp_flattened_bom_xlsx
+  - mrp_bom_structure_xlsx
   - mrp_bom_structure_report_level_1
   - mrp_bom_structure_xlsx_level_1
   - mrp_bom_current_stock
   margin-analysis:
-  - account_invoice_margin_sale
-  - sale_report_margin
-  - account_invoice_margin
   - sale_margin_security
+  - account_invoice_margin_sale
+  - sale_margin_delivered
+  - sale_report_margin
+  - product_margin_report_sale_margin
+  - account_invoice_margin
   mis-builder:
-  - mis_builder_demo
   - mis_builder_budget
+  - mis_builder_demo
   - mis_builder
   mis-builder-contrib:
+  - mis_builder_contract
   - mis_builder_analytic
+  module-composition-analysis: []
   multi-company:
-  - mail_template_multi_company
-  - partner_multi_company
   - crm_tag_multi_company
-  - res_company_active
   - product_tax_multicompany_default
+  - partner_multi_company
   - product_multi_company
+  - mail_template_multi_company
+  - res_company_active
   - purchase_sale_inter_company
-  - account_multicompany_easy_creation
   - base_multi_company
-  - mail_multicompany
+  - account_multicompany_easy_creation
   - purchase_sale_stock_inter_company
+  - mail_multicompany
+  - pos_category_multicompany
   - account_invoice_inter_company
   odoo-pim: []
   operating-unit:
   - account_operating_unit
-  - account_operating_unit_access_all
-  - crm_operating_unit
+  - account_financial_report_operating_unit
+  - analytic_operating_unit_access_all
+  - pos_operating_unit
+  - res_partner_product_pricelist_operating_unit
   - operating_unit
-  - stock_operating_unit
-  - purchase_operating_unit
-  - sale_stock_operating_unit
+  - sales_team_operating_unit
   - contract_operating_unit_access_all
+  - product_operating_unit
+  - sale_stock_operating_unit
   - analytic_operating_unit
-  - project_operating_unit
+  - res_partner_operating_unit
   - operating_unit_access_all
   - contract_operating_unit
-  - stock_operating_unit_access_all
-  - sales_team_operating_unit
-  - pos_operating_unit
-  - res_partner_operating_unit
-  - report_qweb_operating_unit
+  - crm_operating_unit
   - mail_operating_unit
-  - analytic_operating_unit_access_all
+  - report_qweb_operating_unit
+  - stock_operating_unit
+  - stock_operating_unit_access_all
+  - purchase_operating_unit
+  - project_operating_unit
   - hr_operating_unit
+  - product_pricelist_operating_unit
+  - sale_partner_operating_unit
   - sale_operating_unit
-  - product_operating_unit
-  - account_financial_report_operating_unit
+  - account_operating_unit_access_all
+  - sale_product_pricelist_operating_unit
   partner-contact:
-  - base_partner_company_group
-  - partner_property
-  - partner_priority
-  - partner_utm_source
-  - partner_contact_birthdate
-  - partner_disable_gravatar
-  - partner_deduplicate_by_website
-  - base_location_nuts
-  - account_partner_company_group
-  - base_location_geonames_import
-  - partner_deduplicate_acl
-  - partner_search_alias
-  - partner_multi_relation
-  - partner_company_default
-  - partner_contact_personal_information_page
-  - partner_firstname
-  - partner_contact_lang
-  - partner_duns
   - partner_email_check
-  - partner_manual_rank
-  - partner_employee_quantity
-  - partner_display_name_line_break
-  - partner_contact_gender
-  - partner_fax
-  - partner_identification
-  - sale_partner_company_group
-  - base_partner_sequence
-  - partner_external_map
-  - partner_ref_unique
-  - partner_contact_birthplace
-  - partner_identification_gln
-  - partner_company_group
-  - partner_contact_department
-  - partner_country_lang
-  - partner_address_street3
-  - partner_category_security
-  - base_country_state_translatable
-  - partner_tz
-  - partner_stage_only_confirmed
-  - partner_affiliate
-  - partner_contact_role
-  - partner_company_type
-  - partner_address_split
-  - partner_second_lastname
-  - crm_partner_company_group
-  - partner_contact_nationality
-  - partner_title_active
   - partner_contact_access_link
-  - partner_pricelist_search
-  - partner_category_type
-  - partner_email_duplicate_warn
-  - partner_stage
-  - partner_deduplicate_filter
-  - partner_industry_secondary
-  - partner_contact_address_default
-  - partner_tier_validation
+  - base_partner_sequence
+  - partner_property
+  - partner_affiliate
+  - partner_shipping_policy
   - partner_contact_job_position
-  - base_location
+  - partner_contact_role
+  - partner_socialmedia
+  - partner_category_security
+  - partner_firstname
+  - partner_contact_birthplace
+  - partner_store
+  - partner_display_name_line_break
+  - partner_identification_gln
+  - partner_country_state_required
+  - base_location_geonames_import
+  - partner_contact_lang
+  - partner_subject_to_vat
+  - partner_contact_department
+  - partner_email_duplicate_warn
+  - partner_deduplicate_by_website
+  - partner_purchase_manager
+  - partner_company_group
+  - partner_disable_gravatar
+  - partner_multi_relation
+  - partner_external_map
   - partner_vat_unique
+  - partner_tz
+  - partner_tier_validation
+  - partner_utm_source
+  - partner_stage
+  - partner_second_lastname
+  - animal
+  - partner_contact_birthdate
+  - partner_priority
+  - crm_partner_company_group
+  - partner_manual_rank
+  - partner_company_type
+  - partner_lastname_uppercase
+  - partner_salesperson_propagate
+  - partner_contact_age_range
+  - partner_pricelist_search
+  - partner_contact_address_default
+  - partner_deduplicate_acl
+  - sale_customer_rank
+  - partner_data_vies_populator
+  - partner_duns
+  - base_location
+  - partner_deduplicate_filter
+  - partner_company_default
+  - partner_contact_gender
+  - base_country_state_translatable
+  - partner_category_type
+  - base_partner_company_group
+  - partner_phonecall_schedule
+  - partner_stage_only_confirmed
+  - partner_address_street3
+  - partner_identification
+  - base_location_nuts
+  - partner_ref_unique
+  - sale_partner_company_group
+  - partner_contact_personal_information_page
   - partner_readonly_security
+  - partner_employee_quantity
+  - partner_title_active
+  - partner_search_alias
+  - account_partner_company_group
+  - partner_fax
+  - partner_contact_nationality
+  - partner_address_split
+  - partner_industry_secondary
+  - partner_category_description
+  - partner_country_lang
   payroll:
-  - payroll_hr_public_holidays
-  - payroll
   - payroll_account
+  - payroll_hr_public_holidays
   - hr_payroll_document
+  - payroll_contract_advantages
+  - payroll
   pms: []
   pos:
-  - pos_order_split_invoice
-  - pos_open_cashbox_after_payment
-  - pos_order_copy
-  - pos_partner_second_lastname
-  - pos_cash_move_reason
-  - pos_partner_vat_valid
-  - pos_lot_barcode
-  - pos_category_vertical_display
-  - pos_user_restriction
-  - pos_partner_sale_warning
-  - pos_product_template
-  - pos_margin
-  - pos_hide_cost_price_and_margin
-  - pos_config_phone
-  - pos_partner_address_required
-  - pos_partner_vat_required
-  - pos_partner_firstname
-  - pos_order_to_sale_order
-  - pos_partner_ref
-  - pos_partner_birthdate
-  - pos_partner_firstname_required
-  - pos_early_receipt_printing
-  - pos_session_sequence
   - pos_lot_selection
-  - pos_product_expiry
+  - pos_payment_description
+  - pos_partner_ref
+  - pos_show_clock
+  - pos_open_cashbox_after_payment
+  - pos_order_line_show_product_info
+  - pos_cash_move_reason
   - pos_cash_control_extension
+  - pos_product_template
+  - pos_order_line_customer_history
+  - pos_lot_barcode
+  - pos_partner_firstname_required
+  - pos_config_phone
+  - pos_product_multi_barcode
+  - pos_receipt_hide_price
+  - pos_rma
+  - pos_partner_firstname
+  - pos_partner_second_lastname
+  - pos_margin
+  - pos_partner_vat_required
+  - pos_user_restrict_stripe_bypass_user
+  - pos_category_vertical_display
+  - pos_customer_history_color
+  - pos_payment_change
+  - pos_product_info_location
+  - pos_product_expiry
+  - pos_payment_method_cashdro
+  - pos_receipt_gift_card
+  - pos_sale_order_print
+  - pos_order_mark_paid
+  - pos_order_split_invoice
+  - pos_partner_address_required
+  - pos_early_receipt_printing
+  - pos_hide_cost_price_and_margin
+  - pos_user_restriction
+  - pos_partner_vat_valid
+  - pos_session_sequence
+  - pos_partner_sale_warning
+  - pos_order_attachment
+  - pos_partner_birthdate
+  - pos_customer_age_warning
+  - pos_screen_element_custom_size
+  - pos_stock_available_online
+  - pos_order_copy
+  - pos_order_to_sale_order
+  - pos_customer_display_monitor
   product-attribute:
-  - product_usability
-  - product_logistics_uom
-  - product_category_product_link
-  - product_document_domain
-  - product_form_pricelist
-  - product_pricelist_supplierinfo
-  - purchase_product_template_tags
-  - product_state
-  - product_pricelist_direct_print
-  - product_assortment
-  - product_lot_sequence
-  - stock_production_lot_expired_date
-  - product_uom_measure_type
-  - product_manufacturer
-  - product_pricelist_item_list_view
-  - product_supplierinfo_archive
-  - product_set
-  - product_company_default
-  - product_logistics_uom_total_weight
-  - product_state_stock_base
-  - product_cost_security
-  - product_multi_category
-  - product_supplierinfo_revision
-  - product_multi_code
-  - product_category_code
   - sale_product_template_tags
-  - product_main_supplierinfo
-  - product_category_code_unique
-  - product_category_active
   - product_pricelist_assortment
-  - product_code_unique
-  - product_pricelist_revision
-  - product_attribute_company_favorite
-  - product_supplierinfo_code
-  - product_supplierinfo_for_customer
-  - uom_alias
-  - product_pricelist_simulation
-  - product_packaging_dimension
-  - sale_product_matrix_secondary_unit
-  - product_print_category
-  - product_dimension
-  - product_code_mandatory
-  - product_sequence
-  - product_pricelist_fixed_currency_rate
-  - uom_category_active
-  - product_packaging_level
+  - product_origin
+  - product_multi_category
   - product_packaging_level_salable
-  - product_state_sale
-  - product_readonly_security
-  - product_attribute_auto_add
-  - product_secondary_unit
-  - product_pricelist_by_contact
-  - product_product_template_link
-  - product_restricted_type
-  - stock_product_template_tags
-  - product_status
+  - product_sequence
+  - product_multi_code
+  - product_document_domain
+  - product_category_code_unique
+  - product_pricelist_supplierinfo
+  - product_logistics_uom_total_weight
+  - product_supplierinfo_for_customer
+  - product_packaging_dimension
+  - product_logistics_uom
+  - product_state_stock_base
+  - product_category_active
+  - purchase_product_template_tags
   - product_net_weight
+  - product_lot_sequence
+  - product_packaging_level
+  - uom_alias
+  - product_supplierinfo_code
+  - product_status
+  - product_form_pricelist
+  - sale_product_matrix_secondary_unit
+  - product_company_default
+  - uom_category_active
+  - product_secondary_unit
+  - product_readonly_security
+  - product_set
+  - product_category_description
+  - product_category_product_link
+  - stock_product_template_tags
+  - product_main_supplierinfo
+  - product_code_unique
   - product_route_mto
+  - product_pricelist_direct_print
+  - product_pricelist_fixed_currency_rate
+  - product_code_mandatory
+  - product_pricelist_item_list_view
+  - product_uom_measure_type
+  - product_attribute_company_favorite
+  - product_category_code
+  - product_cost_security
+  - product_state_sale
+  - product_dimension
+  - product_profile
+  - product_product_template_link
+  - product_manufacturer
+  - product_usability
+  - product_state
+  - product_print_category
+  - stock_production_lot_expired_date
+  - product_supplierinfo_revision
+  - product_attribute_auto_add
+  - product_assortment
+  - product_pricelist_by_contact
+  - product_supplierinfo_archive
+  - product_pricelist_simulation
+  - product_pricelist_revision
+  - product_restricted_type
   product-configurator:
-  - product_configurator_sale
-  - website_product_configurator
   - product_configurator
+  - website_product_configurator
+  - product_configurator_sale
   product-kitting: []
   product-pack:
-  - stock_product_pack
-  - sale_product_pack
-  - sale_stock_product_pack
-  - sale_product_pack_fixed_discount
   - website_sale_product_pack
+  - sale_stock_product_pack
+  - sale_product_pack
+  - sale_product_pack_fixed_discount
   - product_pack
+  - stock_product_pack
   product-variant:
-  - product_variant_configurator
   - product_variant_name
-  - product_variant_default_code
-  - product_variant_sale_price
   - purchase_variant_configurator
+  - product_variant_default_code
+  - product_variant_attribute_tax
+  - product_variant_configurator
+  - product_variant_sale_price
+  - sale_variant_configurator
   program: []
   project:
-  - project_task_stage_state
-  - project_administrator_restricted_visibility
-  - project_task_note
-  - project_timeline
-  - project_task_stage_mgmt
-  - sale_project_reimbursement_cost
+  - project_version
   - project_parent
-  - project_task_name_with_id
+  - project_task_stage_state
+  - project_template
   - project_risk
+  - project_type
+  - sale_project_task_recurrency
   - project_task_description_template
-  - project_task_material
-  - project_timeline_hr_timesheet
-  - project_task_pull_request
-  - project_key
+  - project_role
+  - project_department
+  - project_sequence
+  - project_timesheet_time_control
+  - project_task_recurring_activity
+  - project_purchase_link
+  - project_parent_task_filter
+  - project_merge
+  - project_task_stage_mgmt
   - project_task_add_very_high
   - project_status
-  - project_template
-  - sale_project_task_recurrency
-  - project_milestone_status
-  - project_merge
-  - project_group_hr_timesheet
-  - project_task_tag
-  - project_task_code
-  - project_department
-  - project_version
-  - project_timesheet_time_control
-  - project_parent_task_filter
-  - project_task_default_stage
-  - project_sequence
-  - project_task_related
+  - project_task_pull_request
+  - project_timeline
   - project_hr
-  - project_purchase_link
-  - project_type
+  - sale_project_reimbursement_cost
+  - project_task_default_stage
+  - project_task_material
+  - project_timeline_hr_timesheet
+  - project_task_code
+  - project_portal_task_visibility
+  - project_crm_postsale_automation
+  - project_task_related
+  - project_task_tag
+  - project_administrator_restricted_visibility
+  - project_task_note
   - project_group
-  - project_role
+  - project_analytic_code
+  - project_group_hr_timesheet
+  - project_tag_hierarchy
+  - project_milestone_status
+  - project_task_name_with_id
+  - project_key
   project-agile: []
   project-reporting: []
   purchase-reporting:
-  - purchase_comment_template
-  - purchase_packaging_report
-  - purchase_report_date_format
-  - purchase_report_payment_term
-  - purchase_order_report_grouped_by_vendor
   - purchase_report_shipping_address
+  - purchase_order_report_grouped_by_vendor
+  - purchase_comment_template
+  - purchase_report_date_format
   - purchase_report_hide_line
+  - purchase_report_payment_term
+  - purchase_packaging_report
   purchase-workflow:
-  - purchase_request_department
-  - purchase_tier_validation
-  - supplier_calendar
-  - purchase_reception_status
-  - purchase_order_line_menu
-  - purchase_fop_shipping
-  - purchase_order_approved
-  - purchase_partner_incoterm
-  - procurement_purchase_no_grouping
-  - purchase_tag
-  - purchase_invoice_status_line
-  - purchase_delivery_split_date
-  - purchase_sale_link_by_origin
-  - purchase_request_tier_validation
-  - purchase_order_uninvoiced_amount_line
-  - purchase_order_type
-  - purchase_no_rfq
-  - purchase_force_invoiced
-  - purchase_order_qty_change_no_recompute
-  - purchase_order_secondary_unit
-  - purchase_start_end_dates
-  - purchase_order_line_deep_sort
-  - purchase_allowed_product
-  - procurement_purchase_requisition_generation_dropshipping
-  - purchase_manual_currency
-  - product_supplier_code_purchase
-  - purchase_mass_mail
-  - purchase_requisition_order_remaining_qty
-  - purchase_requisition_tier_validation
-  - procurement_purchase_sale_no_grouping
-  - purchase_stock_secondary_unit
-  - purchase_order_line_stock_available
-  - purchase_order_supplierinfo_update
-  - purchase_warn_message
-  - procurement_purchase_requisition_generation
-  - purchase_request
-  - purchase_order_archive
-  - purchase_blanket_order
-  - purchase_default_terms_conditions
-  - purchase_partner_selectable_option
-  - purchase_order_type_dashboard
-  - purchase_requisition_multiple_vendor
-  - purchase_last_price_info
-  - purchase_location_by_line
-  - purchase_all_shipments
-  - purchase_order_line_sequence
-  - purchase_reception_notify
-  - purchase_security
-  - purchase_stock_price_unit_sync
-  - purchase_exception
-  - purchase_order_weight_volume
+  - purchase_order_date_approve_editable
   - purchase_stock_manual_currency
-  - purchase_order_product_recommendation
-  - product_supplierinfo_disable_autocreation
+  - purchase_requisition_tier_validation
+  - purchase_order_type
   - purchase_advance_payment
-  - purchase_order_general_discount
-  - purchase_cancel_reason
-  - purchase_deposit
-  - purchase_lot
   - sale_purchase_force_vendor
-  - purchase_v12_control_menu
-  - purchase_invoice_plan
-  - purchase_manual_delivery
-  - purchase_invoice_method
-  - purchase_stock_packaging
-  - purchase_open_qty
-  - purchase_stock_reception_status
-  - purchase_reception_status_line
-  - purchase_order_uninvoiced_amount
+  - purchase_order_supplierinfo_update
+  - purchase_triple_discount
+  - purchase_merge
+  - purchase_default_terms_conditions
   - purchase_commercial_partner
-  pwa-builder: []
+  - purchase_order_approved
+  - purchase_advance_payment_line
+  - purchase_force_invoiced
+  - purchase_request
+  - purchase_v12_control_menu
+  - purchase_last_price_info
+  - purchase_requisition_multiple_vendor
+  - purchase_no_rfq
+  - purchase_stock_secondary_unit
+  - purchase_blanket_order
+  - purchase_start_end_dates
+  - product_supplierinfo_disable_autocreation
+  - purchase_partner_selectable_option
+  - purchase_request_tier_validation
+  - purchase_manual_delivery
+  - purchase_exception
+  - procurement_purchase_no_grouping
+  - purchase_order_line_deep_sort
+  - purchase_invoice_method
+  - purchase_order_type_dashboard
+  - purchase_requisition_order_remaining_qty
+  - purchase_order_line_import_sheet_file
+  - purchase_order_uninvoiced_amount
+  - purchase_order_product_recommendation
+  - purchase_sale_link_by_origin
+  - supplier_calendar
+  - purchase_tier_validation
+  - purchase_deposit
+  - purchase_order_uninvoiced_amount_line
+  - purchase_tag
+  - purchase_stock_reception_status
+  - purchase_delivery_split_date
+  - purchase_cancel_reason
+  - purchase_order_weight_volume
+  - purchase_transport_mode
+  - purchase_warn_message
+  - purchase_reception_threshold
+  - purchase_invoice_plan
+  - purchase_order_general_discount
+  - purchase_order_secondary_unit
+  - purchase_manual_currency
+  - purchase_billing_address
+  - purchase_partner_incoterm
+  - purchase_stock_price_unit_sync
+  - purchase_reorder_control
+  - purchase_location_by_line
+  - purchase_reception_status
+  - purchase_all_shipments
+  - purchase_mass_mail
+  - purchase_order_qty_change_no_recompute
+  - purchase_order_line_menu
+  - product_supplier_code_purchase
+  - procurement_purchase_sale_no_grouping
+  - purchase_reception_status_line
+  - purchase_stock_packaging
+  - procurement_purchase_requisition_generation_dropshipping
+  - purchase_lot
+  - purchase_invoice_status_line
+  - procurement_purchase_requisition_generation
+  - purchase_fop_shipping
+  - purchase_reception_notify
+  - purchase_allowed_product
+  - purchase_order_line_stock_available
+  - purchase_request_department
+  - purchase_open_qty
+  - purchase_security
+  - purchase_order_line_sequence
+  - purchase_order_archive
   queue:
+  - queue_job_cron_jobrunner
   - base_import_async
   - queue_job_subscribe
-  - queue_job_cron_jobrunner
+  - queue_job_cron
   - test_queue_job
   - queue_job
-  - queue_job_cron
   repair:
-  - repair_stock
-  - repair_picking_after_done
-  - repair_refurbish
-  - repair_quality_control
-  - repair_service
-  - repair_restrict_lot
-  - repair_order_template
-  - repair_quotation_manual_sync
-  - repair_timesheet
-  - repair_order_line_sequence
   - repair_type_product_destination
-  - repair_picking
+  - repair_restrict_lot
+  - repair_service
+  - repair_order_line_sequence
+  - repair_quality_control
+  - repair_refurbish
   - repair_substate
+  - repair_quotation_manual_sync
+  - repair_stock_move_menu
+  - repair_picking
+  - repair_timesheet
   - repair_type
+  - repair_picking_after_done
+  - repair_order_template
   - base_repair_config
+  - repair_stock
   report-print-send:
-  - base_report_to_printer
   - printer_zpl2
+  - base_report_to_printer
   reporting-engine:
-  - sql_export
-  - report_qweb_parameter
-  - report_qweb_pdf_watermark
-  - report_xlsx_helper
-  - sql_export_excel
   - report_csv
-  - report_async
-  - report_xml
-  - sql_export_mail
-  - sql_request_abstract
-  - report_xlsx
-  - report_py3o
-  - report_layout_config
-  - kpi
-  - bi_view_editor
-  - report_qweb_signer
-  - base_comment_template
-  - bi_sql_editor
-  - report_qweb_field_option
-  - report_qweb_element_page_visibility
-  - bi_view_editor_spreadsheet_dashboard
-  - report_substitute
-  - report_text_format_option
   - report_wkhtmltopdf_param
+  - kpi
+  - report_xlsx_helper
+  - report_py3o
+  - report_qweb_signer
+  - sql_export_mail
+  - report_async
+  - report_qweb_pdf_watermark
+  - bi_view_editor
+  - report_qweb_element_page_visibility
+  - bi_sql_editor
+  - report_substitute
+  - report_qweb_parameter
+  - report_xlsx
+  - report_xml
+  - base_comment_template
+  - sql_export
+  - report_printed_flag
+  - report_qweb_field_option
+  - report_layout_config
+  - report_text_format_option
+  - sql_request_abstract
+  - sql_export_excel
+  - bi_view_editor_spreadsheet_dashboard
   resource: []
   rest-api: []
   rest-framework:
+  - fastapi_log
   - graphql_base
+  - fastapi_auth_api_key
+  - fastapi
+  - fastapi_log_mail
+  - api_log_mail
   - graphql_demo
   - pydantic
-  - fastapi
+  - api_log
   rma:
-  - rma_repair
   - rma_lot
+  - rma_sale
+  - rma_repair
   - rma
   - product_warranty
-  - rma_sale
   role-policy: []
   runbot-addons: []
+  sale-blanket: []
   sale-channel: []
   sale-financial: []
+  sale-prebook: []
   sale-promotion:
-  - loyalty_partner_applicability
-  - coupon_chatter
   - loyalty_card_fixed_expiration_date
+  - sale_loyalty_partner_applicability
+  - sale_loyalty_limit
+  - loyalty_partner_applicability
+  - sale_loyalty_incompatibility
+  - loyalty_incompatibility
+  - coupon_chatter
+  - sale_loyalty_order_line_link
+  - loyalty_limit
   sale-reporting:
+  - sale_report_salesman
   - sale_quotation_builder
-  - sale_layout_category_hide_detail
-  - sale_order_line_position
   - sale_order_report_product_image
   - sale_comment_template
+  - sale_order_line_position
+  - sale_layout_category_hide_detail
   - sale_report_salesperson_from_partner
-  - sale_report_salesman
+  - sale_order_weight
   sale-workflow:
-  - sale_commercial_partner
-  - sale_start_end_dates
+  - sale_order_carrier_auto_assign
+  - sale_validity_auto_cancel
+  - portal_sale_personal_data_only
+  - sale_order_line_tag
+  - sale_invoice_frequency
+  - sale_order_invoice_amount
+  - sale_multi_template_application
+  - sale_stock_cancel_restriction
+  - sale_auto_remove_zero_quantity_lines
+  - sale_order_secondary_unit
   - sale_order_price_recalculation
+  - sale_stock_picking_blocking
+  - sale_order_lot_selection
+  - sale_block_no_stock
+  - partner_contact_sale_info_propagation
+  - sale_order_line_note
+  - sale_cancel_reason
+  - sale_automatic_workflow
+  - sale_stock_line_sequence
+  - sale_procurement_group_by_line
+  - sale_product_multi_add
+  - sale_readonly_security
+  - sale_order_line_description
+  - sale_triple_discount
+  - sale_order_line_price_history
+  - sale_elaboration
+  - sale_manual_delivery
+  - sale_order_line_sequence
+  - sale_advance_payment
+  - sale_promotion_rule
+  - sale_stock_secondary_unit
+  - sale_stock_picking_note
+  - sale_fixed_discount
   - sale_force_invoiced_quantity
+  - sale_purchase_procurement_group_by_line
+  - sale_order_general_discount
+  - sale_order_line_menu
+  - sale_order_lot_generator
+  - sale_order_warn_message
+  - sale_exception_holidays_public
+  - sale_force_whole_invoiceability
+  - sale_automatic_workflow_stock
+  - sale_order_revision
+  - sale_order_line_cancel
+  - sale_order_line_multi_warehouse
+  - sales_team_invoiced_target_domain
+  - sale_discount_display_amount
+  - sale_delivery_split_date
+  - sale_partner_selectable_option
+  - sale_pricelist_global_rule
+  - sale_order_merge
+  - sale_quotation_number
+  - sale_order_report_without_price
+  - sale_payment_sheet
+  - sale_tier_validation
+  - sale_attached_product
+  - sale_shipping_info_helper
+  - sale_stock_delivery_state
+  - sales_team_security_sale
+  - sale_order_line_input
+  - sale_invoice_policy
   - sale_substate
   - sale_force_invoiced
-  - sale_partner_selectable_option
-  - sale_order_general_discount
-  - sale_order_invoice_amount
-  - sale_stock_cancel_restriction
-  - sale_discount_display_amount
-  - sale_order_priority
-  - sale_order_line_input
-  - sale_partner_address_restrict
-  - sale_order_line_date
-  - sale_partner_order_template
-  - partner_contact_sale_info_propagation
-  - sale_fixed_discount
-  - sale_order_line_tag
-  - sale_shipping_info_helper
-  - sale_readonly_security
-  - sale_exception
-  - sales_team_security_sale
-  - sale_payment_sheet
-  - portal_sale_personal_data_only
-  - sale_advance_payment
   - sale_order_product_recommendation
-  - sale_promotion_rule
-  - sale_attached_product
-  - sale_order_type_confirm_message
-  - sale_delivery_split_date
   - sale_blanket_order
-  - sale_manual_delivery
-  - sale_partner_incoterm
-  - sale_order_type
-  - sale_sourced_by_line
-  - sales_team_invoiced_target_domain
-  - sale_force_whole_invoiceability
-  - sale_order_qty_change_no_recompute
-  - sale_order_lot_selection
-  - product_form_sale_link
-  - sale_order_archive
-  - sales_team_security
-  - sale_stock_secondary_unit
-  - partner_sale_pivot
-  - sale_product_set
-  - sale_quotation_number
   - sale_global_discount
-  - sale_automatic_workflow
-  - sale_stock_picking_note
-  - sale_order_lot_generator
-  - sale_elaboration
-  - sale_tier_validation
-  - sale_product_multi_add
-  - sale_automatic_workflow_stock
-  - sale_exception_holidays_public
-  - sale_stock_delivery_state
-  - sale_order_invoicing_finished_task
-  - sale_order_product_availability_inline
-  - sale_order_partner_no_autofollow
-  - sale_invoice_blocking
-  - sale_validity_auto_cancel
-  - sale_block_no_stock
-  - sale_procurement_group_by_line
-  - sale_stock_picking_blocking
+  - sale_order_archive
+  - sales_team_security_crm
+  - sale_partner_incoterm
+  - product_form_sale_link
+  - sale_commercial_partner
+  - sale_order_product_assortment
+  - sale_restricted_qty
+  - sale_order_qty_change_no_recompute
+  - sale_packaging_default
+  - sale_last_price_info
+  - sale_partner_pricelist
+  - sales_team_security
+  - sale_order_type_confirm_message
   - sale_delivery_state
   - sale_partner_utm_source
-  - sale_pricelist_global_rule
-  - sale_order_line_price_history
-  - sale_multi_template_application
-  - sales_team_security_crm
+  - sale_order_line_date
+  - partner_sale_pivot
+  - sale_start_end_dates
+  - sale_order_type
+  - sale_order_invoicing_finished_task
+  - sale_sourced_by_line
+  - sale_order_priority
+  - sale_order_partner_no_autofollow
+  - sale_partner_order_template
   - product_supplierinfo_for_customer_sale
-  - sale_order_secondary_unit
-  - sale_order_warn_message
+  - sale_exception
+  - sale_product_configurator_widget_product_label
   - sale_resource_booking
-  - sale_invoice_frequency
-  - sale_order_product_assortment
-  - sale_invoice_policy
-  - sale_order_revision
-  - sale_order_carrier_auto_assign
-  - sale_cancel_reason
+  - portal_sale_confirm_require_login
+  - sale_order_product_availability_inline
+  - sale_invoice_blocking
+  - sale_product_set
+  - sale_stock_picking_validation_blocking
   - sale_invoice_plan
-  - sale_order_line_menu
-  - sale_order_line_sequence
+  - sale_partner_address_restrict
   search-engine: []
   server-auth:
   - auth_oidc
-  - password_security
-  - auth_admin_passkey
-  - auth_jwt
-  - users_ldap_groups
-  - auth_api_key
-  - user_log_view
-  - users_ldap_populate
+  - auth_user_case_insensitive
   - auth_api_key_group
-  - auth_signup_verify_email
+  - users_ldap_groups
   - auth_api_key_server_env
-  - auth_oauth_autologin
+  - auth_ldaps
+  - password_security
+  - users_ldap_mail
+  - auth_oauth_multi_token
+  - users_ldap_populate
   - auth_saml
+  - auth_signup_verify_email
+  - auth_api_key
+  - impersonate_login
+  - auth_admin_passkey
+  - auth_admin_passkey_totp_mail_enforce
+  - auth_oauth_autologin
+  - auth_jwt
   - auth_session_timeout
   - apikey_scope_editable
-  - auth_oauth_multi_token
-  - auth_ldaps
-  - auth_admin_passkey_totp_mail_enforce
-  - auth_user_case_insensitive
-  - impersonate_login
+  - user_log_view
   server-backend:
-  - server_action_navigate
-  - base_import_match
-  - base_external_dbsource
   - base_user_role_company
-  - base_user_role
   - base_user_role_history
+  - base_external_dbsource
+  - server_action_navigate
   - base_global_discount
+  - base_user_role
   - base_external_dbsource_sqlite
+  - base_external_dbsource_mysql
+  - base_import_match
   server-brand:
-  - hr_expense_remove_mobile_link
   - disable_odoo_online
-  - portal_odoo_debranding
   - remove_odoo_enterprise
+  - portal_odoo_debranding
+  - hr_expense_remove_mobile_link
   server-env:
-  - server_environment_autocreate
+  - server_environment_ir_config_parameter
+  - data_encryption
+  - server_environment_data_encryption
   - server_environment
   - mail_environment
   - mail_environment_office365
-  - server_environment_ir_config_parameter
-  - data_encryption
+  - server_environment_autocreate
   server-tools:
-  - module_change_auto_install
-  - server_action_logging
-  - slow_statement_logger
-  - auto_backup
-  - base_name_search_improved
-  - base_cron_exclusion
-  - fetchmail_notify_error_to_sender_test
+  - base_sparse_field_list_support
   - base_force_record_noupdate
-  - fetchmail_notify_error_to_sender
-  - base_fontawesome
-  - tracking_manager_domain
-  - fetchmail_attach_from_folder
-  - module_analysis
-  - html_text
-  - session_db
-  - sentry
-  - onchange_helper
-  - rpc_helper
-  - test_auditlog
-  - base_model_restrict_update
+  - autovacuum_message_attachment
   - base_m2m_custom_field
-  - database_cleanup
+  - server_action_logging
+  - rpc_helper
+  - base_view_inheritance_extension
+  - base_name_search_improved
+  - fetchmail_attach_from_folder
   - base_search_fuzzy
+  - base_time_window
+  - bus_alt_connection
+  - base_write_diff
+  - auto_backup
+  - mail_template_attachment_per_lang
+  - database_cleanup
+  - base_technical_user
+  - scheduler_error_mailer
+  - auditlog
+  - attachment_queue
+  - upgrade_analysis
   - base_exception
+  - base_model_restrict_update
+  - base_sequence_option
+  - module_analysis
+  - sentry
+  - base_fontawesome
+  - base_fontawesome_web_editor
+  - onchange_helper
+  - module_auto_update
+  - html_text
+  - sequence_python
+  - fetchmail_notify_error_to_sender
+  - fetchmail_notify_error_to_sender_test
+  - module_change_auto_install
+  - base_cron_exclusion
+  - session_db
+  - tracking_manager_domain
+  - jsonifier
   - tracking_manager
+  - test_auditlog
+  - attachment_logging
+  - iap_alternative_provider
+  - slow_statement_logger
   - base_partition
   - dbfilter_from_header
-  - base_technical_user
-  - base_sequence_option
-  - upgrade_analysis
-  - base_sparse_field_list_support
-  - scheduler_error_mailer
-  - jsonifier
-  - auditlog
-  - iap_alternative_provider
-  - module_auto_update
-  - base_view_inheritance_extension
-  - attachment_queue
+  - auto_backup_fs_file
   server-ux:
-  - base_revision
-  - base_tier_validation
-  - mail_message_destiny_link_template
-  - base_menu_visibility_restriction
   - sequence_reset_period
-  - base_tier_validation_forward
-  - base_technical_features
-  - multi_step_wizard
-  - mail_suggested_recipient_unchecked
-  - base_tier_validation_formula
-  - server_action_mass_edit
   - barcode_action
+  - base_cancel_confirm
+  - base_menu_visibility_restriction
+  - mail_suggested_recipient_unchecked
+  - base_substate
+  - base_tier_validation_forward
+  - base_tier_validation_server_action
+  - server_action_mass_edit
+  - multi_step_wizard
+  - base_revision
+  - base_technical_features
+  - base_export_manager
+  - base_tier_validation
+  - base_tier_validation_formula
+  - date_range
+  - document_quick_access
+  - date_range_account
+  - mail_message_destiny_link_template
+  - base_optional_quick_create
+  - base_import_security_group
   - base_search_custom_field_filter
   - announcement
-  - base_import_security_group
-  - base_substate
-  - date_range
-  - base_optional_quick_create
-  - base_cancel_confirm
-  - document_quick_access
-  - base_tier_validation_server_action
-  - base_export_manager
-  - date_range_account
   shift-planning:
-  - hr_shift
   - hr_shift_holidays_public
+  - hr_shift
   sign:
-  - agreement_sign_oca
-  - maintenance_sign_oca
   - sign_oca
+  - maintenance_sign_oca
+  - agreement_sign_oca
+  - project_task_sign_oca
   social:
-  - mail_autogenerated_header
-  - mail_partner_forwarding
-  - mass_mailing_event_registration_exclude
-  - mail_activity_reminder
-  - mail_outbound_static
-  - mail_gateway
-  - mail_quoted_reply
-  - base_search_mail_content
-  - mail_partner_opt_out
-  - mail_composer_cc_bcc_account
-  - mail_print
-  - mail_gateway_whatsapp
-  - mail_tracking
-  - mail_show_follower
-  - mail_template_substitute
+  - mail_layout_force
   - mail_activity_cancel_tracking
   - mail_activity_board
-  - mass_mailing_list_dynamic
-  - mail_no_user_assign_notification
-  - mute_notification_user_autosubscribe
+  - mail_quoted_reply
+  - mail_partner_forwarding
+  - mail_activity_done
   - mail_debrand
+  - mail_autogenerated_header
+  - mail_composer_cc_bcc
+  - mail_optional_autofollow
+  - social_media_x_sync
+  - mass_mailing_custom_unsubscribe
+  - mail_partner_opt_out
+  - mail_notification_custom_subject
+  - mass_mailing_partner
+  - mail_composer_cc_bcc_account
+  - mail_tracking
+  - social_media_calendar
+  - social_media_advertising
+  - mail_attach_existing_attachment_account
+  - mail_show_follower
+  - mail_optional_follower_notification
+  - mail_disable_follower_notification
+  - social_media_linkedin_sync
+  - base_user_signature
+  - base_search_mail_content
+  - mail_tracking_mass_mailing
+  - mail_forward
+  - social_media_base
+  - mail_activity_team
   - mail_autosubscribe
+  - social_media_x
+  - mail_gateway
+  - mail_discuss_channel_unread_sort
+  - mail_no_user_assign_notification
+  - social_media_linkedin
+  - mute_notification_user_autosubscribe
   - mail_attach_existing_attachment
   - mail_layout_preview
-  - mail_activity_done
-  - mail_composer_cc_bcc
-  - mail_tracking_mass_mailing
-  - mail_activity_team
-  - mail_forward
-  - mail_tracking_mailgun
-  - mass_mailing_partner
-  - mail_restrict_follower_selection
-  - mail_disable_follower_notification
-  - mass_mailing_resend
+  - mail_template_substitute
+  - mail_activity_reply_creator
+  - mail_activity_reminder
+  - mail_server_by_user
   - mail_send_confirmation
-  - mail_optional_autofollow
-  - mail_attach_existing_attachment_account
-  - mail_notification_custom_subject
-  - mass_mailing_custom_unsubscribe
-  - mail_optional_follower_notification
+  - mass_mailing_resend
+  - mass_mailing_event_registration_exclude
+  - mail_gateway_whatsapp
+  - social_media_sync
+  - mass_mailing_list_dynamic
+  - mail_tracking_mailgun
+  - social_media_advertising_linkedin
+  - outgoing_email_by_model
+  - mail_history_mark_unread
+  - mail_restrict_follower_selection
+  - mail_outbound_static
+  - mail_print
   spreadsheet:
-  - spreadsheet_oca
   - spreadsheet_dashboard_oca
+  - spreadsheet_oca
   stock-logistics-availability:
-  - stock_free_quantity
-  - stock_available_immediately
-  - sale_stock_available_info_popup
-  - stock_available
   - stock_quant_available_quantity
   - stock_available_base_exclude_location
+  - sale_stock_available_info_popup
+  - stock_available_immediately
+  - stock_free_quantity
   - stock_available_mrp
+  - stock_available
   stock-logistics-barcode:
-  - barcodes_generator_location
-  - product_multi_barcode
-  - barcodes_generator_abstract
   - stock_picking_product_barcode_report
+  - barcodes_generator_abstract
+  - barcodes_generator_package
+  - product_multi_barcode
+  - barcodes_generator_location
   - barcodes_generator_product
   stock-logistics-interfaces: []
   stock-logistics-orderpoint:
   - stock_orderpoint_generator
   stock-logistics-reporting:
-  - stock_picking_report_valued
-  - delivery_line_sale_line_position
-  - stock_picking_comment_template
-  - stock_quant_history_queued
   - stock_move_pivot_total_price
-  - stock_picking_report_external_note
-  - stock_move_value_report
+  - stock_delivery_note
+  - delivery_line_sale_line_position
+  - stock_picking_report_printed_flag
   - stock_quant_history
+  - stock_report_partner_ref
+  - stock_picking_report_salesperson
+  - stock_picking_report_summary
+  - stock_picking_report_header_repeater
+  - stock_quant_history_queued
+  - stock_picking_report_delivery_driver
   - stock_quantity_history_location
+  - stock_product_demand_info
+  - stock_picking_comment_template
   - stock_picking_report_custom_description
+  - stock_picking_operations_multilang
+  - stock_picking_report_external_note
+  - stock_picking_report_valued
+  - stock_picking_report_internal_delivery_address
+  - stock_move_value_report
   stock-logistics-request:
-  - stock_request_stage
-  - stock_request_direction
-  - stock_request_mrp
   - stock_request_kanban
+  - stock_request_direction
   - stock_request
   - stock_request_submit
+  - stock_request_mrp
   - stock_request_picking_type
+  - stock_request_stage
   - stock_request_purchase
+  - stock_request_analytic
   stock-logistics-tracking: []
   stock-logistics-transport:
+  - stock_location_address_purchase
   - tms_product
-  - stock_location_address
-  - tms_expense
+  - tms_account
   - tms_purchase
   - tms_sale
-  - tms_account_asset
-  - tms_account
   - tms
+  - tms_account_asset
+  - shipment_advice
+  - tms_expense
+  - stock_dock
+  - stock_depot
+  - stock_location_address
   stock-logistics-warehouse:
-  - stock_location_lockdown
-  - stock_picking_volume
-  - stock_inventory_preparation_filter
-  - stock_quant_reservation_info
-  - stock_location_position
-  - stock_demand_estimate_matrix
-  - product_route_profile
-  - stock_picking_volume_packaging
-  - stock_inventory
-  - stock_reserve
-  - stock_change_qty_reason
-  - stock_archive_constraint
-  - stock_demand_estimate
-  - stock_search_supplierinfo_code
-  - account_move_line_stock_info
-  - account_move_line_product
-  - stock_quant_reservation_info_mrp
-  - stock_secondary_unit
-  - stock_inventory_discrepancy
-  - stock_helper
   - stock_route_mto
+  - stock_quant_reservation_info_mrp
   - stock_quant_manual_assign
   - stock_warehouse_calendar
-  - base_product_merge
-  - stock_picking_show_linked
   - stock_mts_mto_rule
+  - stock_mts_mto_mrp_rule
+  - stock_search_supplierinfo_code
+  - stock_picking_volume_packaging
+  - stock_vlm_mgmt_kardex
+  - stock_demand_estimate
+  - product_route_profile
+  - stock_change_qty_reason
+  - stock_inventory_count_to_zero
   - stock_packaging_calculator
   - stock_account_change_qty_reason
+  - stock_inventory_discrepancy
+  - stock_location_lockdown
   - stock_removal_location_by_priority
+  - stock_inventory_preparation_filter
+  - stock_exception
+  - stock_location_position
+  - stock_picking_show_linked
+  - stock_demand_estimate_matrix
+  - stock_helper
+  - account_move_line_product
+  - stock_cycle_count
+  - account_move_line_stock_info
+  - stock_secondary_unit
+  - stock_location_zone
   - stock_putaway_product_template
   - scrap_reason_code
+  - stock_reserve
+  - stock_inventory
+  - stock_quant_reservation_info
+  - base_product_merge
+  - stock_picking_volume
+  - stock_move_location
   - procurement_auto_create_group
-  - stock_location_zone
+  - stock_reserve_sale
+  - stock_picking_procure_method
+  - stock_archive_constraint
+  - stock_vlm_mgmt
   stock-logistics-workflow:
-  - stock_picking_mass_action
-  - stock_move_forced_lot
-  - stock_scrap_tier_validation
-  - stock_picking_filter_lot
   - stock_picking_send_by_mail
-  - stock_picking_show_backorder
-  - stock_landed_costs_priority
-  - stock_lot_production_date
-  - stock_account_show_automatic_valuation
-  - stock_receipt_lot_info
-  - delivery_procurement_group_carrier
-  - sale_planned_consumed_date
-  - stock_picking_show_return
-  - stock_move_quantity_product_uom
-  - stock_account_product_run_fifo_hook
-  - stock_production_lot_active
-  - purchase_stock_picking_invoice_link
-  - stock_scrap_tier_validation_mrp
-  - sale_order_global_stock_route
-  - stock_restrict_by_planned_consumed_date
-  - stock_valuation_layer_usage
-  - stock_picking_batch_print_pickings
-  - stock_product_security
-  - stock_lot_scrap
-  - stock_picking_group_by_partner_by_carrier
-  - stock_auto_move
-  - stock_move_line_reference_link
-  - stock_push_delay
-  - stock_picking_sale_order_link
-  - stock_picking_origin_reference_sale
-  - stock_no_negative
-  - stock_lock_lot
   - stock_picking_origin_reference_purchase
-  - stock_picking_kind
   - stock_picking_back2draft
-  - stock_picking_auto_create_lot
-  - stock_split_picking
+  - stock_lock_lot
+  - stock_picking_portal_owner
+  - stock_picking_kind
+  - stock_move_propagate_first_move
   - stock_quant_package_dimension
-  - stock_picking_return_lot
-  - stock_quant_package_product_packaging
-  - stock_move_backdating
-  - stock_picking_auto_create_lot_sequence
-  - stock_picking_warn_message
-  - stock_move_planned_consumed_date
-  - stock_picking_group_by_base
-  - stock_picking_invoice_link
-  - stock_picking_partner_note
-  - stock_restrict_lot
   - stock_picking_line_sequence
-  - stock_picking_return_restricted_qty
-  - stock_lot_on_hand_first
-  - stock_picking_origin_reference
-  - stock_putaway_hook
+  - stock_picking_filter_lot
+  - stock_split_picking
+  - stock_picking_group_by_partner_by_carrier
+  - stock_picking_warn_message
+  - stock_quant_package_product_packaging
+  - stock_receipt_lot_info
+  - stock_picking_mass_action
+  - stock_move_actual_date
+  - stock_landed_costs_priority
+  - sale_planned_consumed_date
+  - stock_picking_portal
+  - stock_lot_scrap
+  - stock_scrap_tier_validation
+  - stock_picking_import_serial_number
+  - stock_picking_partner_note
+  - stock_move_quantity_product_uom
   - product_cost_price_avco_sync
-  - stock_picking_supplier_ref
+  - stock_account_show_automatic_valuation
+  - stock_picking_origin_state
+  - stock_putaway_hook
+  - stock_valuation_layer_usage
   - stock_picking_purchase_order_link
+  - stock_picking_group_by_base
+  - stock_production_lot_active
+  - stock_push_delay
+  - stock_lot_on_hand_first
+  - purchase_stock_picking_invoice_link
+  - stock_move_planned_consumed_date
+  - stock_picking_origin_reference_sale
+  - stock_scrap_tier_validation_mrp
+  - stock_picking_batch_print_pickings
+  - stock_picking_origin_reference
+  - stock_picking_show_backorder
+  - stock_no_negative
+  - stock_move_line_qty_picked
+  - stock_picking_supplier_ref
+  - delivery_procurement_group_carrier
+  - stock_restrict_by_planned_consumed_date
+  - stock_picking_tier_validation
+  - stock_picking_carrier
+  - sale_stock_restocking_fee_invoicing
+  - stock_picking_return_restricted_qty
+  - stock_interwarehouse_transfer
+  - stock_lot_production_date
+  - stock_restrict_lot
+  - stock_move_line_reference_link
+  - stock_picking_mrp_mass_production_order
+  - stock_product_security
+  - sale_order_global_stock_route
+  - stock_picking_return_lot
+  - stock_picking_invoice_link
+  - stock_picking_auto_create_lot
+  - stock_picking_sale_order_link
+  - stock_move_backdating
+  - stock_picking_show_return
+  - stock_picking_auto_create_lot_sequence
+  - stock_account_product_run_fifo_hook
+  - stock_auto_move
+  - stock_move_forced_lot
   stock-weighing:
   - web_widget_remote_measure_utilcell
   - web_widget_remote_measure
   storage:
-  - storage_backend
-  - fs_attachment
-  - fs_product_brand_multi_image
-  - fs_base_multi_media
-  - fs_product_multi_image
+  - fs_product_multi_media
   - fs_base_multi_image
   - fs_file_demo
-  - fs_image_thumbnail
-  - fs_storage
   - fs_file
+  - storage_backend
   - fs_attachment_s3
+  - fs_attachment
+  - fs_image_thumbnail
+  - fs_product_multi_image
+  - storage_backend_sftp_environment
+  - storage_backend_environment
+  - storage_backend_sftp
+  - fs_attachment_s3_environment
+  - fs_attachment_environment
   - image_tag
+  - fs_base_multi_media
+  - fs_storage_environment
+  - fs_storage
   - fs_image
-  - fs_product_multi_media
+  - fs_product_brand_multi_image
   survey:
   - survey_skip_start
-  - survey_result_mail
-  - survey_certification_py3o
-  - survey_contact_generation
-  - survey_legal
-  - survey_resource_booking
-  - survey_sale_generation
-  - survey_partner_representative
+  - survey_contact_generation_model_selection
   - survey_multi_company
-  - survey_question_type_binary
   - survey_certification_sending
-  - survey_answer_generation
-  - survey_next_survey_update_partner
-  - survey_crm_sale_generation
+  - survey_result_mail
   - survey_crm_generation
+  - survey_crm_generation_model_selection
+  - survey_next_survey_update_partner
+  - survey_resource_booking
+  - survey_crm_sale_generation
+  - survey_question_type_model_selection
+  - survey_partner_representative
+  - survey_certification_py3o
+  - survey_question_type_binary
+  - survey_legal
   - partner_survey
+  - survey_sale_generation
+  - survey_contact_generation
+  - survey_answer_generation
+  sustainability:
+  - sustainability_account_asset_management
+  - sustainability_point_of_sale
+  - sustainability_purchase_stock
+  - sustainability_spreadsheet_dashboard
+  - sustainability_hr_expense_report
+  - sustainability_purchase
+  - sustainability_mis_builder
+  - sustainability_product_label_print
+  - sustainability
+  - sustainability_employee_commuting
+  - sustainability_website_sale
+  - sustainability_stock
   timesheet:
-  - hr_timesheet_task_domain
-  - hr_timesheet_task_stage
-  - hr_timesheet_autofill_project_off
-  - crm_timesheet
-  - hr_timesheet_editable_top
-  - sale_timesheet_rounded
-  - hr_timesheet_employee_analytic_tag
-  - hr_timesheet_date_order_desc
-  - hr_timesheet_type_non_billable
-  - hr_timesheet_sheet_autodraft
-  - hr_timesheet_task_required
-  - sale_timesheet_line_exclude
-  - hr_timesheet_calendar
-  - project_task_analytic_propagation
-  - sale_timesheet_timeline
-  - hr_timesheet_time_type
-  - hr_timesheet_begin_end
   - hr_timesheet_sheet
+  - sale_timesheet_timeline
+  - hr_timesheet_employee_analytic_tag
+  - project_timesheet_holidays_editable
+  - hr_timesheet_report
+  - hr_timesheet_calendar
   - hr_timesheet_unusual_days
+  - hr_timesheet_begin_end
+  - hr_timesheet_task_stage
+  - hr_timesheet_task_required
+  - hr_timesheet_portal
+  - hr_timesheet_sheet_autodraft
+  - sale_timesheet_line_exclude
+  - project_timesheet_billable_per_line
+  - sale_timesheet_rounded
+  - crm_timesheet
+  - project_task_analytic_propagation
+  - hr_timesheet_date_order_desc
+  - hr_timesheet_task_domain
+  - hr_timesheet_type_non_billable
+  - hr_timesheet_time_type
+  - hr_timesheet_day_week
+  - hr_timesheet_editable_top
+  - hr_timesheet_autofill_project_off
   vertical-abbey: []
   vertical-agriculture: []
   vertical-association:
-  - website_membership_random_order
-  - website_membership_gamification
-  - membership_extension
   - membership_initial_fee
+  - website_membership_gamification
+  - website_membership_random_order
+  - membership_delegated_partner
   - contract_membership_delegated_partner
   - membership_variable_period
-  - membership_delegated_partner
+  - membership_extension
   vertical-community: []
-  vertical-construction: []
+  vertical-construction:
+  - bc3_importer
   vertical-cooperative-supermarket: []
   vertical-edition:
   - bookstore_mgmt_google_books_api
   - bookstore_mgmt
   vertical-education: []
   vertical-hotel:
-  - hotel_housekeeping
-  - report_hotel_restaurant
-  - report_hotel_reservation
-  - hotel_reservation
-  - hotel
   - hotel_restaurant
+  - hotel_housekeeping
+  - hotel
+  - report_hotel_reservation
+  - report_hotel_restaurant
+  - hotel_reservation
   vertical-isp: []
   vertical-medical: []
   vertical-ngo: []
   vertical-realestate: []
-  vertical-rental: []
+  vertical-rental:
+  - rental_product_pack
+  - sale_rental
+  - rental_base
   vertical-travel: []
   wallet: []
   web:
-  - web_widget_open_tab
-  - web_widget_url_advanced
-  - web_timeline
-  - web_search_with_and
-  - web_ir_actions_act_multi
-  - web_responsive
-  - web_save_discard_button
-  - web_widget_image_download
-  - web_widget_product_label_section_and_note
-  - web_widget_bokeh_chart
-  - web_widget_x2many_2d_matrix
-  - web_m2x_options
-  - web_widget_mpld3_chart
-  - web_remember_tree_column_width
-  - web_editor_class_selector
-  - web_dialog_size
-  - web_widget_plotly_chart
-  - web_theme_classic
-  - web_widget_section_and_note_text_scrollable
-  - web_no_bubble
-  - web_widget_domain_editor_dialog
-  - web_field_tooltip
-  - web_notify
-  - web_tree_duplicate
   - web_environment_ribbon
-  - web_widget_numeric_step
-  - web_tree_dynamic_colored_field
-  - web_widget_dropdown_dynamic
-  - web_group_expand
-  - web_favicon
-  - web_chatter_position
-  - web_tree_many2one_clickable
-  - web_pwa_customize
+  - web_widget_bokeh_chart
   - web_time_range_menu_custom
+  - web_widget_popover
+  - web_remember_tree_column_width
+  - web_action_conditionable
+  - web_ir_actions_act_multi
   - web_calendar_slot_duration
+  - web_widget_x2many_2d_matrix
+  - web_widget_domain_editor_dialog
+  - web_tree_many2one_clickable
   - web_company_color
+  - web_m2x_options_manager
+  - web_editor_class_selector
+  - web_no_bubble
+  - web_notify
+  - web_widget_open_tab
+  - web_timeline
+  - web_save_discard_button
+  - web_widget_plotly_chart
+  - web_chatter_position
+  - web_group_expand
+  - web_widget_section_and_note_text_scrollable
+  - web_widget_numeric_step
+  - web_widget_product_label_section_and_note
   - web_refresher
+  - web_field_tooltip
+  - web_m2x_options
+  - web_search_with_and
+  - web_tree_duplicate
+  - web_responsive
+  - web_widget_dropdown_dynamic
+  - web_dialog_size
+  - web_favicon
+  - web_widget_mpld3_chart
+  - web_tree_dynamic_colored_field
+  - web_pivot_computed_measure
+  - web_theme_classic
+  - web_widget_image_download
+  - web_font_size_report_layout
+  - web_pwa_customize
+  - web_widget_url_advanced
   web-api:
   - webservice
   - endpoint_auth_api_key
+  - webservice_server_env
   - endpoint_route_handler
   - endpoint
   web-api-contrib: []
+  web-app-shell: []
   webhook: []
   webkit-tools: []
   website:
-  - website_google_tag_manager
-  - website_breadcrumb
-  - website_snippet_marginless_gallery
+  - website_cookiebot
   - website_form_require_legal
+  - website_forum_subscription
+  - website_cookiefirst
+  - website_local_font
+  - website_require_login
+  - portal_invitation_by_website
   - website_whatsapp
   - website_snippet_big_button
-  - website_require_login
-  - website_forum_subscription
-  - website_menu_by_user_status
-  - website_legal_page
-  - website_cookiebot
-  - website_local_font
-  - website_crm_quick_answer
-  - website_conditional_visibility_user_group
   - website_odoo_debranding
-  - website_cookiefirst
+  - website_breadcrumb
+  - website_login_page_editable
+  - website_google_tag_manager
+  - website_legal_page
+  - website_recaptcha_v2_form
+  - website_recaptcha_v2
+  - website_conditional_visibility_user_group
+  - website_crm_quick_answer
+  - website_snippet_marginless_gallery
+  - website_menu_by_user_status
   website-cms: []
   website-themes: []
   wms:
-  - stock_warehouse_flow
   - stock_picking_type_shipping_policy
+  - stock_warehouse_flow
 shopinvader: {}
