@@ -16,10 +16,19 @@ account-financial-reporting:
     - oca 20.0
 account-financial-tools:
   modules:
+    - account_journal_restrict_mode
     - account_move_line_tax_editable
+    - account_move_post_date_user
     - account_usability
   remotes:
     oca: https://github.com/oca/account-financial-tools
+  merges:
+    - oca 20.0
+account-fiscal-rule:
+  modules:
+    - account_fiscal_position_vies_warning
+  remotes:
+    oca: https://github.com/oca/account-fiscal-rule
   merges:
     - oca 20.0
 account-invoicing:
@@ -198,11 +207,16 @@ manufacture:
     - oca 20.0
 multi-company:
   modules:
+    - account_invoice_inter_company
     - account_multicompany_easy_creation
     - base_multi_company
+    - crm_lost_reason_multi_company
     - crm_tag_multi_company
+    - crm_tag_multi_company_sale
     - partner_category_multi_company
+    - partner_category_multi_company_analytic
     - product_multi_company
+    - product_tag_multi_company
   remotes:
     oca: https://github.com/oca/multi-company
   merges:
@@ -270,6 +284,7 @@ product-attribute:
     - product_code_unique
     - product_manufacturer
     - product_set
+    - uom_alias
   remotes:
     oca: https://github.com/oca/product-attribute
   merges:
@@ -291,6 +306,7 @@ project:
     - oca 20.0
 purchase-workflow:
   modules:
+    - product_supplierinfo_purchase_contact
     - purchase_all_shipments
     - purchase_lot
     - purchase_order_internal_note
@@ -305,6 +321,13 @@ queue:
     - queue_job
   remotes:
     oca: https://github.com/oca/queue
+  merges:
+    - oca 20.0
+report-print-send:
+  modules:
+    - base_report_to_printer
+  remotes:
+    oca: https://github.com/oca/report-print-send
   merges:
     - oca 20.0
 reporting-engine:
@@ -363,6 +386,7 @@ server-ux:
     - date_range
     - developer_menu
     - filter_multi_user
+    - list_write_date
     - server_action_mass_edit
   remotes:
     oca: https://github.com/oca/server-ux
@@ -410,11 +434,19 @@ stock-logistics-workflow:
     oca: https://github.com/oca/stock-logistics-workflow
   merges:
     - oca 20.0
+storage:
+  modules:
+    - fs_storage
+  remotes:
+    oca: https://github.com/oca/storage
+  merges:
+    - oca 20.0
 timesheet:
   modules:
     - hr_employee_cost_history
     - hr_timesheet_amount_security
     - hr_timesheet_autofill_project_off
+    - hr_timesheet_portal
     - hr_timesheet_task_domain
     - sale_timesheet_invoice_link
   remotes:

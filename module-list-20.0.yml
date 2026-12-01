@@ -24,9 +24,12 @@ oca:
   account-financial-reporting:
   - account_tax_balance
   account-financial-tools:
+  - account_journal_restrict_mode
   - account_usability
+  - account_move_post_date_user
   - account_move_line_tax_editable
-  account-fiscal-rule: []
+  account-fiscal-rule:
+  - account_fiscal_position_vies_warning
   account-invoice-reporting: []
   account-invoicing:
   - account_invoice_triple_discount
@@ -172,7 +175,12 @@ oca:
   mis-builder-contrib: []
   module-composition-analysis: []
   multi-company:
+  - account_invoice_inter_company
+  - crm_tag_multi_company_sale
   - account_multicompany_easy_creation
+  - product_tag_multi_company
+  - crm_lost_reason_multi_company
+  - partner_category_multi_company_analytic
   - partner_category_multi_company
   - product_multi_company
   - crm_tag_multi_company
@@ -197,6 +205,7 @@ oca:
   product-attribute:
   - product_category_active
   - product_category_code
+  - uom_alias
   - product_attribute_value_avoid_auto_fill
   - product_code_unique
   - product_code_mandatory
@@ -222,6 +231,7 @@ oca:
   project-reporting: []
   purchase-reporting: []
   purchase-workflow:
+  - product_supplierinfo_purchase_contact
   - purchase_all_shipments
   - purchase_order_internal_note
   - purchase_order_line_menu
@@ -230,7 +240,8 @@ oca:
   queue:
   - queue_job
   repair: []
-  report-print-send: []
+  report-print-send:
+  - base_report_to_printer
   reporting-engine:
   - report_qweb_parameter
   - report_xlsx
@@ -276,6 +287,7 @@ oca:
   - base_cron_exclusion
   server-ux:
   - date_range
+  - list_write_date
   - server_action_mass_edit
   - developer_menu
   - filter_multi_user
@@ -313,12 +325,14 @@ oca:
   - stock_production_lot_active
   - sale_stock_picking_invoice_link
   stock-weighing: []
-  storage: []
+  storage:
+  - fs_storage
   survey: []
   sustainability: []
   tier-validation: []
   timesheet:
   - sale_timesheet_invoice_link
+  - hr_timesheet_portal
   - hr_timesheet_autofill_project_off
   - hr_timesheet_task_domain
   - hr_employee_cost_history
