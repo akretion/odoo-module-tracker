@@ -7,6 +7,13 @@ account-analytic:
     oca: https://github.com/oca/account-analytic
   merges:
     - oca 20.0
+account-closing:
+  modules:
+    - account_invoice_start_end_dates
+  remotes:
+    oca: https://github.com/oca/account-closing
+  merges:
+    - oca 20.0
 account-financial-reporting:
   modules:
     - account_tax_balance
@@ -38,6 +45,7 @@ account-invoicing:
     - account_invoice_subscription_per_contact
     - account_invoice_tax_required
     - account_invoice_triple_discount
+    - account_move_auto_post_ref
     - portal_account_personal_data_only
   remotes:
     oca: https://github.com/oca/account-invoicing
@@ -51,6 +59,13 @@ account-payment:
     oca: https://github.com/oca/account-payment
   merges:
     - oca 20.0
+account-reconcile:
+  modules:
+    - account_statement_base
+  remotes:
+    oca: https://github.com/oca/account-reconcile
+  merges:
+    - oca 20.0
 ak-odoo-incubator:
   modules:
     - order_confirm_block
@@ -58,6 +73,15 @@ ak-odoo-incubator:
     akretion: https://github.com/akretion/ak-odoo-incubator
   merges:
     - akretion 20.0
+bank-payment-alternative:
+  modules:
+    - account_payment_base_oca
+    - account_payment_base_oca_sale
+    - account_payment_batch_oca
+  remotes:
+    oca: https://github.com/oca/bank-payment-alternative
+  merges:
+    - oca 20.0
 community-data-files:
   modules:
     - base_bank_from_iban
@@ -78,6 +102,7 @@ credit-control:
 crm:
   modules:
     - crm_project_task
+    - crm_stage_mail
     - crm_stage_probability
   remotes:
     oca: https://github.com/oca/crm
@@ -152,6 +177,7 @@ knowledge:
   modules:
     - document_knowledge
     - document_page
+    - document_page_access_group
     - document_page_partner
     - document_page_reference
   remotes:
@@ -168,6 +194,7 @@ l10n-brazil:
     - oca 20.0
 l10n-france:
   modules:
+    - l10n_fr_department
     - l10n_fr_siret
     - l10n_fr_state
   remotes:
@@ -179,6 +206,7 @@ mail:
     - mail_activity_board
     - mail_gateway
     - mail_message_search
+    - mail_show_follower
   remotes:
     oca: https://github.com/oca/mail
   merges:
@@ -358,6 +386,13 @@ sale-workflow:
     - sales_team_security
   remotes:
     oca: https://github.com/oca/sale-workflow
+  merges:
+    - oca 20.0
+server-backend:
+  modules:
+    - base_user_role
+  remotes:
+    oca: https://github.com/oca/server-backend
   merges:
     - oca 20.0
 server-brand:
