@@ -23,6 +23,7 @@ account-financial-reporting:
     - oca 20.0
 account-financial-tools:
   modules:
+    - account_check_deposit
     - account_journal_restrict_mode
     - account_move_line_tax_editable
     - account_move_post_date_user
@@ -78,8 +79,20 @@ bank-payment-alternative:
     - account_payment_base_oca
     - account_payment_base_oca_sale
     - account_payment_batch_oca
+    - account_payment_mandate
+    - account_payment_mandate_sale
+    - account_payment_sepa_base
+    - account_payment_sepa_credit_transfer
+    - account_payment_sepa_direct_debit
   remotes:
     oca: https://github.com/oca/bank-payment-alternative
+  merges:
+    - oca 20.0
+brand:
+  modules:
+    - product_brand
+  remotes:
+    oca: https://github.com/oca/brand
   merges:
     - oca 20.0
 community-data-files:
@@ -111,10 +124,12 @@ crm:
 ddmrp:
   modules:
     - ddmrp
+    - ddmrp_adjustment
     - ddmrp_chatter
     - ddmrp_coverage_days
     - ddmrp_cron_actions_as_job
     - ddmrp_history
+    - ddmrp_product_replace
     - ddmrp_report_part_flow_index
     - ddmrp_warning
     - ddmrp_warning_as_job
@@ -136,6 +151,7 @@ dms:
     - dms_auto_classification
     - dms_field
     - dms_field_auto_classification
+    - dms_user_role
     - hr_dms_field
     - web_editor_media_dialog_dms
   remotes:
@@ -152,6 +168,8 @@ e-commerce:
     - oca 20.0
 event:
   modules:
+    - event_contact
+    - event_registration_mass_mailing
     - event_sale_free_no_invoiceable
     - partner_event
     - website_event_questions_by_ticket
@@ -161,6 +179,7 @@ event:
     - oca 20.0
 fleet:
   modules:
+    - fleet_vehicle_inspection
     - fleet_vehicle_service_activity
   remotes:
     oca: https://github.com/oca/fleet
@@ -180,6 +199,7 @@ knowledge:
     - document_page_access_group
     - document_page_partner
     - document_page_reference
+    - document_url
   remotes:
     oca: https://github.com/oca/knowledge
   merges:
@@ -194,7 +214,11 @@ l10n-brazil:
     - oca 20.0
 l10n-france:
   modules:
+    - account_payment_fr_lcr
+    - l10n_fr_account_payment_intl_credit_transfer
     - l10n_fr_department
+    - l10n_fr_department_oversea
+    - l10n_fr_hr_check_ssnid
     - l10n_fr_siret
     - l10n_fr_state
   remotes:
@@ -285,6 +309,7 @@ odoo-usability:
     - akretion 20.0
 partner-contact:
   modules:
+    - partner_capital
     - partner_category_security
     - partner_contact_department
     - partner_contact_gender
@@ -330,6 +355,13 @@ project:
     - project_task_stage_auto_state
   remotes:
     oca: https://github.com/oca/project
+  merges:
+    - oca 20.0
+purchase-reporting:
+  modules:
+    - purchase_order_report_hide_tax
+  remotes:
+    oca: https://github.com/oca/purchase-reporting
   merges:
     - oca 20.0
 purchase-workflow:
@@ -390,6 +422,8 @@ sale-workflow:
     - oca 20.0
 server-backend:
   modules:
+    - base_external_dbsource
+    - base_external_dbsource_mysql
     - base_user_role
   remotes:
     oca: https://github.com/oca/server-backend
@@ -411,6 +445,7 @@ server-tools:
     - base_cron_exclusion
     - base_view_inheritance_extension
     - scheduler_error_mailer
+    - tracking_manager
     - upgrade_analysis
   remotes:
     oca: https://github.com/oca/server-tools
@@ -448,6 +483,13 @@ stock-logistics-request:
     oca: https://github.com/oca/stock-logistics-request
   merges:
     - oca 20.0
+stock-logistics-reservation:
+  modules:
+    - stock_available_to_promise_release
+  remotes:
+    oca: https://github.com/oca/stock-logistics-reservation
+  merges:
+    - oca 20.0
 stock-logistics-warehouse:
   modules:
     - stock_demand_estimate
@@ -481,6 +523,7 @@ timesheet:
     - hr_employee_cost_history
     - hr_timesheet_amount_security
     - hr_timesheet_autofill_project_off
+    - hr_timesheet_partner
     - hr_timesheet_portal
     - hr_timesheet_task_domain
     - sale_timesheet_invoice_link

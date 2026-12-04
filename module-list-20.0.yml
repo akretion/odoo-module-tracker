@@ -27,6 +27,7 @@ oca:
   account-financial-tools:
   - account_usability
   - account_move_post_date_user
+  - account_check_deposit
   - account_journal_restrict_mode
   - account_move_line_tax_editable
   account-fiscal-rule:
@@ -52,11 +53,17 @@ oca:
   bank-payment: []
   bank-payment-alternative:
   - account_payment_base_oca
+  - account_payment_mandate_sale
+  - account_payment_sepa_base
+  - account_payment_sepa_direct_debit
+  - account_payment_sepa_credit_transfer
   - account_payment_base_oca_sale
   - account_payment_batch_oca
+  - account_payment_mandate
   bank-statement-import: []
   barcode-interface: []
-  brand: []
+  brand:
+  - product_brand
   business-requirement: []
   calendar: []
   cim: []
@@ -105,7 +112,9 @@ oca:
   - ddmrp
   - ddmrp_cron_actions_as_job
   - ddmrp_warning
+  - ddmrp_adjustment
   - ddmrp_warning_as_job
+  - ddmrp_product_replace
   - ddmrp_report_part_flow_index
   delivery-carrier:
   - delivery_state
@@ -114,6 +123,7 @@ oca:
   dms:
   - dms_field_auto_classification
   - hr_dms_field
+  - dms_user_role
   - dms_auto_classification
   - web_editor_media_dialog_dms
   - dms_field
@@ -132,9 +142,12 @@ oca:
   event:
   - partner_event
   - event_sale_free_no_invoiceable
+  - event_registration_mass_mailing
+  - event_contact
   - website_event_questions_by_ticket
   field-service: []
   fleet:
+  - fleet_vehicle_inspection
   - fleet_vehicle_service_activity
   geospatial: []
   helpdesk: []
@@ -150,6 +163,7 @@ oca:
   knowledge:
   - document_page_access_group
   - document_knowledge
+  - document_url
   - document_page_partner
   - document_page
   - document_page_reference
@@ -157,8 +171,12 @@ oca:
   - l10n_br_coa
   - l10n_br_base
   l10n-france:
+  - l10n_fr_account_payment_intl_credit_transfer
+  - l10n_fr_department_oversea
   - l10n_fr_siret
   - l10n_fr_department
+  - account_payment_fr_lcr
+  - l10n_fr_hr_check_ssnid
   - l10n_fr_state
   mail:
   - mail_activity_board
@@ -205,6 +223,7 @@ oca:
   - partner_title
   - partner_contact_department
   - partner_contact_gender
+  - partner_capital
   - partner_contact_personal_information_page
   - partner_employee_quantity
   - partner_industry_secondary
@@ -239,7 +258,8 @@ oca:
   - project_task_stage_auto_state
   project-agile: []
   project-reporting: []
-  purchase-reporting: []
+  purchase-reporting:
+  - purchase_order_report_hide_tax
   purchase-workflow:
   - purchase_order_internal_note
   - purchase_all_shipments
@@ -283,7 +303,9 @@ oca:
   search-engine: []
   server-auth: []
   server-backend:
+  - base_external_dbsource
   - base_user_role
+  - base_external_dbsource_mysql
   server-brand:
   - portal_debranding
   - disable_odoo_online
@@ -296,6 +318,7 @@ oca:
   - scheduler_error_mailer
   - upgrade_analysis
   - base_cron_exclusion
+  - tracking_manager
   server-ux:
   - developer_menu
   - server_action_mass_edit
@@ -320,7 +343,8 @@ oca:
   - stock_picking_report_custom_description
   stock-logistics-request:
   - stock_request
-  stock-logistics-reservation: []
+  stock-logistics-reservation:
+  - stock_available_to_promise_release
   stock-logistics-shopfloor: []
   stock-logistics-tracking: []
   stock-logistics-transport: []
@@ -345,6 +369,7 @@ oca:
   - sale_timesheet_invoice_link
   - hr_timesheet_portal
   - hr_employee_cost_history
+  - hr_timesheet_partner
   - hr_timesheet_task_domain
   - hr_timesheet_amount_security
   - hr_timesheet_autofill_project_off
