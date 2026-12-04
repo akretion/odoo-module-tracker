@@ -10,6 +10,7 @@ account-analytic:
     - account_move_update_analytic
     - analytic_amount_security
     - hr_expense_analytic_tag
+    - hr_expense_sheet_analytic_tag
     - mrp_stock_analytic
     - pos_analytic_by_config
     - product_analytic
@@ -118,6 +119,7 @@ account-invoicing:
     - account_invoice_refund_code
     - account_invoice_refund_link
     - account_invoice_section_sale_order
+    - account_invoice_send_template
     - account_invoice_show_currency_rate
     - account_invoice_tax_note
     - account_invoice_tax_required
@@ -193,7 +195,9 @@ agreement:
 ai:
   modules:
     - ai_connection
+    - ai_connection_openai
     - ai_oca_bridge
+    - ai_oca_bridge_extra_parameters
     - ai_tool
   remotes:
     oca: https://github.com/oca/ai
@@ -242,6 +246,7 @@ bank-statement-import:
     - account_statement_import_camt54
     - account_statement_import_file
     - account_statement_import_file_reconcile_oca
+    - account_statement_import_ofx
     - account_statement_import_online
     - account_statement_import_online_gocardless
     - account_statement_import_online_paypal
@@ -273,6 +278,13 @@ brand:
     - stock_brand
   remotes:
     oca: https://github.com/oca/brand
+  merges:
+    - oca 19.0
+business-requirement:
+  modules:
+    - business_requirement
+  remotes:
+    oca: https://github.com/oca/business-requirement
   merges:
     - oca 19.0
 calendar:
@@ -375,6 +387,7 @@ contract:
     - contract_variable_quantity
     - product_contract
     - subscription_oca
+    - subscription_oca_rating
   remotes:
     oca: https://github.com/oca/contract
   merges:
@@ -590,6 +603,7 @@ edi-framework:
     - edi_core_oca
     - edi_endpoint_oca
     - edi_exchange_deduplicate_oca
+    - edi_exchange_deduplicate_payload_oca
     - edi_exchange_template_oca
     - edi_lock_output_oca
     - edi_notification_oca
@@ -696,6 +710,7 @@ fleet:
     - oca 19.0
 geospatial:
   modules:
+    - base_geoengine
     - base_google_map
     - web_leaflet_lib
     - web_view_google_map
@@ -761,6 +776,7 @@ hr-expense:
   modules:
     - hr_expense_advance_clearing
     - hr_expense_sheet
+    - hr_expense_trip
   remotes:
     oca: https://github.com/oca/hr-expense
   merges:
@@ -827,8 +843,10 @@ l10n-brazil:
     - l10n_br_hr
     - l10n_br_mdfe_spec
     - l10n_br_mis_report
+    - l10n_br_nfe
     - l10n_br_nfe_spec
     - l10n_br_nfse
+    - l10n_br_nfse_focus
     - l10n_br_purchase
     - l10n_br_qr_code_emv
     - l10n_br_repair
@@ -866,10 +884,12 @@ mail:
   modules:
     - base_user_signature
     - mail_activity_board
+    - mail_activity_future_counter
     - mail_activity_reminder
     - mail_activity_team
     - mail_attach_existing_attachment
     - mail_attach_existing_attachment_account
+    - mail_chatter_split
     - mail_forward
     - mail_gateway
     - mail_gateway_telegram
@@ -877,6 +897,7 @@ mail:
     - mail_message_search
     - mail_no_user_assign_notification
     - mail_notification_custom_subject
+    - mail_notification_sound_volume
     - mail_notify_employee_leave
     - mail_optional_autofollow
     - mail_optional_follower_notification
@@ -887,6 +908,7 @@ mail:
     - mail_restrict_follower_selection
     - mail_restrict_send_button
     - mail_send_confirmation
+    - mail_sent_history
     - mail_show_follower
     - mail_template_substitute
     - mail_tracking
@@ -968,11 +990,14 @@ manufacture:
     - mrp_bom_image
     - mrp_bom_note
     - mrp_bom_tracking
+    - mrp_finished_backorder_product
     - mrp_lot_number_propagation
     - mrp_multi_level
     - mrp_multi_level_estimate
     - mrp_production_back_to_draft
+    - mrp_production_consumption_warning
     - mrp_production_generator_by_date_interval
+    - mrp_production_inherit_lot
     - mrp_production_note
     - mrp_production_push_mto_qty
     - mrp_production_unique_lot
@@ -1042,10 +1067,12 @@ multi-company:
     - base_multi_company
     - calendar_event_type_multi_company
     - mail_multicompany
+    - mail_template_multi_company
     - partner_category_multi_company
     - partner_multi_company
     - product_category_company
     - product_multi_company
+    - product_tag_multi_company
     - product_tax_multicompany_default
     - purchase_sale_inter_company
     - res_company_active
@@ -1097,6 +1124,7 @@ partner-contact:
     - base_partner_company_group
     - base_partner_sequence
     - crm_partner_company_group
+    - partner_accreditation
     - partner_address_format_domestic
     - partner_address_street3
     - partner_affiliate
@@ -1415,6 +1443,7 @@ repair:
   modules:
     - base_repair_config
     - repair_quotation_manual_sync
+    - repair_reason
     - repair_security
     - repair_service
     - repair_stock_move_menu
@@ -1474,6 +1503,7 @@ rma:
     - product_warranty
     - rma
     - rma_delivery
+    - rma_lot
     - rma_sale
   remotes:
     oca: https://github.com/oca/rma
@@ -1626,6 +1656,7 @@ sale-workflow:
     - sale_start_end_dates
     - sale_stock_delivery_address
     - sale_stock_delivery_state
+    - sale_stock_line_sequence
     - sale_stock_partner_warehouse
     - sale_stock_picking_blocking
     - sale_stock_picking_note
@@ -1702,6 +1733,7 @@ server-tools:
     - base_cron_exclusion
     - base_exception
     - base_fontawesome
+    - base_force_record_noupdate
     - base_kanban_stage
     - base_partition
     - base_search_fuzzy
@@ -1823,6 +1855,7 @@ stock-logistics-reporting:
 stock-logistics-request:
   modules:
     - stock_request
+    - stock_request_mrp
     - stock_request_purchase
   remotes:
     oca: https://github.com/oca/stock-logistics-request
@@ -1832,6 +1865,7 @@ stock-logistics-reservation:
   modules:
     - stock_available_to_promise_release
     - stock_quant_manual_assign
+    - stock_reserve
   remotes:
     oca: https://github.com/oca/stock-logistics-reservation
   merges:
@@ -2032,6 +2066,7 @@ timesheet:
     - hr_timesheet_employee_analytic_tag
     - hr_timesheet_portal
     - hr_timesheet_sheet
+    - hr_timesheet_sheet_autodraft
     - hr_timesheet_task_domain
     - hr_timesheet_task_required
     - hr_timesheet_task_stage

@@ -25,6 +25,7 @@ oca:
   - product_analytic
   - purchase_analytic_required
   - pos_analytic_by_config
+  - hr_expense_sheet_analytic_tag
   - account_analytic_distribution_model_recalculate
   - stock_picking_analytic
   account-budgeting:
@@ -108,6 +109,7 @@ oca:
   - portal_account_personal_data_only
   - account_global_discount
   - product_form_account_move_line_link
+  - account_invoice_send_template
   - sale_order_invoicing_grouping_criteria
   - stock_picking_return_refund_option
   - account_invoice_tax_note
@@ -139,9 +141,11 @@ oca:
   - agreement
   - agreement_sale
   ai:
+  - ai_connection_openai
   - ai_connection
   - ai_oca_bridge
   - ai_tool
+  - ai_oca_bridge_extra_parameters
   apps-store: []
   automation: []
   bank-payment:
@@ -175,6 +179,7 @@ oca:
   - account_bank_statement_cascade_delete
   - account_statement_import_online
   - account_statement_import_sheet_file_xlsx
+  - account_statement_import_ofx
   - account_statement_import_qif
   - account_statement_import_online_ponto
   - account_statement_import_file_reconcile_oca
@@ -201,7 +206,8 @@ oca:
   - product_brand_tag
   - brand
   - stock_brand
-  business-requirement: []
+  business-requirement:
+  - business_requirement
   calendar:
   - calendar_public_holiday
   - resource_booking
@@ -270,6 +276,7 @@ oca:
   - contract
   - contract_variable_qty_prorated
   - contract_refund_on_stop
+  - subscription_oca_rating
   - contract_delivery_zone
   - contract_update_last_date_invoiced
   cooperative: []
@@ -437,6 +444,7 @@ oca:
   - edi_payload_tracking_queue_oca
   - edi_purchase_oca
   - edi_storage_oca
+  - edi_exchange_deduplicate_payload_oca
   - edi_sale_oca
   - edi_endpoint_oca
   - edi_payload_tracking_oca
@@ -527,6 +535,7 @@ oca:
   - fleet_vehicle_fuel_type_ethanol
   geospatial:
   - web_leaflet_lib
+  - base_geoengine
   - base_google_map
   - web_view_google_map
   helpdesk:
@@ -569,6 +578,7 @@ oca:
   - hr_attendance_employee_calendar_planning
   - hr_attendance_report_theoretical_time
   hr-expense:
+  - hr_expense_trip
   - hr_expense_sheet
   - hr_expense_advance_clearing
   hr-holidays:
@@ -608,6 +618,7 @@ oca:
   - l10n_br_resource
   - l10n_br_crm_cnpj_search
   - l10n_br_hr
+  - l10n_br_nfe
   - l10n_br_fiscal_edi
   - l10n_br_cnpj_search
   - l10n_br_fiscal
@@ -616,6 +627,7 @@ oca:
   - l10n_br_account_payment_order
   - l10n_br_setup_tests
   - l10n_br_base
+  - l10n_br_nfse_focus
   - l10n_br_mis_report
   - l10n_br_account_due_list
   - l10n_br_zip
@@ -652,6 +664,7 @@ oca:
   - mail_message_search
   - mail_partner_opt_out
   - mail_notification_custom_subject
+  - mail_sent_history
   - mail_tracking
   - mail_attach_existing_attachment_account
   - mail_show_follower
@@ -667,12 +680,15 @@ oca:
   - mail_no_user_assign_notification
   - mail_attach_existing_attachment
   - mail_template_substitute
+  - mail_activity_future_counter
   - mail_activity_reminder
   - mail_send_confirmation
   - mail_notify_employee_leave
   - mail_gateway_whatsapp
   - mail_tracking_mailgun
+  - mail_notification_sound_volume
   - mail_restrict_follower_selection
+  - mail_chatter_split
   - mail_outbound_static
   - mail_print
   maintenance:
@@ -737,11 +753,13 @@ oca:
   - mrp_progress_button
   - stock_replenishment_mrp_bom_selection
   - mrp_bom_image
+  - mrp_production_consumption_warning
   - mrp_attachment_mgmt
   - mrp_production_back_to_draft
   - mrp_production_unique_lot
   - mrp_lot_number_propagation
   - mrp_bom_tracking
+  - mrp_finished_backorder_product
   - mrp_multi_level_estimate
   - mrp_bom_component_mass_change
   - mrp_subcontracting_inhibit
@@ -755,6 +773,7 @@ oca:
   - quality_control_stock_oca
   - mrp_bom_note
   - mrp_multi_level
+  - mrp_production_inherit_lot
   - mrp_production_push_mto_qty
   - mrp_production_note
   - mrp_bom_component_menu
@@ -788,11 +807,13 @@ oca:
   - partner_multi_company
   - product_multi_company
   - partner_category_multi_company
+  - mail_template_multi_company
   - product_category_company
   - res_company_active
   - purchase_sale_inter_company
   - base_multi_company
   - res_company_search_view
+  - product_tag_multi_company
   - mail_multicompany
   - account_invoice_inter_company
   odoo-pim:
@@ -853,6 +874,7 @@ oca:
   - partner_manual_rank
   - partner_interest_group
   - partner_company_type
+  - partner_accreditation
   - partner_contact_age_range
   - partner_pricelist_search
   - partner_identification_eori
@@ -1090,6 +1112,7 @@ oca:
   - repair_quotation_manual_sync
   - repair_security
   - repair_stock_move_menu
+  - repair_reason
   - base_repair_config
   report-print-send:
   - base_report_to_label_printer
@@ -1127,6 +1150,7 @@ oca:
   - fastapi
   rma:
   - rma_delivery
+  - rma_lot
   - rma_sale
   - rma
   - product_warranty
@@ -1180,6 +1204,7 @@ oca:
   - sale_order_line_note
   - sale_cancel_reason
   - sale_automatic_workflow
+  - sale_stock_line_sequence
   - sale_product_multi_add
   - sale_order_line_description
   - sale_triple_discount
@@ -1300,6 +1325,7 @@ oca:
   - server_environment
   - mail_environment
   server-tools:
+  - base_force_record_noupdate
   - field_vector
   - rpc_helper
   - base_view_inheritance_extension
@@ -1388,9 +1414,11 @@ oca:
   - stock_move_value_report
   stock-logistics-request:
   - stock_request
+  - stock_request_mrp
   - stock_request_purchase
   stock-logistics-reservation:
   - stock_quant_manual_assign
+  - stock_reserve
   - stock_available_to_promise_release
   stock-logistics-shopfloor: []
   stock-logistics-tracking:
@@ -1543,6 +1571,7 @@ oca:
   - hr_timesheet_task_stage
   - hr_timesheet_task_required
   - hr_timesheet_portal
+  - hr_timesheet_sheet_autodraft
   - sale_timesheet_line_exclude
   - crm_timesheet
   - project_task_analytic_propagation
