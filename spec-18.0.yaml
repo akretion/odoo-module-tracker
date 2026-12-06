@@ -127,6 +127,7 @@ account-fiscal-rule:
     - account_avatax_sale_oca
     - account_avatax_website_sale
     - account_ecotax
+    - account_ecotax_report
     - account_ecotax_sale
     - account_ecotax_sale_tax
     - account_ecotax_tax
@@ -180,6 +181,7 @@ account-invoicing:
     - account_invoice_discount_display_amount
     - account_invoice_fiscal_position_update
     - account_invoice_fixed_discount
+    - account_invoice_line_mass_edit
     - account_invoice_line_sequence
     - account_invoice_merge
     - account_invoice_payment_term_date_due
@@ -209,6 +211,7 @@ account-invoicing:
     - account_move_auto_post_ref
     - account_move_cancel_confirm
     - account_move_pivot_view
+    - account_move_tag
     - account_move_tier_validation
     - account_move_tier_validation_approver
     - account_payment_state_keep_draft
@@ -1068,6 +1071,7 @@ fleet:
   modules:
     - fleet_vehicle_calendar_year
     - fleet_vehicle_category
+    - fleet_vehicle_category_analytic
     - fleet_vehicle_configuration
     - fleet_vehicle_fuel_capacity
     - fleet_vehicle_fuel_type_ethanol
@@ -1299,6 +1303,7 @@ l10n-brazil:
     - l10n_br_account_nfe
     - l10n_br_account_payment_brcobranca
     - l10n_br_account_payment_order
+    - l10n_br_account_payment_term_business_day
     - l10n_br_account_renegotiation
     - l10n_br_base
     - l10n_br_base_l10n_br_compat
@@ -1341,8 +1346,10 @@ l10n-brazil:
     - l10n_br_nfse_paulistana
     - l10n_br_nfse_spec
     - l10n_br_portal
+    - l10n_br_product_contract
     - l10n_br_purchase
     - l10n_br_purchase_blanket_order
+    - l10n_br_purchase_stock
     - l10n_br_qr_code_emv
     - l10n_br_repair
     - l10n_br_resource
@@ -1437,6 +1444,7 @@ mail:
     - mail_post_defer
     - mail_quoted_reply
     - mail_recipient_blocklist
+    - mail_restrict_access_button
     - mail_restrict_follower_selection
     - mail_restrict_send_button
     - mail_send_confirmation
@@ -1462,6 +1470,7 @@ maintenance:
     - maintenance_equipment_certification
     - maintenance_equipment_contract
     - maintenance_equipment_hierarchy
+    - maintenance_equipment_image
     - maintenance_equipment_ref
     - maintenance_equipment_sequence
     - maintenance_equipment_status
@@ -1666,6 +1675,7 @@ multi-company:
   modules:
     - account_invoice_inter_company
     - account_multicompany_easy_creation
+    - account_reconcile_model_multicompany_propagate
     - base_multi_company
     - calendar_event_multi_company
     - calendar_event_type_multi_company
@@ -2022,6 +2032,7 @@ partner-module-information:
     - module_info_import
     - module_info_import_odoo_repository
     - module_info_migration
+    - module_info_migration_dashboard
     - module_info_partner
     - module_info_pull_request
     - module_info_pull_request_migration
@@ -2083,6 +2094,7 @@ pos:
     - pos_supplierinfo_search
     - pos_user_restrict_provider_info
     - pos_user_restriction
+    - sale_product_identification_pos
   remotes:
     oca: https://github.com/oca/pos
   merges:
@@ -2101,6 +2113,7 @@ product-attribute:
     - product_attribute_value_avoid_auto_fill
     - product_attribute_value_dependent_mixin
     - product_attribute_value_menu
+    - product_attribute_variant_rules
     - product_barcode_required
     - product_catalog_stock
     - product_category_active
@@ -2179,6 +2192,7 @@ product-attribute:
     - product_stock_state
     - product_supplierinfo_archive
     - product_supplierinfo_comment
+    - product_supplierinfo_group
     - product_supplierinfo_import
     - product_supplierinfo_import_margin
     - product_supplierinfo_incoterm
@@ -2188,6 +2202,7 @@ product-attribute:
     - product_tags_code
     - product_tier_validation
     - product_total_weight_from_packaging
+    - product_uom_reference
     - product_uom_updatable
     - product_usability
     - product_variant_route_mto
@@ -2363,6 +2378,7 @@ purchase-workflow:
     - purchase_cancel_reason
     - purchase_commercial_partner
     - purchase_container
+    - purchase_date_planned_manual
     - purchase_default_terms_conditions
     - purchase_delivery_split_date
     - purchase_deposit
@@ -2504,6 +2520,7 @@ report-print-send:
     - base_report_to_label_printer
     - base_report_to_printer
     - base_report_to_printer_mail
+    - base_report_to_printer_qztray
     - printer_zpl2
     - printing_auto_base
     - printing_auto_label_printer
@@ -3126,12 +3143,14 @@ social:
     - fetchmail_thread_default
     - mail_activity_cancel_tracking
     - mail_activity_unlink_log
+    - mail_composer_template_search
     - mail_gateway
     - mail_gateway_instagram
     - mail_gateway_telegram
     - mail_gateway_telegram_standalone
     - mail_gateway_whatsapp
     - mail_mention_suggestion_config
+    - mail_message_import
     - mail_notification_with_history
     - mail_thread_create_nolog
     - marketing_campaign_budget
@@ -3608,10 +3627,13 @@ stock-rma:
   modules:
     - rma
     - rma_account
+    - rma_category
     - rma_delivery
     - rma_purchase
     - rma_put_away
+    - rma_refund_reason
     - rma_repair
+    - rma_repair_put_away
     - rma_sale
     - rma_sale_force_invoiced
     - rma_sale_mrp
@@ -3807,6 +3829,13 @@ vertical-association:
     oca: https://github.com/oca/vertical-association
   merges:
     - oca 18.0
+vertical-construction:
+  modules:
+    - bc3_importer
+  remotes:
+    oca: https://github.com/oca/vertical-construction
+  merges:
+    - oca 18.0
 vertical-hotel:
   modules:
     - hotel
@@ -3821,6 +3850,7 @@ vertical-hotel:
     - oca 18.0
 vertical-rental:
   modules:
+    - rental_base
     - sale_rental
   remotes:
     oca: https://github.com/oca/vertical-rental
