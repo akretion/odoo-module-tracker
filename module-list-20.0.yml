@@ -30,11 +30,13 @@ oca:
   - account_check_deposit
   - account_journal_restrict_mode
   - account_move_line_tax_editable
+  - account_lock_date_update
   account-fiscal-rule:
   - account_fiscal_position_vies_warning
   account-invoice-reporting: []
   account-invoicing:
   - account_invoice_subscription_per_contact
+  - account_invoice_tree_currency
   - account_invoice_crm_tag
   - account_invoice_refund_link
   - account_invoice_tax_required
@@ -70,6 +72,7 @@ oca:
   commission: []
   community-data-files:
   - base_bank_from_iban
+  - base_iso3166
   connector: []
   connector-accountedge: []
   connector-cmis: []
@@ -103,7 +106,8 @@ oca:
   - crm_project_task
   - crm_stage_probability
   crowdfunding: []
-  currency: []
+  currency:
+  - currency_rate_update
   data-protection: []
   ddmrp:
   - ddmrp_history
@@ -152,13 +156,16 @@ oca:
   geospatial: []
   helpdesk: []
   hr: []
-  hr-attendance: []
+  hr-attendance:
+  - hr_attendance_rfid
   hr-expense: []
   hr-holidays: []
   infrastructure: []
   interface-git: []
   intrastat-extrastat:
   - product_harmonized_system
+  - product_harmonized_system_stock
+  - intrastat_base
   iot: []
   knowledge:
   - document_page_access_group
@@ -168,8 +175,11 @@ oca:
   - document_page
   - document_page_reference
   l10n-brazil:
+  - l10n_br_fiscal
   - l10n_br_coa
   - l10n_br_base
+  - l10n_br_account
+  - l10n_br_crm
   l10n-france:
   - l10n_fr_account_payment_intl_credit_transfer
   - l10n_fr_department_oversea
@@ -187,12 +197,14 @@ oca:
   - maintenance_partner
   - maintenance_equipment_ref
   - maintenance_purchase
-  management-system: []
+  management-system:
+  - mgmtsystem
   manufacture:
   - mrp_workorder_last_worker
   - mrp_subcontracting_purchase_link
   - mrp_warehouse_calendar
   - mrp_production_unique_lot
+  - mrp_multi_level_estimate
   - mrp_workorder_sequence
   - mrp_subcontracting_resupply_status
   - mrp_multi_level
@@ -219,6 +231,7 @@ oca:
   - product_attribute_set
   operating-unit: []
   partner-contact:
+  - partner_contact_access_link
   - partner_category_security
   - partner_title
   - partner_contact_department
@@ -262,6 +275,8 @@ oca:
   - purchase_order_report_hide_tax
   purchase-workflow:
   - purchase_order_internal_note
+  - purchase_manual_delivery
+  - purchase_order_uninvoiced_amount
   - purchase_all_shipments
   - product_supplierinfo_purchase_contact
   - purchase_order_line_menu
@@ -294,14 +309,18 @@ oca:
   sale-stock-workflow: []
   sale-workflow:
   - portal_sale_personal_data_only
+  - sale_invoice_frequency
   - sale_order_line_menu
+  - sale_partner_delay
   - sale_order_split_strategy
   - sale_order_archive
+  - sale_partner_incoterm
   - sale_commercial_partner
   - sales_team_security
   - sale_order_type
   search-engine: []
-  server-auth: []
+  server-auth:
+  - impersonate_login
   server-backend:
   - base_external_dbsource
   - base_user_role
@@ -320,11 +339,13 @@ oca:
   - base_cron_exclusion
   - tracking_manager
   server-ux:
+  - base_cancel_confirm
   - developer_menu
   - server_action_mass_edit
   - filter_multi_user
   - list_write_date
   - date_range
+  - mail_message_destiny_link_template
   shift-planning: []
   shopfloor-app: []
   shoppingfeed: []
@@ -364,7 +385,8 @@ oca:
   - fs_storage
   survey: []
   sustainability: []
-  tier-validation: []
+  tier-validation:
+  - base_tier_validation
   timesheet:
   - sale_timesheet_invoice_link
   - hr_timesheet_portal
@@ -395,6 +417,7 @@ oca:
   - web_widget_bokeh_chart
   - web_remember_tree_column_width
   - web_ir_actions_act_multi
+  - web_widget_x2many_2d_matrix
   - web_tree_many2one_clickable
   - web_navbar_light
   - web_dark_mode

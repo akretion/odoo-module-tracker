@@ -25,6 +25,7 @@ account-financial-tools:
   modules:
     - account_check_deposit
     - account_journal_restrict_mode
+    - account_lock_date_update
     - account_move_line_tax_editable
     - account_move_post_date_user
     - account_usability
@@ -45,6 +46,7 @@ account-invoicing:
     - account_invoice_refund_link
     - account_invoice_subscription_per_contact
     - account_invoice_tax_required
+    - account_invoice_tree_currency
     - account_invoice_triple_discount
     - account_move_auto_post_ref
     - portal_account_personal_data_only
@@ -98,6 +100,7 @@ brand:
 community-data-files:
   modules:
     - base_bank_from_iban
+    - base_iso3166
   remotes:
     oca: https://github.com/oca/community-data-files
   merges:
@@ -119,6 +122,13 @@ crm:
     - crm_stage_probability
   remotes:
     oca: https://github.com/oca/crm
+  merges:
+    - oca 20.0
+currency:
+  modules:
+    - currency_rate_update
+  remotes:
+    oca: https://github.com/oca/currency
   merges:
     - oca 20.0
 ddmrp:
@@ -185,9 +195,18 @@ fleet:
     oca: https://github.com/oca/fleet
   merges:
     - oca 20.0
+hr-attendance:
+  modules:
+    - hr_attendance_rfid
+  remotes:
+    oca: https://github.com/oca/hr-attendance
+  merges:
+    - oca 20.0
 intrastat-extrastat:
   modules:
+    - intrastat_base
     - product_harmonized_system
+    - product_harmonized_system_stock
   remotes:
     oca: https://github.com/oca/intrastat-extrastat
   merges:
@@ -206,8 +225,11 @@ knowledge:
     - oca 20.0
 l10n-brazil:
   modules:
+    - l10n_br_account
     - l10n_br_base
     - l10n_br_coa
+    - l10n_br_crm
+    - l10n_br_fiscal
   remotes:
     oca: https://github.com/oca/l10n-brazil
   merges:
@@ -244,9 +266,17 @@ maintenance:
     oca: https://github.com/oca/maintenance
   merges:
     - oca 20.0
+management-system:
+  modules:
+    - mgmtsystem
+  remotes:
+    oca: https://github.com/oca/management-system
+  merges:
+    - oca 20.0
 manufacture:
   modules:
     - mrp_multi_level
+    - mrp_multi_level_estimate
     - mrp_production_unique_lot
     - mrp_subcontracting_purchase_link
     - mrp_subcontracting_resupply_status
@@ -311,6 +341,7 @@ partner-contact:
   modules:
     - partner_capital
     - partner_category_security
+    - partner_contact_access_link
     - partner_contact_department
     - partner_contact_gender
     - partner_contact_personal_information_page
@@ -369,9 +400,11 @@ purchase-workflow:
     - product_supplierinfo_purchase_contact
     - purchase_all_shipments
     - purchase_lot
+    - purchase_manual_delivery
     - purchase_order_internal_note
     - purchase_order_line_menu
     - purchase_order_line_price_unit_digits
+    - purchase_order_uninvoiced_amount
   remotes:
     oca: https://github.com/oca/purchase-workflow
   merges:
@@ -411,13 +444,23 @@ sale-workflow:
   modules:
     - portal_sale_personal_data_only
     - sale_commercial_partner
+    - sale_invoice_frequency
     - sale_order_archive
     - sale_order_line_menu
     - sale_order_split_strategy
     - sale_order_type
+    - sale_partner_delay
+    - sale_partner_incoterm
     - sales_team_security
   remotes:
     oca: https://github.com/oca/sale-workflow
+  merges:
+    - oca 20.0
+server-auth:
+  modules:
+    - impersonate_login
+  remotes:
+    oca: https://github.com/oca/server-auth
   merges:
     - oca 20.0
 server-backend:
@@ -453,10 +496,12 @@ server-tools:
     - oca 20.0
 server-ux:
   modules:
+    - base_cancel_confirm
     - date_range
     - developer_menu
     - filter_multi_user
     - list_write_date
+    - mail_message_destiny_link_template
     - server_action_mass_edit
   remotes:
     oca: https://github.com/oca/server-ux
@@ -518,6 +563,13 @@ storage:
     oca: https://github.com/oca/storage
   merges:
     - oca 20.0
+tier-validation:
+  modules:
+    - base_tier_validation
+  remotes:
+    oca: https://github.com/oca/tier-validation
+  merges:
+    - oca 20.0
 timesheet:
   modules:
     - hr_employee_cost_history
@@ -550,6 +602,7 @@ web:
     - web_tree_many2one_clickable
     - web_widget_bokeh_chart
     - web_widget_numeric_step
+    - web_widget_x2many_2d_matrix
   remotes:
     oca: https://github.com/oca/web
   merges:
