@@ -65,6 +65,7 @@ account-financial-tools:
     - account_journal_lock_date
     - account_journal_restrict_mode
     - account_lock_date_update
+    - account_move_line_sale_info
     - account_move_line_tax_editable
     - account_move_name_sequence
     - account_move_post_date_user
@@ -98,6 +99,7 @@ account-invoice-reporting:
     - account_invoice_production_lot
     - account_invoice_report_grouped_by_picking
     - account_invoice_report_payment_info
+    - account_invoice_report_salesperson
     - partner_time_to_pay
   remotes:
     oca: https://github.com/oca/account-invoice-reporting
@@ -108,6 +110,7 @@ account-invoicing:
     - account_billing
     - account_global_discount
     - account_invoice_auto_send_by_email
+    - account_invoice_check_total
     - account_invoice_clearing
     - account_invoice_crm_tag
     - account_invoice_discount_amount
@@ -283,6 +286,7 @@ brand:
 business-requirement:
   modules:
     - business_requirement
+    - business_requirement_rice
   remotes:
     oca: https://github.com/oca/business-requirement
   merges:
@@ -847,6 +851,8 @@ l10n-brazil:
     - l10n_br_nfe_spec
     - l10n_br_nfse
     - l10n_br_nfse_focus
+    - l10n_br_nfse_nacional
+    - l10n_br_nfse_spec
     - l10n_br_purchase
     - l10n_br_qr_code_emv
     - l10n_br_repair
@@ -931,6 +937,7 @@ maintenance:
     - maintenance_equipment_sequence
     - maintenance_equipment_status
     - maintenance_equipment_tags
+    - maintenance_helpdesk_mgmt
     - maintenance_location
     - maintenance_partner
     - maintenance_plan
@@ -1539,6 +1546,7 @@ sale-promotion:
     - loyalty_incompatibility
     - loyalty_partner_applicability
     - sale_loyalty_auto_refresh
+    - sale_loyalty_incompatibility
     - sale_loyalty_partner_applicability
   remotes:
     oca: https://github.com/oca/sale-promotion
@@ -1615,6 +1623,7 @@ sale-workflow:
     - sale_order_line_no_print
     - sale_order_line_note
     - sale_order_line_price_history
+    - sale_order_line_price_lock_by_pricelist
     - sale_order_line_price_source
     - sale_order_line_route_visible
     - sale_order_line_section
@@ -1797,6 +1806,7 @@ sign:
     - oca 19.0
 social:
   modules:
+    - fetchmail_thread_default
     - mute_notification_user_autosubscribe
     - social_media_base
   remotes:
@@ -1817,6 +1827,7 @@ stock-logistics-availability:
   modules:
     - sale_stock_available_info_popup
     - stock_available
+    - stock_available_base_exclude_location
     - stock_available_immediately
   remotes:
     oca: https://github.com/oca/stock-logistics-availability

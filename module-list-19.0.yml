@@ -62,6 +62,7 @@ oca:
   - account_netting
   - account_move_line_tax_editable
   - account_move_template
+  - account_move_line_sale_info
   - account_payroll_sheet_import
   - account_lock_date_update
   account-fiscal-rule:
@@ -73,12 +74,14 @@ oca:
   account-invoice-reporting:
   - account_invoice_line_sale_line_position
   - account_invoice_line_report
+  - account_invoice_report_salesperson
   - account_invoice_production_lot
   - account_invoice_report_grouped_by_picking
   - partner_time_to_pay
   - account_comment_template
   - account_invoice_report_payment_info
   account-invoicing:
+  - account_invoice_check_total
   - sale_order_invoicing_qty_percentage
   - account_invoice_discount_amount
   - sale_order_whole_delivered_invoiceability
@@ -208,6 +211,7 @@ oca:
   - stock_brand
   business-requirement:
   - business_requirement
+  - business_requirement_rice
   calendar:
   - calendar_public_holiday
   - resource_booking
@@ -618,6 +622,7 @@ oca:
   - l10n_br_resource
   - l10n_br_crm_cnpj_search
   - l10n_br_hr
+  - l10n_br_nfse_nacional
   - l10n_br_nfe
   - l10n_br_fiscal_edi
   - l10n_br_cnpj_search
@@ -629,6 +634,7 @@ oca:
   - l10n_br_base
   - l10n_br_nfse_focus
   - l10n_br_mis_report
+  - l10n_br_nfse_spec
   - l10n_br_account_due_list
   - l10n_br_zip
   - l10n_br_coa_generic
@@ -709,6 +715,7 @@ oca:
   - maintenance_project
   - maintenance_request_employee
   - maintenance_equipment_ref
+  - maintenance_helpdesk_mgmt
   - maintenance_equipment_contract
   - maintenance_plan
   - maintenance_request_repair
@@ -1171,6 +1178,7 @@ oca:
   - sale_loyalty_partner_applicability
   - sale_loyalty_auto_refresh
   - loyalty_partner_applicability
+  - sale_loyalty_incompatibility
   - loyalty_incompatibility
   sale-reporting:
   - sale_report_salesman
@@ -1191,6 +1199,7 @@ oca:
   - sale_order_line_section
   - sale_order_invoice_amount
   - sale_line_name_option
+  - sale_order_line_price_lock_by_pricelist
   - sale_order_manual_lock
   - sale_order_secondary_unit
   - sale_elaboration_brand
@@ -1383,6 +1392,7 @@ oca:
   sign:
   - sign_oca
   social:
+  - fetchmail_thread_default
   - social_media_base
   - mute_notification_user_autosubscribe
   spreadsheet:
@@ -1391,6 +1401,7 @@ oca:
   - spreadsheet_dashboard_oca
   - spreadsheet_oca
   stock-logistics-availability:
+  - stock_available_base_exclude_location
   - sale_stock_available_info_popup
   - stock_available_immediately
   - stock_available
