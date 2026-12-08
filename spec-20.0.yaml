@@ -42,6 +42,7 @@ account-fiscal-rule:
     - oca 20.0
 account-invoicing:
   modules:
+    - account_billing
     - account_invoice_crm_tag
     - account_invoice_refund_link
     - account_invoice_subscription_per_contact
@@ -90,6 +91,13 @@ bank-payment-alternative:
     oca: https://github.com/oca/bank-payment-alternative
   merges:
     - oca 20.0
+bank-statement-import:
+  modules:
+    - account_statement_import_base
+  remotes:
+    oca: https://github.com/oca/bank-statement-import
+  merges:
+    - oca 20.0
 brand:
   modules:
     - product_brand
@@ -120,6 +128,7 @@ crm:
     - crm_project_task
     - crm_stage_mail
     - crm_stage_probability
+    - crm_won_restrict_per_stage
   remotes:
     oca: https://github.com/oca/crm
   merges:
@@ -230,6 +239,7 @@ l10n-brazil:
     - l10n_br_coa
     - l10n_br_crm
     - l10n_br_fiscal
+    - l10n_br_zip
   remotes:
     oca: https://github.com/oca/l10n-brazil
   merges:
@@ -332,13 +342,16 @@ odoo-usability:
     - account_usability_akretion
     - base_company_extension
     - base_dynamic_list
+    - base_partner_ref
     - base_usability_akretion
+    - stock_product_tree_default
   remotes:
     akretion: https://github.com/akretion/odoo-usability
   merges:
     - akretion 20.0
 partner-contact:
   modules:
+    - base_location
     - partner_capital
     - partner_category_security
     - partner_contact_access_link
@@ -412,6 +425,7 @@ purchase-workflow:
 queue:
   modules:
     - queue_job
+    - test_queue_job
   remotes:
     oca: https://github.com/oca/queue
   merges:
@@ -429,6 +443,7 @@ reporting-engine:
     - report_qweb_parameter
     - report_xlsx
     - report_xlsx_helper
+    - sql_request_abstract
   remotes:
     oca: https://github.com/oca/reporting-engine
   merges:
@@ -497,6 +512,7 @@ server-tools:
 server-ux:
   modules:
     - base_cancel_confirm
+    - base_technical_features
     - date_range
     - developer_menu
     - filter_multi_user
@@ -552,6 +568,7 @@ stock-logistics-workflow:
     - stock_picking_sale_order_link
     - stock_production_lot_active
     - stock_restrict_lot
+    - stock_split_picking
   remotes:
     oca: https://github.com/oca/stock-logistics-workflow
   merges:

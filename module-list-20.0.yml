@@ -8,7 +8,9 @@ akretion:
   odoo-usability:
   - base_company_extension
   - base_dynamic_list
+  - stock_product_tree_default
   - base_usability_akretion
+  - base_partner_ref
   - account_bank_journal_balance
   - account_usability_akretion
 forgeflow:
@@ -38,6 +40,7 @@ oca:
   - account_invoice_subscription_per_contact
   - account_invoice_tree_currency
   - account_invoice_crm_tag
+  - account_billing
   - account_invoice_refund_link
   - account_invoice_tax_required
   - portal_account_personal_data_only
@@ -62,7 +65,8 @@ oca:
   - account_payment_base_oca_sale
   - account_payment_batch_oca
   - account_payment_mandate
-  bank-statement-import: []
+  bank-statement-import:
+  - account_statement_import_base
   barcode-interface: []
   brand:
   - product_brand
@@ -104,6 +108,7 @@ oca:
   crm:
   - crm_stage_mail
   - crm_project_task
+  - crm_won_restrict_per_stage
   - crm_stage_probability
   crowdfunding: []
   currency:
@@ -178,6 +183,7 @@ oca:
   - l10n_br_fiscal
   - l10n_br_coa
   - l10n_br_base
+  - l10n_br_zip
   - l10n_br_account
   - l10n_br_crm
   l10n-france:
@@ -235,6 +241,7 @@ oca:
   - partner_category_security
   - partner_title
   - partner_contact_department
+  - base_location
   - partner_contact_gender
   - partner_capital
   - partner_contact_personal_information_page
@@ -283,6 +290,7 @@ oca:
   - purchase_lot
   - purchase_order_line_price_unit_digits
   queue:
+  - test_queue_job
   - queue_job
   repair: []
   report-print-send:
@@ -292,6 +300,7 @@ oca:
   - report_qweb_element_page_visibility
   - report_qweb_parameter
   - report_xlsx
+  - sql_request_abstract
   resource: []
   rest-api: []
   rest-framework: []
@@ -342,6 +351,7 @@ oca:
   - base_cancel_confirm
   - developer_menu
   - server_action_mass_edit
+  - base_technical_features
   - filter_multi_user
   - list_write_date
   - date_range
@@ -374,6 +384,7 @@ oca:
   - stock_demand_estimate
   - stock_warehouse_out_pull
   stock-logistics-workflow:
+  - stock_split_picking
   - sale_stock_picking_invoice_link
   - stock_production_lot_active
   - stock_restrict_lot
