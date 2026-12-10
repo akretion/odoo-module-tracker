@@ -792,6 +792,7 @@ delivery-carrier:
     - delivery_free_fee_removal
     - delivery_free_over_untaxed_price
     - delivery_multi_destination
+    - delivery_order_switch_carrier
     - delivery_package_fee
     - delivery_package_number
     - delivery_package_type_number_parcels
@@ -862,6 +863,7 @@ e-commerce:
     - website_sale_checkout_country_vat
     - website_sale_checkout_skip_payment
     - website_sale_comparison_hide_price
+    - website_sale_dynamic_review_snippet
     - website_sale_empty_cart
     - website_sale_hide_empty_category
     - website_sale_hide_price
@@ -961,6 +963,7 @@ edi-framework:
     - edi_sale_endpoint
     - edi_sale_input_oca
     - edi_sale_oca
+    - edi_sale_order_split_strategy
     - edi_sale_stock_oca
     - edi_sale_ubl_oca
     - edi_sale_ubl_output_oca
@@ -1346,6 +1349,8 @@ l10n-brazil:
     - l10n_br_nfse_paulistana
     - l10n_br_nfse_spec
     - l10n_br_portal
+    - l10n_br_pos
+    - l10n_br_pos_nfce
     - l10n_br_product_contract
     - l10n_br_purchase
     - l10n_br_purchase_blanket_order
@@ -1865,6 +1870,7 @@ odoo-usability:
     - mail_usability_akretion
     - mass_mailing_usability_akretion
     - mrp_usability_akretion
+    - partner_format_clean
     - partner_products_shortcut
     - partner_tree_default_account
     - partner_tree_default_base
@@ -2304,6 +2310,7 @@ project:
     - project_task_default_user
     - project_task_description_portal
     - project_task_description_template
+    - project_task_manual_progress
     - project_task_material
     - project_task_name_with_id
     - project_task_note
@@ -2730,6 +2737,7 @@ sale-workflow:
     - portal_sale_personal_data_only
     - pricelist_cache
     - pricelist_cache_rest
+    - pricelist_price_base_custom
     - product_customerinfo_elaboration
     - product_customerinfo_sale
     - product_form_sale_link
@@ -3082,6 +3090,7 @@ server-ux:
     - base_tier_validation
     - base_tier_validation_confirm_auth
     - base_tier_validation_correction
+    - base_tier_validation_delegation
     - base_tier_validation_formula
     - base_tier_validation_forward
     - base_tier_validation_server_action
@@ -3132,6 +3141,7 @@ sign:
   modules:
     - agreement_sign_oca
     - crm_sign_oca
+    - hr_personal_equipment_request_sign_oca
     - project_task_sign_oca
     - sign_oca
   remotes:
@@ -3144,6 +3154,7 @@ social:
     - mail_activity_cancel_tracking
     - mail_activity_unlink_log
     - mail_composer_template_search
+    - mail_filter_addressee_by_contact
     - mail_gateway
     - mail_gateway_instagram
     - mail_gateway_telegram
@@ -3597,6 +3608,7 @@ stock-logistics-workflow:
     - stock_picking_show_backorder
     - stock_picking_show_lot
     - stock_picking_show_return
+    - stock_picking_start
     - stock_picking_tier_validation
     - stock_picking_to_batch_group_fields
     - stock_picking_type_bypass_reservation
@@ -3897,6 +3909,7 @@ web:
     - web_responsive_company_color
     - web_save_discard_button
     - web_search_with_and
+    - web_select_all_companies
     - web_send_message_popup
     - web_session_auto_close
     - web_sort_menu
