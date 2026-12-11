@@ -18,6 +18,7 @@ forgeflow:
 oca:
   account-analytic:
   - analytic_amount_security
+  - account_analytic_distribution_manual
   - account_analytic_line_commercial_partner
   - analytic_hr_department_restriction
   account-budgeting: []
@@ -47,6 +48,8 @@ oca:
   - account_invoice_triple_discount
   - account_move_auto_post_ref
   account-payment:
+  - account_payment_return_import
+  - account_payment_return
   - account_payment_method_base
   - account_payment_notification
   account-reconcile:
@@ -105,6 +108,7 @@ oca:
   - sale_financial_risk
   - stock_financial_risk
   - account_financial_risk
+  - account_credit_control
   crm:
   - crm_stage_mail
   - crm_project_task
@@ -126,6 +130,7 @@ oca:
   - ddmrp_product_replace
   - ddmrp_report_part_flow_index
   delivery-carrier:
+  - delivery_carrier_account
   - delivery_state
   - delivery_package_number
   department: []
@@ -140,6 +145,7 @@ oca:
   donation: []
   dotnet: []
   e-commerce:
+  - website_sale_variant_published
   - website_sale_require_legal
   - website_sale_tax_toggle
   e-learning: []
@@ -158,8 +164,10 @@ oca:
   fleet:
   - fleet_vehicle_inspection
   - fleet_vehicle_service_activity
+  - fleet_vehicle_log_fuel
   geospatial: []
-  helpdesk: []
+  helpdesk:
+  - helpdesk_mgmt
   hr: []
   hr-attendance:
   - hr_attendance_rfid
@@ -198,6 +206,7 @@ oca:
   - mail_activity_board
   - mail_message_search
   - mail_show_follower
+  - mail_forward
   - mail_gateway
   maintenance:
   - maintenance_partner
@@ -222,6 +231,7 @@ oca:
   module-composition-analysis: []
   multi-company:
   - crm_tag_multi_company
+  - partner_multi_company
   - crm_tag_multi_company_sale
   - product_multi_company
   - partner_category_multi_company
@@ -229,6 +239,8 @@ oca:
   - base_multi_company
   - account_multicompany_easy_creation
   - product_tag_multi_company
+  - crm_stage_multi_company
+  - mail_multicompany
   - account_invoice_inter_company
   - partner_category_multi_company_analytic
   odoo-pim:
@@ -258,6 +270,7 @@ oca:
   - product_code_unique
   - product_code_mandatory
   - product_category_code
+  - product_cost_security
   - product_attribute_value_avoid_auto_fill
   - product_manufacturer
   product-configurator: []
@@ -319,6 +332,7 @@ oca:
   sale-workflow:
   - portal_sale_personal_data_only
   - sale_invoice_frequency
+  - sale_multi_template_application
   - sale_order_line_menu
   - sale_partner_delay
   - sale_order_split_strategy
@@ -329,10 +343,12 @@ oca:
   - sale_order_type
   search-engine: []
   server-auth:
+  - vault
   - impersonate_login
   server-backend:
   - base_external_dbsource
   - base_user_role
+  - base_external_dbsource_mssql
   - base_external_dbsource_mysql
   server-brand:
   - portal_debranding
@@ -363,6 +379,7 @@ oca:
   social: []
   spreadsheet:
   - spreadsheet_dashboard_purchase_oca
+  - spreadsheet_oca
   stock-logistics-availability: []
   stock-logistics-barcode: []
   stock-logistics-interfaces: []
@@ -375,6 +392,7 @@ oca:
   stock-logistics-request:
   - stock_request
   stock-logistics-reservation:
+  - stock_quant_manual_assign
   - stock_available_to_promise_release
   stock-logistics-shopfloor: []
   stock-logistics-tracking: []
@@ -382,6 +400,7 @@ oca:
   stock-logistics-warehouse:
   - stock_warehouse_calendar
   - stock_demand_estimate
+  - stock_location_position
   - stock_warehouse_out_pull
   stock-logistics-workflow:
   - stock_split_picking

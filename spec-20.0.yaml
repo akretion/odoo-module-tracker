@@ -1,5 +1,6 @@
 account-analytic:
   modules:
+    - account_analytic_distribution_manual
     - account_analytic_line_commercial_partner
     - analytic_amount_security
     - analytic_hr_department_restriction
@@ -59,6 +60,8 @@ account-payment:
   modules:
     - account_payment_method_base
     - account_payment_notification
+    - account_payment_return
+    - account_payment_return_import
   remotes:
     oca: https://github.com/oca/account-payment
   merges:
@@ -115,6 +118,7 @@ community-data-files:
     - oca 20.0
 credit-control:
   modules:
+    - account_credit_control
     - account_financial_risk
     - sale_financial_risk
     - sale_financial_risk_info
@@ -158,6 +162,7 @@ ddmrp:
     - oca 20.0
 delivery-carrier:
   modules:
+    - delivery_carrier_account
     - delivery_package_number
     - delivery_state
   remotes:
@@ -181,6 +186,7 @@ e-commerce:
   modules:
     - website_sale_require_legal
     - website_sale_tax_toggle
+    - website_sale_variant_published
   remotes:
     oca: https://github.com/oca/e-commerce
   merges:
@@ -199,9 +205,17 @@ event:
 fleet:
   modules:
     - fleet_vehicle_inspection
+    - fleet_vehicle_log_fuel
     - fleet_vehicle_service_activity
   remotes:
     oca: https://github.com/oca/fleet
+  merges:
+    - oca 20.0
+helpdesk:
+  modules:
+    - helpdesk_mgmt
+  remotes:
+    oca: https://github.com/oca/helpdesk
   merges:
     - oca 20.0
 hr-attendance:
@@ -260,6 +274,7 @@ l10n-france:
 mail:
   modules:
     - mail_activity_board
+    - mail_forward
     - mail_gateway
     - mail_message_search
     - mail_show_follower
@@ -303,10 +318,13 @@ multi-company:
     - account_multicompany_easy_creation
     - base_multi_company
     - crm_lost_reason_multi_company
+    - crm_stage_multi_company
     - crm_tag_multi_company
     - crm_tag_multi_company_sale
+    - mail_multicompany
     - partner_category_multi_company
     - partner_category_multi_company_analytic
+    - partner_multi_company
     - product_multi_company
     - product_tag_multi_company
   remotes:
@@ -379,6 +397,7 @@ product-attribute:
     - product_category_code
     - product_code_mandatory
     - product_code_unique
+    - product_cost_security
     - product_manufacturer
     - product_set
     - uom_alias
@@ -460,6 +479,7 @@ sale-workflow:
     - portal_sale_personal_data_only
     - sale_commercial_partner
     - sale_invoice_frequency
+    - sale_multi_template_application
     - sale_order_archive
     - sale_order_line_menu
     - sale_order_split_strategy
@@ -474,6 +494,7 @@ sale-workflow:
 server-auth:
   modules:
     - impersonate_login
+    - vault
   remotes:
     oca: https://github.com/oca/server-auth
   merges:
@@ -481,6 +502,7 @@ server-auth:
 server-backend:
   modules:
     - base_external_dbsource
+    - base_external_dbsource_mssql
     - base_external_dbsource_mysql
     - base_user_role
   remotes:
@@ -526,6 +548,7 @@ server-ux:
 spreadsheet:
   modules:
     - spreadsheet_dashboard_purchase_oca
+    - spreadsheet_oca
   remotes:
     oca: https://github.com/oca/spreadsheet
   merges:
@@ -547,6 +570,7 @@ stock-logistics-request:
 stock-logistics-reservation:
   modules:
     - stock_available_to_promise_release
+    - stock_quant_manual_assign
   remotes:
     oca: https://github.com/oca/stock-logistics-reservation
   merges:
@@ -554,6 +578,7 @@ stock-logistics-reservation:
 stock-logistics-warehouse:
   modules:
     - stock_demand_estimate
+    - stock_location_position
     - stock_warehouse_calendar
     - stock_warehouse_out_pull
   remotes:
