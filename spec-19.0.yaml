@@ -124,6 +124,7 @@ account-invoicing:
     - account_invoice_section_sale_order
     - account_invoice_send_template
     - account_invoice_show_currency_rate
+    - account_invoice_supplier_self_invoice
     - account_invoice_tax_note
     - account_invoice_tax_required
     - account_invoice_transmit_method
@@ -286,6 +287,7 @@ brand:
 business-requirement:
   modules:
     - business_requirement
+    - business_requirement_crm
     - business_requirement_rice
   remotes:
     oca: https://github.com/oca/business-requirement
@@ -547,6 +549,7 @@ e-commerce:
     - website_sale_product_minimal_price
     - website_sale_product_minimal_price_hide_price
     - website_sale_product_multi_website
+    - website_sale_product_multiple_qty
     - website_sale_product_reference_displayed
     - website_sale_product_sort
     - website_sale_quick_checkout
@@ -588,6 +591,7 @@ edi:
     - base_ebill_payment_contract
     - base_edi
     - base_import_pdf_by_template
+    - base_import_pdf_by_template_account
     - base_ubl
     - base_ubl_generate
     - base_ubl_parse
@@ -608,6 +612,7 @@ edi-framework:
     - edi_endpoint_oca
     - edi_exchange_deduplicate_oca
     - edi_exchange_deduplicate_payload_oca
+    - edi_exchange_deduplicate_queue_oca
     - edi_exchange_template_oca
     - edi_lock_output_oca
     - edi_notification_oca
@@ -623,6 +628,13 @@ edi-framework:
     - edi_webservice_oca
   remotes:
     oca: https://github.com/oca/edi-framework
+  merges:
+    - oca 19.0
+edi-framework-wms:
+  modules:
+    - edi_wms_oca
+  remotes:
+    oca: https://github.com/oca/edi-framework-wms
   merges:
     - oca 19.0
 event:
@@ -740,6 +752,7 @@ helpdesk:
     - helpdesk_portal_priority
     - helpdesk_product
     - helpdesk_ticket_close_inactive
+    - helpdesk_ticket_open_tab
     - helpdesk_ticket_partner_response
     - helpdesk_ticket_related
     - helpdesk_type
@@ -831,6 +844,7 @@ l10n-brazil:
   modules:
     - l10n_br_account
     - l10n_br_account_due_list
+    - l10n_br_account_nfe
     - l10n_br_account_payment_order
     - l10n_br_base
     - l10n_br_cnpj_search
@@ -852,6 +866,7 @@ l10n-brazil:
     - l10n_br_nfse
     - l10n_br_nfse_focus
     - l10n_br_nfse_nacional
+    - l10n_br_nfse_paulistana
     - l10n_br_nfse_spec
     - l10n_br_purchase
     - l10n_br_qr_code_emv
@@ -1075,6 +1090,7 @@ multi-company:
     - calendar_event_type_multi_company
     - mail_multicompany
     - mail_template_multi_company
+    - mass_mailing_multi_company
     - partner_category_multi_company
     - partner_multi_company
     - product_category_company
@@ -1137,6 +1153,7 @@ partner-contact:
     - partner_affiliate
     - partner_auto_archive
     - partner_bank_code
+    - partner_capital
     - partner_category_description
     - partner_category_security
     - partner_classification
@@ -1235,6 +1252,7 @@ pos:
     - oca 19.0
 product-attribute:
   modules:
+    - product_assortment
     - product_attribute_archive
     - product_attribute_value_avoid_auto_fill
     - product_category_active
@@ -1283,6 +1301,7 @@ product-attribute:
     - product_user
     - purchase_product_template_tags
     - sale_product_matrix_secondary_unit
+    - stock_product_template_tags
     - uom_alias
     - uom_qty_unique
   remotes:
@@ -1403,6 +1422,7 @@ purchase-workflow:
     - purchase_no_rfq
     - purchase_order_approved
     - purchase_order_archive
+    - purchase_order_etd_eta
     - purchase_order_general_discount
     - purchase_order_line_deep_sort
     - purchase_order_line_description
@@ -1589,6 +1609,7 @@ sale-workflow:
     - sale_confirm_group
     - sale_delivery_split_date
     - sale_delivery_state
+    - sale_discount_display_amount
     - sale_elaboration
     - sale_elaboration_brand
     - sale_exception
@@ -1653,10 +1674,13 @@ sale-workflow:
     - sale_partner_sale_contact_on_project
     - sale_partner_sale_contact_website_sale
     - sale_partner_selectable_option
+    - sale_partner_shipping_default_partner_invoice
     - sale_pricelist_display_surcharge
     - sale_pricelist_global_rule
     - sale_product_multi_add
+    - sale_product_multiple_qty
     - sale_product_set
+    - sale_purchase_stock_auto_cancel
     - sale_purchase_stock_auto_confirm
     - sale_quotation_number
     - sale_require_po_doc
@@ -1783,6 +1807,7 @@ server-ux:
     - base_search_custom_field_filter
     - base_substate
     - base_technical_features
+    - base_warn_option
     - date_range
     - date_range_account
     - developer_menu
@@ -1930,6 +1955,7 @@ stock-logistics-warehouse:
     - stock_vlm_mgmt_kardex
     - stock_warehouse_calendar
     - stock_warehouse_out_pull
+    - stock_warehouse_quarantine_location
     - stock_warehouse_security
   remotes:
     oca: https://github.com/oca/stock-logistics-warehouse
@@ -1983,6 +2009,7 @@ stock-logistics-workflow:
     - stock_picking_return_restricted_qty
     - stock_picking_sale_order_link
     - stock_picking_send_by_mail
+    - stock_picking_split_over_receipt
     - stock_production_lot_active
     - stock_readonly
     - stock_restrict_lot
@@ -2172,6 +2199,7 @@ web-api:
     - endpoint_auth_api_key
     - endpoint_route_handler
     - webservice
+    - webservice_core
     - webservice_server_env
   remotes:
     oca: https://github.com/oca/web-api

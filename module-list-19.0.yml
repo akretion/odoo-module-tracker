@@ -101,6 +101,7 @@ oca:
   - account_billing
   - stock_picking_invoicing
   - account_invoice_refund_link
+  - account_invoice_supplier_self_invoice
   - account_invoice_show_currency_rate
   - account_tax_fixed_amount_currency
   - account_invoice_tax_required
@@ -211,6 +212,7 @@ oca:
   - stock_brand
   business-requirement:
   - business_requirement
+  - business_requirement_crm
   - business_requirement_rice
   calendar:
   - calendar_public_holiday
@@ -374,6 +376,7 @@ oca:
   - product_template_multi_link_date_span
   - website_sale_cart_expire
   - website_sale_product_document_type
+  - website_sale_product_multiple_qty
   - website_sale_wishlist_keep
   - website_sale_tax_selection
   - website_sale_partner_sale_contact
@@ -438,6 +441,7 @@ oca:
   - account_invoice_import
   - account_invoice_export
   - base_ubl_parse
+  - base_import_pdf_by_template_account
   - base_business_document_import_iban
   - base_edi
   - base_business_document_import
@@ -457,13 +461,15 @@ oca:
   - edi_component_oca
   - edi_core_oca
   - edi_lock_output_oca
+  - edi_exchange_deduplicate_queue_oca
   - edi_notification_oca
   - edi_account_oca
   - edi_exchange_template_oca
   - edi_record_metadata_oca
   - edi_ubl_oca
   - edi_webservice_oca
-  edi-framework-wms: []
+  edi-framework-wms:
+  - edi_wms_oca
   edi-voxel: []
   event:
   - event_track_location_overlap
@@ -554,6 +560,7 @@ oca:
   - helpdesk_ticket_related
   - helpdesk_mgmt_project
   - helpdesk_mgmt_timesheet
+  - helpdesk_ticket_open_tab
   - helpdesk_ticket_partner_response
   - helpdesk_ticket_close_inactive
   - helpdesk_mgmt_sale
@@ -617,6 +624,7 @@ oca:
   - document_page_reference
   l10n-brazil:
   - l10n_br_coa_simple
+  - l10n_br_account_nfe
   - l10n_br_stock
   - l10n_br_purchase
   - l10n_br_resource
@@ -647,6 +655,7 @@ oca:
   - l10n_br_fiscal_certificate
   - l10n_br_crm
   - l10n_br_qr_code_emv
+  - l10n_br_nfse_paulistana
   - spec_driven_model
   - l10n_br_nfe_spec
   l10n-france:
@@ -822,6 +831,7 @@ oca:
   - res_company_search_view
   - product_tag_multi_company
   - mail_multicompany
+  - mass_mailing_multi_company
   - account_invoice_inter_company
   odoo-pim:
   - pim
@@ -900,6 +910,7 @@ oca:
   - base_location_nuts
   - partner_ref_unique
   - sale_partner_company_group
+  - partner_capital
   - partner_contact_personal_information_page
   - partner_employee_quantity
   - account_partner_company_group
@@ -957,6 +968,7 @@ oca:
   - product_set
   - product_document_type
   - product_category_product_link
+  - stock_product_template_tags
   - product_code_unique
   - product_supplierinfo_multi_code
   - product_pricelist_direct_print
@@ -978,6 +990,7 @@ oca:
   - product_uom_updatable
   - product_supplierinfo_revision
   - product_pricelist_alternative
+  - product_assortment
   - product_supplierinfo_archive
   - product_pricelist_simulation
   - product_pricelist_revision
@@ -1067,6 +1080,7 @@ oca:
   - purchase_default_terms_conditions
   - purchase_order_approved
   - product_main_seller
+  - purchase_order_etd_eta
   - purchase_force_invoiced
   - purchase_request
   - purchase_v12_control_menu
@@ -1200,8 +1214,10 @@ oca:
   - sale_order_invoice_amount
   - sale_line_name_option
   - sale_order_line_price_lock_by_pricelist
+  - sale_purchase_stock_auto_cancel
   - sale_order_manual_lock
   - sale_order_secondary_unit
+  - sale_partner_shipping_default_partner_invoice
   - sale_elaboration_brand
   - sale_order_price_recalculation
   - sale_stock_picking_blocking
@@ -1243,6 +1259,7 @@ oca:
   - sale_partner_delay
   - sale_order_revision
   - sale_order_line_smartbutton
+  - sale_discount_display_amount
   - sale_delivery_split_date
   - sale_partner_selectable_option
   - sale_order_show_full_address
@@ -1288,6 +1305,7 @@ oca:
   - sale_exception
   - sale_wishlist
   - sale_partner_sale_contact
+  - sale_product_multiple_qty
   - sale_resource_booking
   - sale_order_line_delivery_state
   - product_customerinfo_sale
@@ -1384,6 +1402,7 @@ oca:
   - mail_message_destiny_link_template
   - server_action_mass_edit_onchange
   - base_optional_quick_create
+  - base_warn_option
   - template_content_swapper
   - base_search_custom_field_filter
   shift-planning: []
@@ -1469,6 +1488,7 @@ oca:
   - stock_warehouse_out_pull
   - stock_picking_volume
   - stock_move_location
+  - stock_warehouse_quarantine_location
   - stock_lot_condition
   - stock_vlm_mgmt
   stock-logistics-workflow:
@@ -1507,6 +1527,7 @@ oca:
   - stock_move_valuation_usage
   - stock_move_position
   - stock_picking_backorder_move_qty
+  - stock_picking_split_over_receipt
   - stock_picking_return_restricted_qty
   - stock_interwarehouse_transfer
   - scrap_reason_code
@@ -1667,6 +1688,7 @@ oca:
   - web_widget_url_advanced
   - web_ir_actions_act_window_message
   web-api:
+  - webservice_core
   - webservice
   - endpoint_auth_api_key
   - webservice_server_env
