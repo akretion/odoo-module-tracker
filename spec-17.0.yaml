@@ -304,6 +304,13 @@ bank-statement-import:
     oca: https://github.com/oca/bank-statement-import
   merges:
     - oca 17.0
+barcode-interface:
+  modules:
+    - barcode_scanner
+  remotes:
+    oca: https://github.com/oca/barcode-interface
+  merges:
+    - oca 17.0
 brand:
   modules:
     - account_brand
@@ -594,6 +601,7 @@ e-commerce:
 e-learning:
   modules:
     - website_sale_slides_order_line_link
+    - website_slides_attendees_completed_time
   remotes:
     oca: https://github.com/oca/e-learning
   merges:
@@ -1128,9 +1136,12 @@ margin-analysis:
   modules:
     - account_invoice_margin
     - account_invoice_margin_sale
+    - product_margin_report_landed_costs
     - product_margin_report_sale_margin
     - sale_margin_delivered
+    - sale_margin_delivered_security
     - sale_margin_security
+    - sale_margin_sync
     - sale_report_margin
   remotes:
     oca: https://github.com/oca/margin-analysis
@@ -1772,6 +1783,7 @@ sale-workflow:
     - sale_multi_template_application
     - sale_order_archive
     - sale_order_carrier_auto_assign
+    - sale_order_creation_date
     - sale_order_general_discount
     - sale_order_invoice_amount
     - sale_order_invoicing_finished_task
@@ -2032,6 +2044,7 @@ social:
     - mail_history_mark_unread
     - mail_layout_force
     - mail_layout_preview
+    - mail_message_import
     - mail_no_user_assign_notification
     - mail_notification_custom_subject
     - mail_optional_autofollow
@@ -2245,6 +2258,7 @@ stock-logistics-workflow:
     - stock_picking_auto_create_lot
     - stock_picking_auto_create_lot_sequence
     - stock_picking_back2draft
+    - stock_picking_batch_extended
     - stock_picking_batch_print_pickings
     - stock_picking_carrier
     - stock_picking_filter_lot
@@ -2428,6 +2442,7 @@ vertical-association:
 vertical-construction:
   modules:
     - bc3_importer
+    - sale_certification
   remotes:
     oca: https://github.com/oca/vertical-construction
   merges:
