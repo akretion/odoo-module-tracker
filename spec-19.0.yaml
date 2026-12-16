@@ -202,6 +202,7 @@ ai:
     - ai_connection_openai
     - ai_oca_bridge
     - ai_oca_bridge_extra_parameters
+    - ai_oca_mcp
     - ai_tool
   remotes:
     oca: https://github.com/oca/ai
@@ -550,6 +551,7 @@ e-commerce:
     - website_sale_product_minimal_price_hide_price
     - website_sale_product_multi_website
     - website_sale_product_multiple_qty
+    - website_sale_product_pricelist_item_uom
     - website_sale_product_reference_displayed
     - website_sale_product_sort
     - website_sale_quick_checkout
@@ -625,6 +627,8 @@ edi-framework:
     - edi_sale_oca
     - edi_storage_oca
     - edi_ubl_oca
+    - edi_webservice_component_oca
+    - edi_webservice_core_oca
     - edi_webservice_oca
   remotes:
     oca: https://github.com/oca/edi-framework
@@ -633,6 +637,7 @@ edi-framework:
 edi-framework-wms:
   modules:
     - edi_wms_oca
+    - edi_wms_queue_oca
   remotes:
     oca: https://github.com/oca/edi-framework-wms
   merges:
@@ -1100,6 +1105,7 @@ multi-company:
     - purchase_sale_inter_company
     - res_company_active
     - res_company_search_view
+    - web_switch_company_favorite
   remotes:
     oca: https://github.com/oca/multi-company
   merges:
@@ -1245,6 +1251,7 @@ pos:
     - pos_partner_birthdate
     - pos_printing_qztray
     - pos_product_display_default_code
+    - pos_sale_picking_keep
     - pos_session_sequence
   remotes:
     oca: https://github.com/oca/pos
@@ -1878,6 +1885,7 @@ stock-logistics-orderpoint:
 stock-logistics-reporting:
   modules:
     - stock_delivery_note
+    - stock_forecast_report_exclude_location
     - stock_move_value_report
     - stock_picking_report_custom_description
     - stock_picking_report_delivery_custom_name
@@ -1956,7 +1964,9 @@ stock-logistics-warehouse:
     - stock_warehouse_calendar
     - stock_warehouse_out_pull
     - stock_warehouse_quarantine_location
+    - stock_warehouse_quarantine_location_stock_type
     - stock_warehouse_security
+    - stock_warehouse_stock_type
   remotes:
     oca: https://github.com/oca/stock-logistics-warehouse
   merges:

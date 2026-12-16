@@ -146,6 +146,7 @@ oca:
   - agreement_sale
   ai:
   - ai_connection_openai
+  - ai_oca_mcp
   - ai_connection
   - ai_oca_bridge
   - ai_tool
@@ -417,6 +418,7 @@ oca:
   - website_sale_product_matrix
   - website_sale_stock_provisioning_date
   - website_sale_secondary_unit
+  - website_sale_product_pricelist_item_uom
   - product_template_multi_link
   - website_sale_order_type
   - website_sale_stock_picking_policy
@@ -455,6 +457,7 @@ oca:
   - edi_exchange_deduplicate_payload_oca
   - edi_sale_oca
   - edi_endpoint_oca
+  - edi_webservice_core_oca
   - edi_payload_tracking_oca
   - edi_product_oca
   - edi_queue_oca
@@ -468,8 +471,10 @@ oca:
   - edi_record_metadata_oca
   - edi_ubl_oca
   - edi_webservice_oca
+  - edi_webservice_component_oca
   edi-framework-wms:
   - edi_wms_oca
+  - edi_wms_queue_oca
   edi-voxel: []
   event:
   - event_track_location_overlap
@@ -818,6 +823,7 @@ oca:
   mis-builder-contrib: []
   module-composition-analysis: []
   multi-company:
+  - web_switch_company_favorite
   - product_tax_multicompany_default
   - calendar_event_type_multi_company
   - partner_multi_company
@@ -937,6 +943,7 @@ oca:
   - pms_base
   pos:
   - pos_printing_qztray
+  - pos_sale_picking_keep
   - pos_edit_order_line
   - pos_session_sequence
   - pos_partner_birthdate
@@ -1436,6 +1443,7 @@ oca:
   stock-logistics-release-channel: []
   stock-logistics-reporting:
   - stock_delivery_note
+  - stock_forecast_report_exclude_location
   - stock_picking_report_delivery_custom_name
   - stock_product_demand_info
   - stock_picking_report_custom_description
@@ -1474,6 +1482,7 @@ oca:
   - stock_location_position
   - stock_inventory_justification
   - stock_picking_show_linked
+  - stock_warehouse_quarantine_location_stock_type
   - stock_demand_estimate_matrix
   - account_move_line_product
   - stock_picking_supplier_ref
@@ -1490,6 +1499,7 @@ oca:
   - stock_move_location
   - stock_warehouse_quarantine_location
   - stock_lot_condition
+  - stock_warehouse_stock_type
   - stock_vlm_mgmt
   stock-logistics-workflow:
   - stock_picking_send_by_mail
