@@ -431,6 +431,7 @@ bank-statement-import:
     - account_statement_import_online_wise
     - account_statement_import_sheet_file
     - account_statement_import_sheet_html_file
+    - account_statement_line_clearing_date
     - account_statement_line_order
   remotes:
     oca: https://github.com/oca/bank-statement-import
@@ -1225,6 +1226,7 @@ hr-expense:
     - oca 18.0
 hr-holidays:
   modules:
+    - hr_holidays_accrual_by_tag
     - hr_holidays_allocation_domain
     - hr_holidays_calendar_planning
     - hr_holidays_leave_repeated
