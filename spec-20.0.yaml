@@ -24,6 +24,7 @@ account-financial-reporting:
     - oca 20.0
 account-financial-tools:
   modules:
+    - account_chart_update
     - account_check_deposit
     - account_journal_restrict_mode
     - account_lock_date_update
@@ -97,6 +98,8 @@ bank-payment-alternative:
 bank-statement-import:
   modules:
     - account_statement_import_base
+    - account_statement_import_file
+    - account_statement_import_online
   remotes:
     oca: https://github.com/oca/bank-statement-import
   merges:
@@ -116,6 +119,13 @@ community-data-files:
     oca: https://github.com/oca/community-data-files
   merges:
     - oca 20.0
+connector:
+  modules:
+    - component
+  remotes:
+    oca: https://github.com/oca/connector
+  merges:
+    - oca 20.0
 credit-control:
   modules:
     - account_credit_control
@@ -129,6 +139,8 @@ credit-control:
     - oca 20.0
 crm:
   modules:
+    - crm_partner_assign
+    - crm_project_create
     - crm_project_task
     - crm_stage_mail
     - crm_stage_probability
@@ -214,6 +226,7 @@ fleet:
 helpdesk:
   modules:
     - helpdesk_mgmt
+    - helpdesk_mgmt_project
   remotes:
     oca: https://github.com/oca/helpdesk
   merges:
@@ -240,6 +253,7 @@ knowledge:
     - document_page
     - document_page_access_group
     - document_page_partner
+    - document_page_product
     - document_page_reference
     - document_url
   remotes:
@@ -253,6 +267,7 @@ l10n-brazil:
     - l10n_br_coa
     - l10n_br_crm
     - l10n_br_fiscal
+    - l10n_br_fiscal_certificate
     - l10n_br_zip
   remotes:
     oca: https://github.com/oca/l10n-brazil
@@ -274,16 +289,23 @@ l10n-france:
 mail:
   modules:
     - mail_activity_board
+    - mail_attach_existing_attachment
     - mail_forward
     - mail_gateway
+    - mail_gateway_telegram
     - mail_message_search
+    - mail_partner_opt_out
+    - mail_post_defer
     - mail_show_follower
+    - mail_suggested_recipient_unchecked
+    - mail_template_domain
   remotes:
     oca: https://github.com/oca/mail
   merges:
     - oca 20.0
 maintenance:
   modules:
+    - base_maintenance_group
     - maintenance_equipment_ref
     - maintenance_partner
     - maintenance_purchase
@@ -310,6 +332,22 @@ manufacture:
     - mrp_workorder_sequence
   remotes:
     oca: https://github.com/oca/manufacture
+  merges:
+    - oca 20.0
+manufacture-reporting:
+  modules:
+    - mrp_bom_matrix_report
+  remotes:
+    oca: https://github.com/oca/manufacture-reporting
+  merges:
+    - oca 20.0
+mass-mailing:
+  modules:
+    - mass_mailing_list_dynamic
+    - mass_mailing_partner
+    - mass_mailing_resend
+  remotes:
+    oca: https://github.com/oca/mass-mailing
   merges:
     - oca 20.0
 multi-company:
@@ -377,6 +415,7 @@ partner-contact:
     - partner_contact_gender
     - partner_contact_personal_information_page
     - partner_employee_quantity
+    - partner_firstname
     - partner_industry_secondary
     - partner_title
   remotes:
@@ -400,6 +439,7 @@ product-attribute:
     - product_cost_security
     - product_manufacturer
     - product_set
+    - product_sticker
     - uom_alias
   remotes:
     oca: https://github.com/oca/product-attribute
@@ -493,8 +533,10 @@ sale-workflow:
     - oca 20.0
 server-auth:
   modules:
+    - auth_oauth_multi_token
     - impersonate_login
     - vault
+    - vault_share
   remotes:
     oca: https://github.com/oca/server-auth
   merges:
@@ -515,6 +557,7 @@ server-brand:
     - mail_debranding
     - portal_debranding
     - remove_odoo_enterprise
+    - website_debranding
   remotes:
     oca: https://github.com/oca/server-brand
   merges:
@@ -556,6 +599,7 @@ spreadsheet:
 stock-logistics-reporting:
   modules:
     - stock_picking_report_custom_description
+    - stock_picking_report_valued
   remotes:
     oca: https://github.com/oca/stock-logistics-reporting
   merges:
@@ -608,6 +652,7 @@ storage:
 tier-validation:
   modules:
     - base_tier_validation
+    - purchase_tier_validation
   remotes:
     oca: https://github.com/oca/tier-validation
   merges:
@@ -620,6 +665,7 @@ timesheet:
     - hr_timesheet_partner
     - hr_timesheet_portal
     - hr_timesheet_task_domain
+    - hr_timesheet_time_control
     - sale_timesheet_invoice_link
   remotes:
     oca: https://github.com/oca/timesheet

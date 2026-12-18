@@ -6,21 +6,21 @@ akretion:
   odoo-py3o-report-templates:
   - account_invoice_report_py3o
   odoo-usability:
-  - base_company_extension
-  - base_dynamic_list
-  - stock_product_tree_default
-  - base_usability_akretion
   - base_partner_ref
+  - stock_product_tree_default
   - account_bank_journal_balance
+  - base_usability_akretion
+  - base_dynamic_list
   - account_usability_akretion
+  - base_company_extension
 forgeflow:
   stock-rma: []
 oca:
   account-analytic:
-  - analytic_amount_security
-  - account_analytic_distribution_manual
   - account_analytic_line_commercial_partner
   - analytic_hr_department_restriction
+  - analytic_amount_security
+  - account_analytic_distribution_manual
   account-budgeting: []
   account-closing:
   - account_invoice_start_end_dates
@@ -28,30 +28,31 @@ oca:
   account-financial-reporting:
   - account_tax_balance
   account-financial-tools:
-  - account_usability
-  - account_move_post_date_user
-  - account_check_deposit
-  - account_journal_restrict_mode
   - account_move_line_tax_editable
+  - account_check_deposit
+  - account_move_post_date_user
+  - account_journal_restrict_mode
   - account_lock_date_update
+  - account_chart_update
+  - account_usability
   account-fiscal-rule:
   - account_fiscal_position_vies_warning
   account-invoice-reporting: []
   account-invoicing:
-  - account_invoice_subscription_per_contact
-  - account_invoice_tree_currency
-  - account_invoice_crm_tag
+  - account_invoice_tax_required
   - account_billing
   - account_invoice_refund_link
-  - account_invoice_tax_required
   - portal_account_personal_data_only
+  - account_invoice_tree_currency
   - account_invoice_triple_discount
+  - account_invoice_crm_tag
+  - account_invoice_subscription_per_contact
   - account_move_auto_post_ref
   account-payment:
   - account_payment_return_import
-  - account_payment_return
   - account_payment_method_base
   - account_payment_notification
+  - account_payment_return
   account-reconcile:
   - account_statement_base
   agreement: []
@@ -60,16 +61,18 @@ oca:
   automation: []
   bank-payment: []
   bank-payment-alternative:
-  - account_payment_base_oca
+  - account_payment_sepa_credit_transfer
+  - account_payment_mandate
+  - account_payment_sepa_direct_debit
   - account_payment_mandate_sale
   - account_payment_sepa_base
-  - account_payment_sepa_direct_debit
-  - account_payment_sepa_credit_transfer
-  - account_payment_base_oca_sale
   - account_payment_batch_oca
-  - account_payment_mandate
+  - account_payment_base_oca
+  - account_payment_base_oca_sale
   bank-statement-import:
+  - account_statement_import_online
   - account_statement_import_base
+  - account_statement_import_file
   barcode-interface: []
   brand:
   - product_brand
@@ -80,7 +83,8 @@ oca:
   community-data-files:
   - base_bank_from_iban
   - base_iso3166
-  connector: []
+  connector:
+  - component
   connector-accountedge: []
   connector-cmis: []
   connector-ecommerce: []
@@ -105,49 +109,51 @@ oca:
   cooperative: []
   credit-control:
   - sale_financial_risk_info
-  - sale_financial_risk
-  - stock_financial_risk
   - account_financial_risk
   - account_credit_control
+  - stock_financial_risk
+  - sale_financial_risk
   crm:
   - crm_stage_mail
-  - crm_project_task
   - crm_won_restrict_per_stage
+  - crm_project_task
+  - crm_partner_assign
+  - crm_project_create
   - crm_stage_probability
   crowdfunding: []
   currency:
   - currency_rate_update
   data-protection: []
   ddmrp:
-  - ddmrp_history
   - ddmrp_coverage_days
-  - ddmrp_chatter
-  - ddmrp
-  - ddmrp_cron_actions_as_job
-  - ddmrp_warning
-  - ddmrp_adjustment
-  - ddmrp_warning_as_job
   - ddmrp_product_replace
+  - ddmrp_cron_actions_as_job
+  - ddmrp
+  - ddmrp_warning
+  - ddmrp_chatter
   - ddmrp_report_part_flow_index
+  - ddmrp_warning_as_job
+  - ddmrp_adjustment
+  - ddmrp_history
   delivery-carrier:
-  - delivery_carrier_account
   - delivery_state
+  - delivery_carrier_account
   - delivery_package_number
   department: []
   dms:
-  - dms_field_auto_classification
-  - hr_dms_field
-  - dms_user_role
-  - dms_auto_classification
-  - web_editor_media_dialog_dms
   - dms_field
   - dms
+  - dms_auto_classification
+  - dms_user_role
+  - web_editor_media_dialog_dms
+  - dms_field_auto_classification
+  - hr_dms_field
   donation: []
   dotnet: []
   e-commerce:
-  - website_sale_variant_published
   - website_sale_require_legal
   - website_sale_tax_toggle
+  - website_sale_variant_published
   e-learning: []
   edi: []
   edi-ediversa: []
@@ -156,18 +162,19 @@ oca:
   edi-voxel: []
   event:
   - partner_event
-  - event_sale_free_no_invoiceable
-  - event_registration_mass_mailing
-  - event_contact
   - website_event_questions_by_ticket
+  - event_sale_free_no_invoiceable
+  - event_contact
+  - event_registration_mass_mailing
   field-service: []
   fleet:
-  - fleet_vehicle_inspection
   - fleet_vehicle_service_activity
   - fleet_vehicle_log_fuel
+  - fleet_vehicle_inspection
   geospatial: []
   helpdesk:
   - helpdesk_mgmt
+  - helpdesk_mgmt_project
   hr: []
   hr-attendance:
   - hr_attendance_rfid
@@ -176,103 +183,118 @@ oca:
   infrastructure: []
   interface-git: []
   intrastat-extrastat:
+  - intrastat_base
   - product_harmonized_system
   - product_harmonized_system_stock
-  - intrastat_base
   iot: []
   knowledge:
-  - document_page_access_group
-  - document_knowledge
-  - document_url
   - document_page_partner
-  - document_page
   - document_page_reference
+  - document_knowledge
+  - document_page_access_group
+  - document_page_product
+  - document_page
+  - document_url
   l10n-brazil:
-  - l10n_br_fiscal
-  - l10n_br_coa
   - l10n_br_base
-  - l10n_br_zip
   - l10n_br_account
+  - l10n_br_fiscal
+  - l10n_br_zip
+  - l10n_br_fiscal_certificate
   - l10n_br_crm
+  - l10n_br_coa
   l10n-france:
-  - l10n_fr_account_payment_intl_credit_transfer
   - l10n_fr_department_oversea
   - l10n_fr_siret
+  - l10n_fr_state
   - l10n_fr_department
+  - l10n_fr_account_payment_intl_credit_transfer
   - account_payment_fr_lcr
   - l10n_fr_hr_check_ssnid
-  - l10n_fr_state
   mail:
+  - mail_attach_existing_attachment
+  - mail_post_defer
+  - mail_gateway
   - mail_activity_board
+  - mail_forward
+  - mail_template_domain
   - mail_message_search
   - mail_show_follower
-  - mail_forward
-  - mail_gateway
+  - mail_partner_opt_out
+  - mail_suggested_recipient_unchecked
+  - mail_gateway_telegram
   maintenance:
-  - maintenance_partner
+  - base_maintenance_group
   - maintenance_equipment_ref
+  - maintenance_partner
   - maintenance_purchase
   management-system:
   - mgmtsystem
   manufacture:
-  - mrp_workorder_last_worker
-  - mrp_subcontracting_purchase_link
   - mrp_warehouse_calendar
-  - mrp_production_unique_lot
-  - mrp_multi_level_estimate
+  - mrp_workorder_last_worker
   - mrp_workorder_sequence
-  - mrp_subcontracting_resupply_status
   - mrp_multi_level
-  manufacture-reporting: []
+  - mrp_subcontracting_resupply_status
+  - mrp_production_unique_lot
+  - mrp_subcontracting_purchase_link
+  - mrp_multi_level_estimate
+  manufacture-reporting:
+  - mrp_bom_matrix_report
   margin-analysis: []
-  mass-mailing: []
+  mass-mailing:
+  - mass_mailing_partner
+  - mass_mailing_list_dynamic
+  - mass_mailing_resend
   mis-builder: []
   mis-builder-contrib: []
   module-composition-analysis: []
   multi-company:
-  - crm_tag_multi_company
-  - partner_multi_company
-  - crm_tag_multi_company_sale
   - product_multi_company
-  - partner_category_multi_company
-  - crm_lost_reason_multi_company
-  - base_multi_company
-  - account_multicompany_easy_creation
-  - product_tag_multi_company
   - crm_stage_multi_company
-  - mail_multicompany
+  - crm_tag_multi_company
   - account_invoice_inter_company
   - partner_category_multi_company_analytic
+  - partner_category_multi_company
+  - account_multicompany_easy_creation
+  - crm_lost_reason_multi_company
+  - product_tag_multi_company
+  - base_multi_company
+  - crm_tag_multi_company_sale
+  - partner_multi_company
+  - mail_multicompany
   odoo-pim:
+  - product_attribute_set
   - pim
   - attribute_set
-  - product_attribute_set
   operating-unit: []
   partner-contact:
-  - partner_contact_access_link
   - partner_category_security
-  - partner_title
-  - partner_contact_department
-  - base_location
-  - partner_contact_gender
-  - partner_capital
-  - partner_contact_personal_information_page
   - partner_employee_quantity
+  - partner_contact_access_link
+  - partner_title
   - partner_industry_secondary
+  - partner_contact_gender
+  - partner_contact_personal_information_page
+  - partner_capital
+  - partner_contact_department
+  - partner_firstname
+  - base_location
   payroll: []
   pms: []
   pos:
   - pos_config_logo
   product-attribute:
-  - product_category_active
-  - uom_alias
   - product_set
-  - product_code_unique
-  - product_code_mandatory
   - product_category_code
-  - product_cost_security
   - product_attribute_value_avoid_auto_fill
+  - product_category_active
   - product_manufacturer
+  - product_sticker
+  - product_code_unique
+  - uom_alias
+  - product_cost_security
+  - product_code_mandatory
   product-configurator: []
   product-kitting: []
   product-pack: []
@@ -280,28 +302,28 @@ oca:
   product-variant: []
   program: []
   project:
-  - project_task_pull_request_state
-  - project_task_description_template
-  - project_department
   - project_task_product
   - project_task_pull_request
-  - project_task_default_stage
+  - project_task_pull_request_state
   - project_administrator_restricted_visibility
-  - project_key
   - project_task_stage_auto_state
+  - project_task_default_stage
+  - project_key
+  - project_task_description_template
+  - project_department
   project-agile: []
   project-reporting: []
   purchase-reporting:
   - purchase_order_report_hide_tax
   purchase-workflow:
+  - purchase_order_uninvoiced_amount
+  - product_supplierinfo_purchase_contact
+  - purchase_order_line_price_unit_digits
   - purchase_order_internal_note
   - purchase_manual_delivery
-  - purchase_order_uninvoiced_amount
   - purchase_all_shipments
-  - product_supplierinfo_purchase_contact
   - purchase_order_line_menu
   - purchase_lot
-  - purchase_order_line_price_unit_digits
   queue:
   - test_queue_job
   - queue_job
@@ -311,9 +333,9 @@ oca:
   reporting-engine:
   - report_xlsx_helper
   - report_qweb_element_page_visibility
-  - report_qweb_parameter
   - report_xlsx
   - sql_request_abstract
+  - report_qweb_parameter
   resource: []
   rest-api: []
   rest-framework: []
@@ -332,54 +354,57 @@ oca:
   sale-workflow:
   - portal_sale_personal_data_only
   - sale_invoice_frequency
-  - sale_multi_template_application
-  - sale_order_line_menu
+  - sale_order_archive
+  - sale_commercial_partner
   - sale_partner_delay
   - sale_order_split_strategy
-  - sale_order_archive
-  - sale_partner_incoterm
-  - sale_commercial_partner
+  - sale_order_line_menu
   - sales_team_security
+  - sale_partner_incoterm
   - sale_order_type
+  - sale_multi_template_application
   search-engine: []
   server-auth:
-  - vault
+  - auth_oauth_multi_token
   - impersonate_login
+  - vault
+  - vault_share
   server-backend:
   - base_external_dbsource
-  - base_user_role
-  - base_external_dbsource_mssql
   - base_external_dbsource_mysql
+  - base_external_dbsource_mssql
+  - base_user_role
   server-brand:
-  - portal_debranding
-  - disable_odoo_online
   - remove_odoo_enterprise
+  - portal_debranding
   - mail_debranding
+  - website_debranding
+  - disable_odoo_online
   server-env: []
   server-tools:
-  - base_view_inheritance_extension
-  - auto_backup
-  - scheduler_error_mailer
-  - upgrade_analysis
-  - base_cron_exclusion
   - tracking_manager
+  - base_view_inheritance_extension
+  - scheduler_error_mailer
+  - auto_backup
+  - base_cron_exclusion
+  - upgrade_analysis
   server-ux:
-  - base_cancel_confirm
+  - mail_message_destiny_link_template
   - developer_menu
   - server_action_mass_edit
   - base_technical_features
+  - base_cancel_confirm
+  - date_range
   - filter_multi_user
   - list_write_date
-  - date_range
-  - mail_message_destiny_link_template
   shift-planning: []
   shopfloor-app: []
   shoppingfeed: []
   sign: []
   social: []
   spreadsheet:
-  - spreadsheet_dashboard_purchase_oca
   - spreadsheet_oca
+  - spreadsheet_dashboard_purchase_oca
   stock-logistics-availability: []
   stock-logistics-barcode: []
   stock-logistics-interfaces: []
@@ -388,6 +413,7 @@ oca:
   stock-logistics-putaway: []
   stock-logistics-release-channel: []
   stock-logistics-reporting:
+  - stock_picking_report_valued
   - stock_picking_report_custom_description
   stock-logistics-request:
   - stock_request
@@ -398,32 +424,34 @@ oca:
   stock-logistics-tracking: []
   stock-logistics-transport: []
   stock-logistics-warehouse:
-  - stock_warehouse_calendar
+  - stock_warehouse_out_pull
   - stock_demand_estimate
   - stock_location_position
-  - stock_warehouse_out_pull
+  - stock_warehouse_calendar
   stock-logistics-workflow:
-  - stock_split_picking
   - sale_stock_picking_invoice_link
-  - stock_production_lot_active
-  - stock_restrict_lot
-  - stock_picking_invoice_link
   - stock_picking_sale_order_link
+  - stock_picking_invoice_link
+  - stock_restrict_lot
+  - stock_production_lot_active
   - stock_account_product_run_fifo_hook
+  - stock_split_picking
   stock-weighing: []
   storage:
   - fs_storage
   survey: []
   sustainability: []
   tier-validation:
+  - purchase_tier_validation
   - base_tier_validation
   timesheet:
-  - sale_timesheet_invoice_link
-  - hr_timesheet_portal
-  - hr_employee_cost_history
-  - hr_timesheet_partner
-  - hr_timesheet_task_domain
   - hr_timesheet_amount_security
+  - hr_timesheet_portal
+  - sale_timesheet_invoice_link
+  - hr_timesheet_partner
+  - hr_timesheet_time_control
+  - hr_employee_cost_history
+  - hr_timesheet_task_domain
   - hr_timesheet_autofill_project_off
   version-control-platform: []
   vertical-abbey: []
@@ -443,24 +471,24 @@ oca:
   vertical-travel: []
   wallet: []
   web:
-  - web_environment_ribbon
-  - web_widget_bokeh_chart
-  - web_remember_tree_column_width
   - web_ir_actions_act_multi
   - web_widget_x2many_2d_matrix
-  - web_tree_many2one_clickable
-  - web_navbar_light
-  - web_dark_mode
   - web_timeline
-  - web_quick_start_screen
   - web_chatter_position
+  - web_environment_ribbon
   - web_widget_numeric_step
-  - web_refresher
-  - web_m2x_options
-  - web_responsive
-  - web_dialog_size
   - web_filter_header_button
+  - web_dialog_size
+  - web_responsive
+  - web_dark_mode
+  - web_widget_bokeh_chart
+  - web_tree_many2one_clickable
   - web_pivot_computed_measure
+  - web_m2x_options
+  - web_navbar_light
+  - web_quick_start_screen
+  - web_remember_tree_column_width
+  - web_refresher
   web-api: []
   web-api-contrib: []
   web-app-shell: []
