@@ -526,6 +526,7 @@ e-commerce:
     - website_sale_category_smart_button
     - website_sale_charge_payment_fee
     - website_sale_checkout_skip_payment
+    - website_sale_comparison_attribute_display_type
     - website_sale_comparison_hide_price
     - website_sale_comparison_specification_variant
     - website_sale_hide_empty_category
@@ -564,6 +565,7 @@ e-commerce:
     - website_sale_stock_product_matrix
     - website_sale_stock_provisioning_date
     - website_sale_tax_selection
+    - website_sale_tax_toggle
     - website_sale_uom_continuous
     - website_sale_variant_extra_fields
     - website_sale_vat_required
@@ -625,6 +627,8 @@ edi-framework:
     - edi_queue_oca
     - edi_record_metadata_oca
     - edi_sale_oca
+    - edi_stock_oca
+    - edi_stock_picking_batch_oca
     - edi_storage_oca
     - edi_ubl_oca
     - edi_webservice_component_oca
@@ -638,6 +642,7 @@ edi-framework-wms:
   modules:
     - edi_wms_oca
     - edi_wms_queue_oca
+    - edi_wms_stock_external_inventory_report_oca
   remotes:
     oca: https://github.com/oca/edi-framework-wms
   merges:
@@ -1262,6 +1267,7 @@ product-attribute:
     - product_assortment
     - product_attribute_archive
     - product_attribute_value_avoid_auto_fill
+    - product_catalog_stock
     - product_category_active
     - product_category_code
     - product_category_product_link
@@ -1378,6 +1384,7 @@ project:
     - project_task_product_stock
     - project_task_pull_request
     - project_task_pull_request_state
+    - project_task_related
     - project_task_stage_auto_state
     - project_task_stage_lock
     - project_task_stage_mgmt
@@ -1480,7 +1487,10 @@ repair:
     - repair_reason
     - repair_security
     - repair_service
+    - repair_stock
     - repair_stock_move_menu
+    - repair_timesheet
+    - repair_type
   remotes:
     oca: https://github.com/oca/repair
   merges:
@@ -1775,6 +1785,7 @@ server-tools:
     - base_fontawesome
     - base_force_record_noupdate
     - base_kanban_stage
+    - base_model_restrict_update
     - base_partition
     - base_search_fuzzy
     - base_technical_user
@@ -1941,6 +1952,8 @@ stock-logistics-warehouse:
     - account_move_line_product
     - stock_demand_estimate
     - stock_demand_estimate_matrix
+    - stock_external_inventory_report
+    - stock_external_inventory_report_queue
     - stock_inventory
     - stock_inventory_discrepancy
     - stock_inventory_justification
@@ -1961,6 +1974,7 @@ stock-logistics-warehouse:
     - stock_secondary_unit
     - stock_vlm_mgmt
     - stock_vlm_mgmt_kardex
+    - stock_vlm_mgmt_modula
     - stock_warehouse_calendar
     - stock_warehouse_out_pull
     - stock_warehouse_quarantine_location
@@ -2091,6 +2105,7 @@ tier-validation:
     - base_tier_validation_confirm_auth
     - base_tier_validation_correction
     - base_tier_validation_delegation
+    - base_tier_validation_delegation_hr
     - base_tier_validation_formula
     - base_tier_validation_forward
     - base_tier_validation_server_action
