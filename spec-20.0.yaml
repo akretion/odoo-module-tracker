@@ -99,6 +99,7 @@ bank-statement-import:
   modules:
     - account_statement_import_base
     - account_statement_import_file
+    - account_statement_import_ofx
     - account_statement_import_online
   remotes:
     oca: https://github.com/oca/bank-statement-import
@@ -399,6 +400,7 @@ odoo-usability:
     - base_company_extension
     - base_dynamic_list
     - base_partner_ref
+    - base_profile_akretion
     - base_usability_akretion
     - stock_product_tree_default
   remotes:
@@ -450,6 +452,7 @@ project:
     - project_administrator_restricted_visibility
     - project_department
     - project_key
+    - project_task_ancestor
     - project_task_default_stage
     - project_task_description_template
     - project_task_product
@@ -651,8 +654,11 @@ storage:
     - oca 20.0
 tier-validation:
   modules:
+    - account_move_tier_validation
     - base_tier_validation
+    - base_tier_validation_board
     - purchase_tier_validation
+    - sale_tier_validation
   remotes:
     oca: https://github.com/oca/tier-validation
   merges:
@@ -689,6 +695,7 @@ web:
     - web_timeline
     - web_tree_many2one_clickable
     - web_widget_bokeh_chart
+    - web_widget_mpld3_chart
     - web_widget_numeric_step
     - web_widget_x2many_2d_matrix
   remotes:

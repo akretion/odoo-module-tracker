@@ -7,6 +7,7 @@ akretion:
   - account_invoice_report_py3o
   odoo-usability:
   - base_partner_ref
+  - base_profile_akretion
   - stock_product_tree_default
   - account_bank_journal_balance
   - base_usability_akretion
@@ -70,6 +71,7 @@ oca:
   - account_payment_base_oca
   - account_payment_base_oca_sale
   bank-statement-import:
+  - account_statement_import_ofx
   - account_statement_import_online
   - account_statement_import_base
   - account_statement_import_file
@@ -306,6 +308,7 @@ oca:
   - project_task_pull_request
   - project_task_pull_request_state
   - project_administrator_restricted_visibility
+  - project_task_ancestor
   - project_task_stage_auto_state
   - project_task_default_stage
   - project_key
@@ -442,7 +445,10 @@ oca:
   survey: []
   sustainability: []
   tier-validation:
+  - account_move_tier_validation
+  - base_tier_validation_board
   - purchase_tier_validation
+  - sale_tier_validation
   - base_tier_validation
   timesheet:
   - hr_timesheet_amount_security
@@ -472,6 +478,7 @@ oca:
   wallet: []
   web:
   - web_ir_actions_act_multi
+  - web_widget_mpld3_chart
   - web_widget_x2many_2d_matrix
   - web_timeline
   - web_chatter_position
