@@ -73,8 +73,10 @@ oca:
   bank-statement-import:
   - account_statement_import_ofx
   - account_statement_import_online
+  - account_statement_import_sheet_file
   - account_statement_import_base
   - account_statement_import_file
+  - account_statement_import_online_ponto
   barcode-interface: []
   brand:
   - product_brand
@@ -131,6 +133,7 @@ oca:
   - ddmrp_product_replace
   - ddmrp_cron_actions_as_job
   - ddmrp
+  - ddmrp_adjustment_matrix
   - ddmrp_warning
   - ddmrp_chatter
   - ddmrp_report_part_flow_index
@@ -206,9 +209,11 @@ oca:
   - l10n_br_crm
   - l10n_br_coa
   l10n-france:
+  - l10n_fr_cog
   - l10n_fr_department_oversea
   - l10n_fr_siret
   - l10n_fr_state
+  - account_statement_import_fr_cfonb
   - l10n_fr_department
   - l10n_fr_account_payment_intl_credit_transfer
   - account_payment_fr_lcr
@@ -261,6 +266,7 @@ oca:
   - account_multicompany_easy_creation
   - crm_lost_reason_multi_company
   - product_tag_multi_company
+  - mass_mailing_multi_company
   - base_multi_company
   - crm_tag_multi_company_sale
   - partner_multi_company

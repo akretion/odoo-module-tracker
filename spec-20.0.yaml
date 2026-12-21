@@ -101,6 +101,8 @@ bank-statement-import:
     - account_statement_import_file
     - account_statement_import_ofx
     - account_statement_import_online
+    - account_statement_import_online_ponto
+    - account_statement_import_sheet_file
   remotes:
     oca: https://github.com/oca/bank-statement-import
   merges:
@@ -161,6 +163,7 @@ ddmrp:
   modules:
     - ddmrp
     - ddmrp_adjustment
+    - ddmrp_adjustment_matrix
     - ddmrp_chatter
     - ddmrp_coverage_days
     - ddmrp_cron_actions_as_job
@@ -277,7 +280,9 @@ l10n-brazil:
 l10n-france:
   modules:
     - account_payment_fr_lcr
+    - account_statement_import_fr_cfonb
     - l10n_fr_account_payment_intl_credit_transfer
+    - l10n_fr_cog
     - l10n_fr_department
     - l10n_fr_department_oversea
     - l10n_fr_hr_check_ssnid
@@ -361,6 +366,7 @@ multi-company:
     - crm_tag_multi_company
     - crm_tag_multi_company_sale
     - mail_multicompany
+    - mass_mailing_multi_company
     - partner_category_multi_company
     - partner_category_multi_company_analytic
     - partner_multi_company
