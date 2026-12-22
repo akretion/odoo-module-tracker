@@ -28,6 +28,7 @@ account-financial-tools:
     - account_check_deposit
     - account_journal_restrict_mode
     - account_lock_date_update
+    - account_move_line_purchase_info
     - account_move_line_tax_editable
     - account_move_post_date_user
     - account_usability
@@ -53,6 +54,7 @@ account-invoicing:
     - account_invoice_triple_discount
     - account_move_auto_post_ref
     - portal_account_personal_data_only
+    - sale_credit_note_reversal
   remotes:
     oca: https://github.com/oca/account-invoicing
   merges:
@@ -328,6 +330,7 @@ management-system:
     - oca 20.0
 manufacture:
   modules:
+    - account_move_line_mrp_info
     - mrp_multi_level
     - mrp_multi_level_estimate
     - mrp_production_unique_lot
@@ -479,6 +482,7 @@ purchase-reporting:
 purchase-workflow:
   modules:
     - product_supplierinfo_purchase_contact
+    - purchase_advance_payment
     - purchase_all_shipments
     - purchase_lot
     - purchase_manual_delivery
@@ -632,6 +636,7 @@ stock-logistics-warehouse:
   modules:
     - stock_demand_estimate
     - stock_location_position
+    - stock_picking_show_linked
     - stock_warehouse_calendar
     - stock_warehouse_out_pull
   remotes:
