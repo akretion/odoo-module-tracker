@@ -285,6 +285,7 @@ l10n-france:
     - account_statement_import_fr_cfonb
     - l10n_fr_account_payment_intl_credit_transfer
     - l10n_fr_cog
+    - l10n_fr_das2
     - l10n_fr_department
     - l10n_fr_department_oversea
     - l10n_fr_hr_check_ssnid
@@ -484,12 +485,15 @@ purchase-workflow:
     - product_supplierinfo_purchase_contact
     - purchase_advance_payment
     - purchase_all_shipments
+    - purchase_line_reassign
     - purchase_lot
     - purchase_manual_delivery
+    - purchase_open_qty
     - purchase_order_internal_note
     - purchase_order_line_menu
     - purchase_order_line_price_unit_digits
     - purchase_order_uninvoiced_amount
+    - purchase_uom_discrete
   remotes:
     oca: https://github.com/oca/purchase-workflow
   merges:
@@ -535,6 +539,7 @@ sale-workflow:
     - sale_multi_template_application
     - sale_order_archive
     - sale_order_line_menu
+    - sale_order_line_no_print
     - sale_order_split_strategy
     - sale_order_type
     - sale_partner_delay
@@ -581,6 +586,7 @@ server-tools:
     - base_cron_exclusion
     - base_view_inheritance_extension
     - scheduler_error_mailer
+    - sentry
     - tracking_manager
     - upgrade_analysis
   remotes:
