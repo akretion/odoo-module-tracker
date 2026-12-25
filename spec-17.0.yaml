@@ -558,6 +558,7 @@ dms:
     - oca 17.0
 e-commerce:
   modules:
+    - website_sale_acquirer_confirm_order
     - website_sale_affiliate
     - website_sale_b2x_alt_price
     - website_sale_barcode_search
@@ -691,6 +692,7 @@ field-service:
     - fieldservice
     - fieldservice_account
     - fieldservice_account_analytic
+    - fieldservice_account_payment
     - fieldservice_activity
     - fieldservice_address_no_change
     - fieldservice_agreement
@@ -1568,6 +1570,7 @@ purchase-workflow:
     - purchase_no_rfq
     - purchase_open_qty
     - purchase_order_approved
+    - purchase_order_approved_mrp
     - purchase_order_archive
     - purchase_order_date_approve_editable
     - purchase_order_general_discount
@@ -1655,6 +1658,7 @@ repair:
 report-print-send:
   modules:
     - base_report_to_printer
+    - base_report_to_printer_qztray
     - printer_zpl2
   remotes:
     oca: https://github.com/oca/report-print-send
