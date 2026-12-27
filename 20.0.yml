@@ -20118,7 +20118,206 @@ oca:
       maintainers: []
       name: Helpdesk Project
       summary: Add the option to select project in the tickets.
-  hr: {}
+  hr:
+    hr_employee_firstname:
+      author: Savoir-faire Linux, Fekete Mihai (Forest and Biomass Services Romania),
+        Onestein, Odoo Community Association (OCA)
+      depends:
+      - hr
+      description: "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\
+        \ \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"\
+        http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n<meta\
+        \ http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n<meta\
+        \ name=\"generator\" content=\"Docutils: https://docutils.sourceforge.io/\"\
+        \ />\n<title>HR Employee First Name, Last Name</title>\n<style type=\"text/css\"\
+        >\n\n/*\n:Author: David Goodger (goodger@python.org)\n:Id: $Id: html4css1.css\
+        \ 9511 2024-01-13 09:50:07Z milde $\n:Copyright: This stylesheet has been\
+        \ placed in the public domain.\n\nDefault cascading style sheet for the HTML\
+        \ output of Docutils.\nDespite the name, some widely supported CSS2 features\
+        \ are used.\n\nSee https://docutils.sourceforge.io/docs/howto/html-stylesheets.html\
+        \ for how to\ncustomize this style sheet.\n*/\n\n/* used to remove borders\
+        \ from tables and images */\n.borderless, table.borderless td, table.borderless\
+        \ th {\n  border: 0 }\n\ntable.borderless td, table.borderless th {\n  /*\
+        \ Override padding for \"table.docutils td\" with \"! important\".\n     The\
+        \ right padding separates the table cells. */\n  padding: 0 0.5em 0 0 ! important\
+        \ }\n\n.first {\n  /* Override more specific margin styles with \"! important\"\
+        . */\n  margin-top: 0 ! important }\n\n.last, .with-subtitle {\n  margin-bottom:\
+        \ 0 ! important }\n\n.hidden {\n  display: none }\n\n.subscript {\n  vertical-align:\
+        \ sub;\n  font-size: smaller }\n\n.superscript {\n  vertical-align: super;\n\
+        \  font-size: smaller }\n\na.toc-backref {\n  text-decoration: none ;\n  color:\
+        \ black }\n\nblockquote.epigraph {\n  margin: 2em 5em ; }\n\ndl.docutils dd\
+        \ {\n  margin-bottom: 0.5em }\n\nobject[type=\"image/svg+xml\"], object[type=\"\
+        application/x-shockwave-flash\"] {\n  overflow: hidden;\n}\n\n/* Uncomment\
+        \ (and remove this text!) to get bold-faced definition list terms\ndl.docutils\
+        \ dt {\n  font-weight: bold }\n*/\n\ndiv.abstract {\n  margin: 2em 5em }\n\
+        \ndiv.abstract p.topic-title {\n  font-weight: bold ;\n  text-align: center\
+        \ }\n\ndiv.admonition, div.attention, div.caution, div.danger, div.error,\n\
+        div.hint, div.important, div.note, div.tip, div.warning {\n  margin: 2em ;\n\
+        \  border: medium outset ;\n  padding: 1em }\n\ndiv.admonition p.admonition-title,\
+        \ div.hint p.admonition-title,\ndiv.important p.admonition-title, div.note\
+        \ p.admonition-title,\ndiv.tip p.admonition-title {\n  font-weight: bold ;\n\
+        \  font-family: sans-serif }\n\ndiv.attention p.admonition-title, div.caution\
+        \ p.admonition-title,\ndiv.danger p.admonition-title, div.error p.admonition-title,\n\
+        div.warning p.admonition-title, .code .error {\n  color: red ;\n  font-weight:\
+        \ bold ;\n  font-family: sans-serif }\n\n/* Uncomment (and remove this text!)\
+        \ to get reduced vertical space in\n   compound paragraphs.\ndiv.compound\
+        \ .compound-first, div.compound .compound-middle {\n  margin-bottom: 0.5em\
+        \ }\n\ndiv.compound .compound-last, div.compound .compound-middle {\n  margin-top:\
+        \ 0.5em }\n*/\n\ndiv.dedication {\n  margin: 2em 5em ;\n  text-align: center\
+        \ ;\n  font-style: italic }\n\ndiv.dedication p.topic-title {\n  font-weight:\
+        \ bold ;\n  font-style: normal }\n\ndiv.figure {\n  margin-left: 2em ;\n \
+        \ margin-right: 2em }\n\ndiv.footer, div.header {\n  clear: both;\n  font-size:\
+        \ smaller }\n\ndiv.line-block {\n  display: block ;\n  margin-top: 1em ;\n\
+        \  margin-bottom: 1em }\n\ndiv.line-block div.line-block {\n  margin-top:\
+        \ 0 ;\n  margin-bottom: 0 ;\n  margin-left: 1.5em }\n\ndiv.sidebar {\n  margin:\
+        \ 0 0 0.5em 1em ;\n  border: medium outset ;\n  padding: 1em ;\n  background-color:\
+        \ #ffffee ;\n  width: 40% ;\n  float: right ;\n  clear: right }\n\ndiv.sidebar\
+        \ p.rubric {\n  font-family: sans-serif ;\n  font-size: medium }\n\ndiv.system-messages\
+        \ {\n  margin: 5em }\n\ndiv.system-messages h1 {\n  color: red }\n\ndiv.system-message\
+        \ {\n  border: medium outset ;\n  padding: 1em }\n\ndiv.system-message p.system-message-title\
+        \ {\n  color: red ;\n  font-weight: bold }\n\ndiv.topic {\n  margin: 2em }\n\
+        \nh1.section-subtitle, h2.section-subtitle, h3.section-subtitle,\nh4.section-subtitle,\
+        \ h5.section-subtitle, h6.section-subtitle {\n  margin-top: 0.4em }\n\nh1.title\
+        \ {\n  text-align: center }\n\nh2.subtitle {\n  text-align: center }\n\nhr.docutils\
+        \ {\n  width: 75% }\n\nimg.align-left, .figure.align-left, object.align-left,\
+        \ table.align-left {\n  clear: left ;\n  float: left ;\n  margin-right: 1em\
+        \ }\n\nimg.align-right, .figure.align-right, object.align-right, table.align-right\
+        \ {\n  clear: right ;\n  float: right ;\n  margin-left: 1em }\n\nimg.align-center,\
+        \ .figure.align-center, object.align-center {\n  display: block;\n  margin-left:\
+        \ auto;\n  margin-right: auto;\n}\n\ntable.align-center {\n  margin-left:\
+        \ auto;\n  margin-right: auto;\n}\n\n.align-left {\n  text-align: left }\n\
+        \n.align-center {\n  clear: both ;\n  text-align: center }\n\n.align-right\
+        \ {\n  text-align: right }\n\n/* reset inner alignment in figures */\ndiv.align-right\
+        \ {\n  text-align: inherit }\n\n/* div.align-center * { */\n/*   text-align:\
+        \ left } */\n\n.align-top    {\n  vertical-align: top }\n\n.align-middle {\n\
+        \  vertical-align: middle }\n\n.align-bottom {\n  vertical-align: bottom }\n\
+        \nol.simple, ul.simple {\n  margin-bottom: 1em }\n\nol.arabic {\n  list-style:\
+        \ decimal }\n\nol.loweralpha {\n  list-style: lower-alpha }\n\nol.upperalpha\
+        \ {\n  list-style: upper-alpha }\n\nol.lowerroman {\n  list-style: lower-roman\
+        \ }\n\nol.upperroman {\n  list-style: upper-roman }\n\np.attribution {\n \
+        \ text-align: right ;\n  margin-left: 50% }\n\np.caption {\n  font-style:\
+        \ italic }\n\np.credits {\n  font-style: italic ;\n  font-size: smaller }\n\
+        \np.label {\n  white-space: nowrap }\n\np.rubric {\n  font-weight: bold ;\n\
+        \  font-size: larger ;\n  color: maroon ;\n  text-align: center }\n\np.sidebar-title\
+        \ {\n  font-family: sans-serif ;\n  font-weight: bold ;\n  font-size: larger\
+        \ }\n\np.sidebar-subtitle {\n  font-family: sans-serif ;\n  font-weight: bold\
+        \ }\n\np.topic-title {\n  font-weight: bold }\n\npre.address {\n  margin-bottom:\
+        \ 0 ;\n  margin-top: 0 ;\n  font: inherit }\n\npre.literal-block, pre.doctest-block,\
+        \ pre.math, pre.code {\n  margin-left: 2em ;\n  margin-right: 2em }\n\npre.code\
+        \ .ln { color: gray; } /* line numbers */\npre.code, code { background-color:\
+        \ #eeeeee }\npre.code .comment, code .comment { color: #5C6576 }\npre.code\
+        \ .keyword, code .keyword { color: #3B0D06; font-weight: bold }\npre.code\
+        \ .literal.string, code .literal.string { color: #0C5404 }\npre.code .name.builtin,\
+        \ code .name.builtin { color: #352B84 }\npre.code .deleted, code .deleted\
+        \ { background-color: #DEB0A1}\npre.code .inserted, code .inserted { background-color:\
+        \ #A3D289}\n\nspan.classifier {\n  font-family: sans-serif ;\n  font-style:\
+        \ oblique }\n\nspan.classifier-delimiter {\n  font-family: sans-serif ;\n\
+        \  font-weight: bold }\n\nspan.interpreted {\n  font-family: sans-serif }\n\
+        \nspan.option {\n  white-space: nowrap }\n\nspan.pre {\n  white-space: pre\
+        \ }\n\nspan.problematic, pre.problematic {\n  color: red }\n\nspan.section-subtitle\
+        \ {\n  /* font-size relative to parent (h1..h6 element) */\n  font-size: 80%\
+        \ }\n\ntable.citation {\n  border-left: solid 1px gray;\n  margin-left: 1px\
+        \ }\n\ntable.docinfo {\n  margin: 2em 4em }\n\ntable.docutils {\n  margin-top:\
+        \ 0.5em ;\n  margin-bottom: 0.5em }\n\ntable.footnote {\n  border-left: solid\
+        \ 1px black;\n  margin-left: 1px }\n\ntable.docutils td, table.docutils th,\n\
+        table.docinfo td, table.docinfo th {\n  padding-left: 0.5em ;\n  padding-right:\
+        \ 0.5em ;\n  vertical-align: top }\n\ntable.docutils th.field-name, table.docinfo\
+        \ th.docinfo-name {\n  font-weight: bold ;\n  text-align: left ;\n  white-space:\
+        \ nowrap ;\n  padding-left: 0 }\n\n/* \"booktabs\" style (no vertical lines)\
+        \ */\ntable.docutils.booktabs {\n  border: 0px;\n  border-top: 2px solid;\n\
+        \  border-bottom: 2px solid;\n  border-collapse: collapse;\n}\ntable.docutils.booktabs\
+        \ * {\n  border: 0px;\n}\ntable.docutils.booktabs th {\n  border-bottom: thin\
+        \ solid;\n  text-align: left;\n}\n\nh1 tt.docutils, h2 tt.docutils, h3 tt.docutils,\n\
+        h4 tt.docutils, h5 tt.docutils, h6 tt.docutils {\n  font-size: 100% }\n\n\
+        ul.auto-toc {\n  list-style-type: none }\n\n</style>\n</head>\n<body>\n<div\
+        \ class=\"document\">\n\n\n<a class=\"reference external image-reference\"\
+        \ href=\"https://odoo-community.org/get-involved?utm_source=readme\">\n<img\
+        \ alt=\"Odoo Community Association\" src=\"https://odoo-community.org/readme-banner-image\"\
+        \ />\n</a>\n<div class=\"section\" id=\"hr-employee-first-name-last-name\"\
+        >\n<h1>HR Employee First Name, Last Name</h1>\n<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\
+        !! This file is generated by oca-gen-addon-readme !!\n!! changes will be overwritten.\
+        \                   !!\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\
+        !! source digest: sha256:a3644cfd9b50ec545c399345299cd70ebb685dcf2d9cee09d9b65fef7e3cdbfc\n\
+        !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->\n<p><a class=\"reference\
+        \ external image-reference\" href=\"https://odoo-community.org/page/development-status\"\
+        ><img alt=\"Beta\" src=\"https://img.shields.io/badge/maturity-Beta-yellow.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"http://www.gnu.org/licenses/agpl-3.0-standalone.html\"\
+        ><img alt=\"License: AGPL-3\" src=\"https://img.shields.io/badge/license-AGPL--3-blue.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://github.com/OCA/hr/tree/20.0/hr_employee_firstname\"\
+        ><img alt=\"OCA/hr\" src=\"https://img.shields.io/badge/github-OCA%2Fhr-lightgray.png?logo=github\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://translation.odoo-community.org/projects/hr-20-0/hr-20-0-hr_employee_firstname\"\
+        ><img alt=\"Translate me on Weblate\" src=\"https://img.shields.io/badge/weblate-Translate%20me-F47D42.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://runboat.odoo-community.org/builds?repo=OCA/hr&amp;target_branch=20.0\"\
+        ><img alt=\"Try me on Runboat\" src=\"https://img.shields.io/badge/runboat-Try%20me-875A7B.png\"\
+        \ /></a></p>\n<p>This module allows you to add firstname and lastname in employee\
+        \ form,\nand concatenate both in name field.</p>\n<p><strong>Table of contents</strong></p>\n\
+        <div class=\"contents local topic\" id=\"contents\">\n<ul class=\"simple\"\
+        >\n<li><a class=\"reference internal\" href=\"#usage\" id=\"toc-entry-1\"\
+        >Usage</a></li>\n<li><a class=\"reference internal\" href=\"#bug-tracker\"\
+        \ id=\"toc-entry-2\">Bug Tracker</a></li>\n<li><a class=\"reference internal\"\
+        \ href=\"#credits\" id=\"toc-entry-3\">Credits</a><ul>\n<li><a class=\"reference\
+        \ internal\" href=\"#authors\" id=\"toc-entry-4\">Authors</a></li>\n<li><a\
+        \ class=\"reference internal\" href=\"#contributors\" id=\"toc-entry-5\">Contributors</a></li>\n\
+        <li><a class=\"reference internal\" href=\"#maintainers\" id=\"toc-entry-6\"\
+        >Maintainers</a></li>\n</ul>\n</li>\n</ul>\n</div>\n<div class=\"section\"\
+        \ id=\"usage\">\n<h2><a class=\"toc-backref\" href=\"#toc-entry-1\">Usage</a></h2>\n\
+        <p>On the employee form view you will have 2 separate fields, one for\nFirstname,\
+        \ second for Lastname. At least one of them is required.</p>\n</div>\n<div\
+        \ class=\"section\" id=\"bug-tracker\">\n<h2><a class=\"toc-backref\" href=\"\
+        #toc-entry-2\">Bug Tracker</a></h2>\n<p>Bugs are tracked on <a class=\"reference\
+        \ external\" href=\"https://github.com/OCA/hr/issues\">GitHub Issues</a>.\n\
+        In case of trouble, please check there if your issue has already been reported.\n\
+        If you spotted it first, help us to smash it by providing a detailed and welcomed\n\
+        <a class=\"reference external\" href=\"https://github.com/OCA/hr/issues/new?body=module:%20hr_employee_firstname%0Aversion:%2020.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**\"\
+        >feedback</a>.</p>\n<p>Do not contact contributors directly about support\
+        \ or help with technical issues.</p>\n</div>\n<div class=\"section\" id=\"\
+        credits\">\n<h2><a class=\"toc-backref\" href=\"#toc-entry-3\">Credits</a></h2>\n\
+        <div class=\"section\" id=\"authors\">\n<h3><a class=\"toc-backref\" href=\"\
+        #toc-entry-4\">Authors</a></h3>\n<ul class=\"simple\">\n<li>Savoir-faire Linux</li>\n\
+        <li>Fekete Mihai (Forest and Biomass Services Romania)</li>\n<li>Onestein</li>\n\
+        </ul>\n</div>\n<div class=\"section\" id=\"contributors\">\n<h3><a class=\"\
+        toc-backref\" href=\"#toc-entry-5\">Contributors</a></h3>\n<ul class=\"simple\"\
+        >\n<li>El Hadji Dem &lt;<a class=\"reference external\" href=\"mailto:elhadji.dem&#64;savoirfairelinux.com\"\
+        >elhadji.dem&#64;savoirfairelinux.com</a>&gt;</li>\n<li>Sandy Carter &lt;<a\
+        \ class=\"reference external\" href=\"mailto:sandy.carter&#64;savoirfairelinux.com\"\
+        >sandy.carter&#64;savoirfairelinux.com</a>&gt;</li>\n<li>Fekete Mihai &lt;<a\
+        \ class=\"reference external\" href=\"mailto:feketemihai&#64;gmail.com\">feketemihai&#64;gmail.com</a>&gt;</li>\n\
+        <li>David Dufresne &lt;<a class=\"reference external\" href=\"mailto:david.dufresne&#64;savoirfairelinux.com\"\
+        >david.dufresne&#64;savoirfairelinux.com</a>&gt;</li>\n<li>Adrien Peiffer\
+        \ (ACSONE) &lt;<a class=\"reference external\" href=\"mailto:adrien.peiffer&#64;acsone.eu\"\
+        >adrien.peiffer&#64;acsone.eu</a>&gt;</li>\n<li>Antonio Esposito (ONESTEIN\
+        \ BV) &lt;<a class=\"reference external\" href=\"mailto:a.esposito&#64;onestein.nl\"\
+        >a.esposito&#64;onestein.nl</a>&gt;</li>\n<li>Andrea Stirpe &lt;<a class=\"\
+        reference external\" href=\"mailto:a.stirpe&#64;onestein.nl\">a.stirpe&#64;onestein.nl</a>&gt;</li>\n\
+        <li>Vicent Castells &lt;<a class=\"reference external\" href=\"mailto:vicent&#64;studio73.es\"\
+        >vicent&#64;studio73.es</a>&gt;</li>\n<li><a class=\"reference external\"\
+        \ href=\"https://github.com/adgents\">Adgents</a>:<ul>\n<li>Vincent Garcies\
+        \ &lt;<a class=\"reference external\" href=\"mailto:vincent.garcies&#64;gmail.com\"\
+        >vincent.garcies&#64;gmail.com</a>&gt;</li>\n</ul>\n</li>\n</ul>\n</div>\n\
+        <div class=\"section\" id=\"maintainers\">\n<h3><a class=\"toc-backref\" href=\"\
+        #toc-entry-6\">Maintainers</a></h3>\n<p>This module is maintained by the OCA.</p>\n\
+        <a class=\"reference external image-reference\" href=\"https://odoo-community.org\"\
+        >\n<img alt=\"Odoo Community Association\" src=\"https://odoo-community.org/logo.png\"\
+        \ />\n</a>\n<p>OCA, or the Odoo Community Association, is a nonprofit organization\
+        \ whose\nmission is to support the collaborative development of Odoo features\
+        \ and\npromote its widespread use.</p>\n<p>Current <a class=\"reference external\"\
+        \ href=\"https://odoo-community.org/page/maintainer-role\">maintainers</a>:</p>\n\
+        <p><a class=\"reference external image-reference\" href=\"https://github.com/Savoir-faireLinux\"\
+        ><img alt=\"Savoir-faire Linux\" src=\"https://github.com/Savoir-faireLinux.png?size=40px\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://github.com/luisg123v\"\
+        ><img alt=\"luisg123v\" src=\"https://github.com/luisg123v.png?size=40px\"\
+        \ /></a></p>\n<p>This module is part of the <a class=\"reference external\"\
+        \ href=\"https://github.com/OCA/hr/tree/20.0/hr_employee_firstname\">OCA/hr</a>\
+        \ project on GitHub.</p>\n<p>You are welcome to contribute. To learn how please\
+        \ visit <a class=\"reference external\" href=\"https://odoo-community.org/page/Contribute\"\
+        >https://odoo-community.org/page/Contribute</a>.</p>\n</div>\n</div>\n</div>\n\
+        </div>\n</body>\n</html>\n"
+      development_status: null
+      maintainers:
+      - Savoir-faire Linux
+      - luisg123v
+      name: HR Employee First Name, Last Name
+      summary: Adds First Name to Employee
   hr-attendance:
     hr_attendance_rfid:
       author: Comunitea, ForgeFlow, Odoo Community Association (OCA)
@@ -24184,6 +24383,570 @@ oca:
       - renatonlima
       name: A1 fiscal certificate management for Brazil
       summary: null
+    l10n_br_fiscal_edi:
+      author: Akretion, KMEE, Odoo Community Association (OCA)
+      depends:
+      - l10n_br_fiscal
+      description: "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\
+        \ \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"\
+        http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n<meta\
+        \ http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n<meta\
+        \ name=\"generator\" content=\"Docutils: https://docutils.sourceforge.io/\"\
+        \ />\n<title>Common EDI fiscal features</title>\n<style type=\"text/css\"\
+        >\n\n/*\n:Author: David Goodger (goodger@python.org)\n:Id: $Id: html4css1.css\
+        \ 9511 2024-01-13 09:50:07Z milde $\n:Copyright: This stylesheet has been\
+        \ placed in the public domain.\n\nDefault cascading style sheet for the HTML\
+        \ output of Docutils.\nDespite the name, some widely supported CSS2 features\
+        \ are used.\n\nSee https://docutils.sourceforge.io/docs/howto/html-stylesheets.html\
+        \ for how to\ncustomize this style sheet.\n*/\n\n/* used to remove borders\
+        \ from tables and images */\n.borderless, table.borderless td, table.borderless\
+        \ th {\n  border: 0 }\n\ntable.borderless td, table.borderless th {\n  /*\
+        \ Override padding for \"table.docutils td\" with \"! important\".\n     The\
+        \ right padding separates the table cells. */\n  padding: 0 0.5em 0 0 ! important\
+        \ }\n\n.first {\n  /* Override more specific margin styles with \"! important\"\
+        . */\n  margin-top: 0 ! important }\n\n.last, .with-subtitle {\n  margin-bottom:\
+        \ 0 ! important }\n\n.hidden {\n  display: none }\n\n.subscript {\n  vertical-align:\
+        \ sub;\n  font-size: smaller }\n\n.superscript {\n  vertical-align: super;\n\
+        \  font-size: smaller }\n\na.toc-backref {\n  text-decoration: none ;\n  color:\
+        \ black }\n\nblockquote.epigraph {\n  margin: 2em 5em ; }\n\ndl.docutils dd\
+        \ {\n  margin-bottom: 0.5em }\n\nobject[type=\"image/svg+xml\"], object[type=\"\
+        application/x-shockwave-flash\"] {\n  overflow: hidden;\n}\n\n/* Uncomment\
+        \ (and remove this text!) to get bold-faced definition list terms\ndl.docutils\
+        \ dt {\n  font-weight: bold }\n*/\n\ndiv.abstract {\n  margin: 2em 5em }\n\
+        \ndiv.abstract p.topic-title {\n  font-weight: bold ;\n  text-align: center\
+        \ }\n\ndiv.admonition, div.attention, div.caution, div.danger, div.error,\n\
+        div.hint, div.important, div.note, div.tip, div.warning {\n  margin: 2em ;\n\
+        \  border: medium outset ;\n  padding: 1em }\n\ndiv.admonition p.admonition-title,\
+        \ div.hint p.admonition-title,\ndiv.important p.admonition-title, div.note\
+        \ p.admonition-title,\ndiv.tip p.admonition-title {\n  font-weight: bold ;\n\
+        \  font-family: sans-serif }\n\ndiv.attention p.admonition-title, div.caution\
+        \ p.admonition-title,\ndiv.danger p.admonition-title, div.error p.admonition-title,\n\
+        div.warning p.admonition-title, .code .error {\n  color: red ;\n  font-weight:\
+        \ bold ;\n  font-family: sans-serif }\n\n/* Uncomment (and remove this text!)\
+        \ to get reduced vertical space in\n   compound paragraphs.\ndiv.compound\
+        \ .compound-first, div.compound .compound-middle {\n  margin-bottom: 0.5em\
+        \ }\n\ndiv.compound .compound-last, div.compound .compound-middle {\n  margin-top:\
+        \ 0.5em }\n*/\n\ndiv.dedication {\n  margin: 2em 5em ;\n  text-align: center\
+        \ ;\n  font-style: italic }\n\ndiv.dedication p.topic-title {\n  font-weight:\
+        \ bold ;\n  font-style: normal }\n\ndiv.figure {\n  margin-left: 2em ;\n \
+        \ margin-right: 2em }\n\ndiv.footer, div.header {\n  clear: both;\n  font-size:\
+        \ smaller }\n\ndiv.line-block {\n  display: block ;\n  margin-top: 1em ;\n\
+        \  margin-bottom: 1em }\n\ndiv.line-block div.line-block {\n  margin-top:\
+        \ 0 ;\n  margin-bottom: 0 ;\n  margin-left: 1.5em }\n\ndiv.sidebar {\n  margin:\
+        \ 0 0 0.5em 1em ;\n  border: medium outset ;\n  padding: 1em ;\n  background-color:\
+        \ #ffffee ;\n  width: 40% ;\n  float: right ;\n  clear: right }\n\ndiv.sidebar\
+        \ p.rubric {\n  font-family: sans-serif ;\n  font-size: medium }\n\ndiv.system-messages\
+        \ {\n  margin: 5em }\n\ndiv.system-messages h1 {\n  color: red }\n\ndiv.system-message\
+        \ {\n  border: medium outset ;\n  padding: 1em }\n\ndiv.system-message p.system-message-title\
+        \ {\n  color: red ;\n  font-weight: bold }\n\ndiv.topic {\n  margin: 2em }\n\
+        \nh1.section-subtitle, h2.section-subtitle, h3.section-subtitle,\nh4.section-subtitle,\
+        \ h5.section-subtitle, h6.section-subtitle {\n  margin-top: 0.4em }\n\nh1.title\
+        \ {\n  text-align: center }\n\nh2.subtitle {\n  text-align: center }\n\nhr.docutils\
+        \ {\n  width: 75% }\n\nimg.align-left, .figure.align-left, object.align-left,\
+        \ table.align-left {\n  clear: left ;\n  float: left ;\n  margin-right: 1em\
+        \ }\n\nimg.align-right, .figure.align-right, object.align-right, table.align-right\
+        \ {\n  clear: right ;\n  float: right ;\n  margin-left: 1em }\n\nimg.align-center,\
+        \ .figure.align-center, object.align-center {\n  display: block;\n  margin-left:\
+        \ auto;\n  margin-right: auto;\n}\n\ntable.align-center {\n  margin-left:\
+        \ auto;\n  margin-right: auto;\n}\n\n.align-left {\n  text-align: left }\n\
+        \n.align-center {\n  clear: both ;\n  text-align: center }\n\n.align-right\
+        \ {\n  text-align: right }\n\n/* reset inner alignment in figures */\ndiv.align-right\
+        \ {\n  text-align: inherit }\n\n/* div.align-center * { */\n/*   text-align:\
+        \ left } */\n\n.align-top    {\n  vertical-align: top }\n\n.align-middle {\n\
+        \  vertical-align: middle }\n\n.align-bottom {\n  vertical-align: bottom }\n\
+        \nol.simple, ul.simple {\n  margin-bottom: 1em }\n\nol.arabic {\n  list-style:\
+        \ decimal }\n\nol.loweralpha {\n  list-style: lower-alpha }\n\nol.upperalpha\
+        \ {\n  list-style: upper-alpha }\n\nol.lowerroman {\n  list-style: lower-roman\
+        \ }\n\nol.upperroman {\n  list-style: upper-roman }\n\np.attribution {\n \
+        \ text-align: right ;\n  margin-left: 50% }\n\np.caption {\n  font-style:\
+        \ italic }\n\np.credits {\n  font-style: italic ;\n  font-size: smaller }\n\
+        \np.label {\n  white-space: nowrap }\n\np.rubric {\n  font-weight: bold ;\n\
+        \  font-size: larger ;\n  color: maroon ;\n  text-align: center }\n\np.sidebar-title\
+        \ {\n  font-family: sans-serif ;\n  font-weight: bold ;\n  font-size: larger\
+        \ }\n\np.sidebar-subtitle {\n  font-family: sans-serif ;\n  font-weight: bold\
+        \ }\n\np.topic-title {\n  font-weight: bold }\n\npre.address {\n  margin-bottom:\
+        \ 0 ;\n  margin-top: 0 ;\n  font: inherit }\n\npre.literal-block, pre.doctest-block,\
+        \ pre.math, pre.code {\n  margin-left: 2em ;\n  margin-right: 2em }\n\npre.code\
+        \ .ln { color: gray; } /* line numbers */\npre.code, code { background-color:\
+        \ #eeeeee }\npre.code .comment, code .comment { color: #5C6576 }\npre.code\
+        \ .keyword, code .keyword { color: #3B0D06; font-weight: bold }\npre.code\
+        \ .literal.string, code .literal.string { color: #0C5404 }\npre.code .name.builtin,\
+        \ code .name.builtin { color: #352B84 }\npre.code .deleted, code .deleted\
+        \ { background-color: #DEB0A1}\npre.code .inserted, code .inserted { background-color:\
+        \ #A3D289}\n\nspan.classifier {\n  font-family: sans-serif ;\n  font-style:\
+        \ oblique }\n\nspan.classifier-delimiter {\n  font-family: sans-serif ;\n\
+        \  font-weight: bold }\n\nspan.interpreted {\n  font-family: sans-serif }\n\
+        \nspan.option {\n  white-space: nowrap }\n\nspan.pre {\n  white-space: pre\
+        \ }\n\nspan.problematic, pre.problematic {\n  color: red }\n\nspan.section-subtitle\
+        \ {\n  /* font-size relative to parent (h1..h6 element) */\n  font-size: 80%\
+        \ }\n\ntable.citation {\n  border-left: solid 1px gray;\n  margin-left: 1px\
+        \ }\n\ntable.docinfo {\n  margin: 2em 4em }\n\ntable.docutils {\n  margin-top:\
+        \ 0.5em ;\n  margin-bottom: 0.5em }\n\ntable.footnote {\n  border-left: solid\
+        \ 1px black;\n  margin-left: 1px }\n\ntable.docutils td, table.docutils th,\n\
+        table.docinfo td, table.docinfo th {\n  padding-left: 0.5em ;\n  padding-right:\
+        \ 0.5em ;\n  vertical-align: top }\n\ntable.docutils th.field-name, table.docinfo\
+        \ th.docinfo-name {\n  font-weight: bold ;\n  text-align: left ;\n  white-space:\
+        \ nowrap ;\n  padding-left: 0 }\n\n/* \"booktabs\" style (no vertical lines)\
+        \ */\ntable.docutils.booktabs {\n  border: 0px;\n  border-top: 2px solid;\n\
+        \  border-bottom: 2px solid;\n  border-collapse: collapse;\n}\ntable.docutils.booktabs\
+        \ * {\n  border: 0px;\n}\ntable.docutils.booktabs th {\n  border-bottom: thin\
+        \ solid;\n  text-align: left;\n}\n\nh1 tt.docutils, h2 tt.docutils, h3 tt.docutils,\n\
+        h4 tt.docutils, h5 tt.docutils, h6 tt.docutils {\n  font-size: 100% }\n\n\
+        ul.auto-toc {\n  list-style-type: none }\n\n</style>\n</head>\n<body>\n<div\
+        \ class=\"document\">\n\n\n<a class=\"reference external image-reference\"\
+        \ href=\"https://odoo-community.org/get-involved?utm_source=readme\">\n<img\
+        \ alt=\"Odoo Community Association\" src=\"https://odoo-community.org/readme-banner-image\"\
+        \ />\n</a>\n<div class=\"section\" id=\"common-edi-fiscal-features\">\n<h1>Common\
+        \ EDI fiscal features</h1>\n<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\
+        !! This file is generated by oca-gen-addon-readme !!\n!! changes will be overwritten.\
+        \                   !!\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\
+        !! source digest: sha256:1cded1dc1736809463f5fa70b7a173f983b297b088c36a47bec0de0e77afdc34\n\
+        !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->\n<p><a class=\"reference\
+        \ external image-reference\" href=\"https://odoo-community.org/page/development-status\"\
+        ><img alt=\"Beta\" src=\"https://img.shields.io/badge/maturity-Beta-yellow.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"http://www.gnu.org/licenses/agpl-3.0-standalone.html\"\
+        ><img alt=\"License: AGPL-3\" src=\"https://img.shields.io/badge/license-AGPL--3-blue.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://github.com/OCA/l10n-brazil/tree/20.0/l10n_br_fiscal_edi\"\
+        ><img alt=\"OCA/l10n-brazil\" src=\"https://img.shields.io/badge/github-OCA%2Fl10n--brazil-lightgray.png?logo=github\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://translation.odoo-community.org/projects/l10n-brazil-20-0/l10n-brazil-20-0-l10n_br_fiscal_edi\"\
+        ><img alt=\"Translate me on Weblate\" src=\"https://img.shields.io/badge/weblate-Translate%20me-F47D42.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://runboat.odoo-community.org/builds?repo=OCA/l10n-brazil&amp;target_branch=20.0\"\
+        ><img alt=\"Try me on Runboat\" src=\"https://img.shields.io/badge/runboat-Try%20me-875A7B.png\"\
+        \ /></a></p>\n<p>Este m\xF3dulo fornece a infraestrutura base para o Interc\xE2\
+        mbio Eletr\xF4nico\nde Dados (EDI) de documentos fiscais brasileiros no Odoo.</p>\n\
+        <p>Ele implementa uma M\xE1quina de Estados Finitos (FSM - Finite State\n\
+        Machine) para gerenciar o ciclo de vida dos documentos fiscais\neletr\xF4\
+        nicos (NF-e, NFC-e, NFS-e, CT-e, MDF-e etc.), garantindo\nintegridade, consist\xEA\
+        ncia e rastreabilidade das transi\xE7\xF5es de estado.</p>\n<div class=\"\
+        section\" id=\"principais-caracteristicas\">\n<h2>Principais Caracter\xED\
+        sticas</h2>\n<ul class=\"simple\">\n<li><strong>M\xE1quina de Estados (FSM):</strong>\
+        \ controle rigoroso das transi\xE7\xF5es de\nestado (por exemplo, de <tt class=\"\
+        docutils literal\">draft</tt> para <tt class=\"docutils literal\">open</tt>,\
+        \ depois para\n<tt class=\"docutils literal\">sending</tt> e finalmente para\
+        \ <tt class=\"docutils literal\">authorized</tt>, <tt class=\"docutils literal\"\
+        >rejected</tt> ou\n<tt class=\"docutils literal\">denied</tt>), com bloqueio\
+        \ de movimentos inv\xE1lidos.</li>\n<li><strong>Configura\xE7\xE3o extens\xED\
+        vel por documento:</strong> a FSM base \xE9 definida no\nm\xE9todo <tt class=\"\
+        docutils literal\">get_state_machine_config()</tt> e pode ser sobrescrita\
+        \ por\nm\xF3dulos espec\xEDficos de documento fiscal para ajustar estados,\n\
+        transi\xE7\xF5es e callbacks.</li>\n<li><strong>Gerenciamento de Eventos:</strong>\
+        \ arquitetura para suportar eventos\nfiscais vinculados ao documento, como\
+        \ Cancelamento, Carta de Corre\xE7\xE3o\nEletr\xF4nica (CC-e) e Inutiliza\xE7\
+        \xE3o de Numera\xE7\xE3o.</li>\n<li><strong>Abstra\xE7\xE3o de Protocolo:</strong>\
+        \ separa a l\xF3gica de neg\xF3cios da l\xF3gica de\ncomunica\xE7\xE3o. M\xF3\
+        dulos espec\xEDficos (como <tt class=\"docutils literal\">l10n_br_nfe</tt>\
+        \ ou\n<tt class=\"docutils literal\">l10n_br_nfse</tt>) herdam deste m\xF3\
+        dulo para implementar a integra\xE7\xE3o\ncom webservices (SEFAZ/Prefeituras),\
+        \ enquanto o <tt class=\"docutils literal\">l10n_br_fiscal_edi</tt>\norquestra\
+        \ o fluxo.</li>\n<li><strong>Interface Padronizada:</strong> oferece uma experi\xEA\
+        ncia consistente com\nbot\xF5es e a\xE7\xF5es uniformes, independentemente\
+        \ do modelo de documento\nfiscal.</li>\n</ul>\n</div>\n<div class=\"section\"\
+        \ id=\"workflow-de-estados\">\n<h2>Workflow de Estados</h2>\n<p>O diagrama\
+        \ abaixo ilustra os estados e transi\xE7\xF5es padr\xE3o definidos no\nm\xF3\
+        dulo base (a configura\xE7\xE3o pode ser estendida/sobrescrita por m\xF3dulos\n\
+        filhos):</p>\n<p><img alt=\"FSM state diagram\" src=\"https://raw.githubusercontent.com/OCA/l10n-brazil/20.0/l10n_br_fiscal_edi/static/description/fsm_graph.png\"\
+        \ /></p>\n<p><strong>Table of contents</strong></p>\n<div class=\"contents\
+        \ local topic\" id=\"contents\">\n<ul class=\"simple\">\n<li><a class=\"reference\
+        \ internal\" href=\"#usage\" id=\"toc-entry-1\">Usage</a></li>\n<li><a class=\"\
+        reference internal\" href=\"#bug-tracker\" id=\"toc-entry-2\">Bug Tracker</a></li>\n\
+        <li><a class=\"reference internal\" href=\"#credits\" id=\"toc-entry-3\">Credits</a></li>\n\
+        </ul>\n</div>\n<div class=\"section\" id=\"usage\">\n<h3><a class=\"toc-backref\"\
+        \ href=\"#toc-entry-1\">Usage</a></h3>\n<p>O fluxo operacional para emiss\xE3\
+        o e gerenciamento de documentos fiscais\n(eletr\xF4nicos e n\xE3o eletr\xF4\
+        nicos) segue as etapas abaixo.</p>\n<ol class=\"arabic simple\">\n<li>Valida\xE7\
+        \xE3o (<tt class=\"docutils literal\">draft</tt> -&gt; <tt class=\"docutils\
+        \ literal\">open</tt>)</li>\n</ol>\n<hr class=\"docutils\" />\n<ul class=\"\
+        simple\">\n<li>O documento inicia no estado <strong>Rascunho</strong> (<tt\
+        \ class=\"docutils literal\">draft</tt>).</li>\n<li>Ao clicar no bot\xE3o\
+        \ <strong>Confirmar</strong>, o sistema executa valida\xE7\xF5es de\nintegridade,\
+        \ define data, coment\xE1rio, numera\xE7\xE3o/sequ\xEAncia (quando\naplic\xE1\
+        vel) e demais prepara\xE7\xF5es do documento.</li>\n<li>O estado muda para\
+        \ <strong>Em Aberto</strong> (<tt class=\"docutils literal\">open</tt>), indicando\
+        \ que o documento\nest\xE1 apto para o pr\xF3ximo passo.</li>\n</ul>\n<ol\
+        \ class=\"arabic simple\" start=\"2\">\n<li>Transmiss\xE3o (<tt class=\"docutils\
+        \ literal\">open</tt> -&gt; <tt class=\"docutils literal\">sending</tt> -&gt;\
+        \ resultado)</li>\n</ol>\n<hr class=\"docutils\" />\n<ul class=\"simple\"\
+        >\n<li>No estado <strong>Em Aberto</strong>, o bot\xE3o <strong>Enviar</strong>\
+        \ fica dispon\xEDvel.</li>\n<li>Ao enviar, o documento vai para o estado transit\xF3\
+        rio <strong>Enviando</strong>\n(<tt class=\"docutils literal\">sending</tt>),\
+        \ e a camada de integra\xE7\xE3o executa a comunica\xE7\xE3o com o\nfisco.</li>\n\
+        <li>Poss\xEDveis resultados padr\xE3o:<ul>\n<li><strong>Autorizado</strong>\
+        \ (<tt class=\"docutils literal\">authorized</tt>): autoriza\xE7\xE3o conclu\xED\
+        da com protocolo\ne XML de retorno.</li>\n<li><strong>Rejeitado</strong> (<tt\
+        \ class=\"docutils literal\">rejected</tt>): erros de valida\xE7\xE3o retornados\
+        \ pelo\nfisco. O usu\xE1rio corrige o documento e pode enviar novamente.</li>\n\
+        <li><strong>Denegado</strong> (<tt class=\"docutils literal\">denied</tt>):\
+        \ irregularidade fiscal. Em geral,\nrepresenta um estado final para aquela\
+        \ numera\xE7\xE3o.</li>\n</ul>\n</li>\n<li>Observa\xE7\xE3o: para documentos\
+        \ n\xE3o eletr\xF4nicos (ou sem processador), o\nfluxo de envio pode finalizar\
+        \ diretamente em <strong>Autorizado</strong> conforme a\nimplementa\xE7\xE3\
+        o.</li>\n</ul>\n<ol class=\"arabic simple\" start=\"3\">\n<li>Cancelamento\
+        \ (<tt class=\"docutils literal\">*</tt> -&gt; <tt class=\"docutils literal\"\
+        >cancel</tt>)</li>\n</ol>\n<hr class=\"docutils\" />\n<ul class=\"simple\"\
+        >\n<li>O estado <strong>Cancelado</strong> (<tt class=\"docutils literal\"\
+        >cancel</tt>) pode ser atingido a partir de\nm\xFAltiplos estados no fluxo\
+        \ base (<tt class=\"docutils literal\">authorized</tt>, <tt class=\"docutils\
+        \ literal\">open</tt>,\n<tt class=\"docutils literal\">rejected</tt>, <tt\
+        \ class=\"docutils literal\">draft</tt>, <tt class=\"docutils literal\">sending</tt>).</li>\n\
+        <li>Para documentos autorizados eletr\xF4nicos emitidos pela empresa, a a\xE7\
+        \xE3o\nde cancelar abre assistente pr\xF3prio para coleta/processamento da\n\
+        justificativa.</li>\n<li>Para documentos ainda n\xE3o autorizados, o cancelamento\
+        \ pode ocorrer\ndiretamente no fluxo local.</li>\n</ul>\n<ol class=\"arabic\
+        \ simple\" start=\"4\">\n<li>Retorno para Rascunho (<tt class=\"docutils literal\"\
+        >*</tt> -&gt; <tt class=\"docutils literal\">draft</tt>)</li>\n</ol>\n<hr\
+        \ class=\"docutils\" />\n<ul class=\"simple\">\n<li>O fluxo base permite retornar\
+        \ para <strong>Rascunho</strong> (<tt class=\"docutils literal\">draft</tt>)\
+        \ a partir\nde <tt class=\"docutils literal\">open</tt>, <tt class=\"docutils\
+        \ literal\">sending</tt>, <tt class=\"docutils literal\">rejected</tt>, <tt\
+        \ class=\"docutils literal\">cancel</tt>, <tt class=\"docutils literal\">denied</tt>\
+        \ e\ntamb\xE9m de <tt class=\"docutils literal\">draft</tt> (idempotente).</li>\n\
+        <li>Essa a\xE7\xE3o limpa informa\xE7\xF5es transit\xF3rias de erro/relat\xF3\
+        rio para\npermitir nova prepara\xE7\xE3o do documento.</li>\n</ul>\n<ol class=\"\
+        arabic simple\" start=\"5\">\n<li>Eventos e corre\xE7\xF5es</li>\n</ol>\n\
+        <hr class=\"docutils\" />\n<ul class=\"simple\">\n<li><strong>Carta de Corre\xE7\
+        \xE3o (CC-e):</strong> para documentos autorizados que suportam\no evento.</li>\n\
+        <li><strong>Inutiliza\xE7\xE3o de Numera\xE7\xE3o:</strong> para faixas de\
+        \ numera\xE7\xE3o n\xE3o\nutilizadas, conforme regras fiscais aplic\xE1veis.</li>\n\
+        </ul>\n<ol class=\"arabic simple\" start=\"6\">\n<li>Extens\xE3o do workflow\
+        \ por m\xF3dulo fiscal</li>\n</ol>\n<hr class=\"docutils\" />\n<p>A FSM deste\
+        \ m\xF3dulo \xE9 projetada para extens\xE3o. M\xF3dulos de tipos fiscais\n\
+        espec\xEDficos podem sobrescrever <tt class=\"docutils literal\">get_state_machine_config()</tt>\
+        \ e\ncallbacks relacionados para:</p>\n<ul class=\"simple\">\n<li>incluir\
+        \ estados adicionais;</li>\n<li>alterar transi\xE7\xF5es v\xE1lidas;</li>\n\
+        <li>personalizar regras de pr\xE9/p\xF3s-transi\xE7\xE3o;</li>\n<li>adaptar\
+        \ o fluxo ao comportamento dos webservices de cada documento.</li>\n</ul>\n\
+        </div>\n<div class=\"section\" id=\"bug-tracker\">\n<h3><a class=\"toc-backref\"\
+        \ href=\"#toc-entry-2\">Bug Tracker</a></h3>\n<p>Bugs are tracked on <a class=\"\
+        reference external\" href=\"https://github.com/OCA/l10n-brazil/issues\">GitHub\
+        \ Issues</a>.\nIn case of trouble, please check there if your issue has already\
+        \ been reported.\nIf you spotted it first, help us to smash it by providing\
+        \ a detailed and welcomed\n<a class=\"reference external\" href=\"https://github.com/OCA/l10n-brazil/issues/new?body=module:%20l10n_br_fiscal_edi%0Aversion:%2020.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**\"\
+        >feedback</a>.</p>\n<p>Do not contact contributors directly about support\
+        \ or help with technical issues.</p>\n</div>\n<div class=\"section\" id=\"\
+        credits\">\n<h3><a class=\"toc-backref\" href=\"#toc-entry-3\">Credits</a></h3>\n\
+        </div>\n</div>\n<div class=\"section\" id=\"authors\">\n<h2>Authors</h2>\n\
+        <ul class=\"simple\">\n<li>Akretion</li>\n<li>KMEE</li>\n</ul>\n</div>\n<div\
+        \ class=\"section\" id=\"contributors\">\n<h2>Contributors</h2>\n<ul class=\"\
+        simple\">\n<li><a class=\"reference external\" href=\"https://www.akretion.com/pt-BR\"\
+        >Akretion</a>:<ul>\n<li>Renato Lima &lt;<a class=\"reference external\" href=\"\
+        mailto:renato.lima&#64;akretion.com.br\">renato.lima&#64;akretion.com.br</a>&gt;</li>\n\
+        <li>Rapha\xEBl Valyi &lt;<a class=\"reference external\" href=\"mailto:raphael.valyi&#64;akretion.com.br\"\
+        >raphael.valyi&#64;akretion.com.br</a>&gt;</li>\n</ul>\n</li>\n<li><a class=\"\
+        reference external\" href=\"https://www.kmee.com.br\">KMEE</a>:<ul>\n<li>Luis\
+        \ Felipe Mileo &lt;<a class=\"reference external\" href=\"mailto:mileo&#64;kmee.com.br\"\
+        >mileo&#64;kmee.com.br</a>&gt;</li>\n</ul>\n</li>\n</ul>\n</div>\n<div class=\"\
+        section\" id=\"maintainers\">\n<h2>Maintainers</h2>\n<p>This module is maintained\
+        \ by the OCA.</p>\n<a class=\"reference external image-reference\" href=\"\
+        https://odoo-community.org\">\n<img alt=\"Odoo Community Association\" src=\"\
+        https://odoo-community.org/logo.png\" />\n</a>\n<p>OCA, or the Odoo Community\
+        \ Association, is a nonprofit organization whose\nmission is to support the\
+        \ collaborative development of Odoo features and\npromote its widespread use.</p>\n\
+        <p>Current <a class=\"reference external\" href=\"https://odoo-community.org/page/maintainer-role\"\
+        >maintainers</a>:</p>\n<p><a class=\"reference external image-reference\"\
+        \ href=\"https://github.com/renatonlima\"><img alt=\"renatonlima\" src=\"\
+        https://github.com/renatonlima.png?size=40px\" /></a> <a class=\"reference\
+        \ external image-reference\" href=\"https://github.com/rvalyi\"><img alt=\"\
+        rvalyi\" src=\"https://github.com/rvalyi.png?size=40px\" /></a> <a class=\"\
+        reference external image-reference\" href=\"https://github.com/mileo\"><img\
+        \ alt=\"mileo\" src=\"https://github.com/mileo.png?size=40px\" /></a></p>\n\
+        <p>This module is part of the <a class=\"reference external\" href=\"https://github.com/OCA/l10n-brazil/tree/20.0/l10n_br_fiscal_edi\"\
+        >OCA/l10n-brazil</a> project on GitHub.</p>\n<p>You are welcome to contribute.\
+        \ To learn how please visit <a class=\"reference external\" href=\"https://odoo-community.org/page/Contribute\"\
+        >https://odoo-community.org/page/Contribute</a>.</p>\n</div>\n</div>\n</div>\n\
+        </body>\n</html>\n"
+      development_status: Beta
+      maintainers:
+      - renatonlima
+      - rvalyi
+      - mileo
+      name: Common EDI fiscal features
+      summary: Common EDI fiscal features
+    l10n_br_nfe_spec:
+      author: Akretion, Odoo Community Association (OCA)
+      depends: []
+      description: "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\
+        \ \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"\
+        http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n<meta\
+        \ http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n<meta\
+        \ name=\"generator\" content=\"Docutils: https://docutils.sourceforge.io/\"\
+        \ />\n<title>NF-e abstract models</title>\n<style type=\"text/css\">\n\n/*\n\
+        :Author: David Goodger (goodger@python.org)\n:Id: $Id: html4css1.css 9511\
+        \ 2024-01-13 09:50:07Z milde $\n:Copyright: This stylesheet has been placed\
+        \ in the public domain.\n\nDefault cascading style sheet for the HTML output\
+        \ of Docutils.\nDespite the name, some widely supported CSS2 features are\
+        \ used.\n\nSee https://docutils.sourceforge.io/docs/howto/html-stylesheets.html\
+        \ for how to\ncustomize this style sheet.\n*/\n\n/* used to remove borders\
+        \ from tables and images */\n.borderless, table.borderless td, table.borderless\
+        \ th {\n  border: 0 }\n\ntable.borderless td, table.borderless th {\n  /*\
+        \ Override padding for \"table.docutils td\" with \"! important\".\n     The\
+        \ right padding separates the table cells. */\n  padding: 0 0.5em 0 0 ! important\
+        \ }\n\n.first {\n  /* Override more specific margin styles with \"! important\"\
+        . */\n  margin-top: 0 ! important }\n\n.last, .with-subtitle {\n  margin-bottom:\
+        \ 0 ! important }\n\n.hidden {\n  display: none }\n\n.subscript {\n  vertical-align:\
+        \ sub;\n  font-size: smaller }\n\n.superscript {\n  vertical-align: super;\n\
+        \  font-size: smaller }\n\na.toc-backref {\n  text-decoration: none ;\n  color:\
+        \ black }\n\nblockquote.epigraph {\n  margin: 2em 5em ; }\n\ndl.docutils dd\
+        \ {\n  margin-bottom: 0.5em }\n\nobject[type=\"image/svg+xml\"], object[type=\"\
+        application/x-shockwave-flash\"] {\n  overflow: hidden;\n}\n\n/* Uncomment\
+        \ (and remove this text!) to get bold-faced definition list terms\ndl.docutils\
+        \ dt {\n  font-weight: bold }\n*/\n\ndiv.abstract {\n  margin: 2em 5em }\n\
+        \ndiv.abstract p.topic-title {\n  font-weight: bold ;\n  text-align: center\
+        \ }\n\ndiv.admonition, div.attention, div.caution, div.danger, div.error,\n\
+        div.hint, div.important, div.note, div.tip, div.warning {\n  margin: 2em ;\n\
+        \  border: medium outset ;\n  padding: 1em }\n\ndiv.admonition p.admonition-title,\
+        \ div.hint p.admonition-title,\ndiv.important p.admonition-title, div.note\
+        \ p.admonition-title,\ndiv.tip p.admonition-title {\n  font-weight: bold ;\n\
+        \  font-family: sans-serif }\n\ndiv.attention p.admonition-title, div.caution\
+        \ p.admonition-title,\ndiv.danger p.admonition-title, div.error p.admonition-title,\n\
+        div.warning p.admonition-title, .code .error {\n  color: red ;\n  font-weight:\
+        \ bold ;\n  font-family: sans-serif }\n\n/* Uncomment (and remove this text!)\
+        \ to get reduced vertical space in\n   compound paragraphs.\ndiv.compound\
+        \ .compound-first, div.compound .compound-middle {\n  margin-bottom: 0.5em\
+        \ }\n\ndiv.compound .compound-last, div.compound .compound-middle {\n  margin-top:\
+        \ 0.5em }\n*/\n\ndiv.dedication {\n  margin: 2em 5em ;\n  text-align: center\
+        \ ;\n  font-style: italic }\n\ndiv.dedication p.topic-title {\n  font-weight:\
+        \ bold ;\n  font-style: normal }\n\ndiv.figure {\n  margin-left: 2em ;\n \
+        \ margin-right: 2em }\n\ndiv.footer, div.header {\n  clear: both;\n  font-size:\
+        \ smaller }\n\ndiv.line-block {\n  display: block ;\n  margin-top: 1em ;\n\
+        \  margin-bottom: 1em }\n\ndiv.line-block div.line-block {\n  margin-top:\
+        \ 0 ;\n  margin-bottom: 0 ;\n  margin-left: 1.5em }\n\ndiv.sidebar {\n  margin:\
+        \ 0 0 0.5em 1em ;\n  border: medium outset ;\n  padding: 1em ;\n  background-color:\
+        \ #ffffee ;\n  width: 40% ;\n  float: right ;\n  clear: right }\n\ndiv.sidebar\
+        \ p.rubric {\n  font-family: sans-serif ;\n  font-size: medium }\n\ndiv.system-messages\
+        \ {\n  margin: 5em }\n\ndiv.system-messages h1 {\n  color: red }\n\ndiv.system-message\
+        \ {\n  border: medium outset ;\n  padding: 1em }\n\ndiv.system-message p.system-message-title\
+        \ {\n  color: red ;\n  font-weight: bold }\n\ndiv.topic {\n  margin: 2em }\n\
+        \nh1.section-subtitle, h2.section-subtitle, h3.section-subtitle,\nh4.section-subtitle,\
+        \ h5.section-subtitle, h6.section-subtitle {\n  margin-top: 0.4em }\n\nh1.title\
+        \ {\n  text-align: center }\n\nh2.subtitle {\n  text-align: center }\n\nhr.docutils\
+        \ {\n  width: 75% }\n\nimg.align-left, .figure.align-left, object.align-left,\
+        \ table.align-left {\n  clear: left ;\n  float: left ;\n  margin-right: 1em\
+        \ }\n\nimg.align-right, .figure.align-right, object.align-right, table.align-right\
+        \ {\n  clear: right ;\n  float: right ;\n  margin-left: 1em }\n\nimg.align-center,\
+        \ .figure.align-center, object.align-center {\n  display: block;\n  margin-left:\
+        \ auto;\n  margin-right: auto;\n}\n\ntable.align-center {\n  margin-left:\
+        \ auto;\n  margin-right: auto;\n}\n\n.align-left {\n  text-align: left }\n\
+        \n.align-center {\n  clear: both ;\n  text-align: center }\n\n.align-right\
+        \ {\n  text-align: right }\n\n/* reset inner alignment in figures */\ndiv.align-right\
+        \ {\n  text-align: inherit }\n\n/* div.align-center * { */\n/*   text-align:\
+        \ left } */\n\n.align-top    {\n  vertical-align: top }\n\n.align-middle {\n\
+        \  vertical-align: middle }\n\n.align-bottom {\n  vertical-align: bottom }\n\
+        \nol.simple, ul.simple {\n  margin-bottom: 1em }\n\nol.arabic {\n  list-style:\
+        \ decimal }\n\nol.loweralpha {\n  list-style: lower-alpha }\n\nol.upperalpha\
+        \ {\n  list-style: upper-alpha }\n\nol.lowerroman {\n  list-style: lower-roman\
+        \ }\n\nol.upperroman {\n  list-style: upper-roman }\n\np.attribution {\n \
+        \ text-align: right ;\n  margin-left: 50% }\n\np.caption {\n  font-style:\
+        \ italic }\n\np.credits {\n  font-style: italic ;\n  font-size: smaller }\n\
+        \np.label {\n  white-space: nowrap }\n\np.rubric {\n  font-weight: bold ;\n\
+        \  font-size: larger ;\n  color: maroon ;\n  text-align: center }\n\np.sidebar-title\
+        \ {\n  font-family: sans-serif ;\n  font-weight: bold ;\n  font-size: larger\
+        \ }\n\np.sidebar-subtitle {\n  font-family: sans-serif ;\n  font-weight: bold\
+        \ }\n\np.topic-title {\n  font-weight: bold }\n\npre.address {\n  margin-bottom:\
+        \ 0 ;\n  margin-top: 0 ;\n  font: inherit }\n\npre.literal-block, pre.doctest-block,\
+        \ pre.math, pre.code {\n  margin-left: 2em ;\n  margin-right: 2em }\n\npre.code\
+        \ .ln { color: gray; } /* line numbers */\npre.code, code { background-color:\
+        \ #eeeeee }\npre.code .comment, code .comment { color: #5C6576 }\npre.code\
+        \ .keyword, code .keyword { color: #3B0D06; font-weight: bold }\npre.code\
+        \ .literal.string, code .literal.string { color: #0C5404 }\npre.code .name.builtin,\
+        \ code .name.builtin { color: #352B84 }\npre.code .deleted, code .deleted\
+        \ { background-color: #DEB0A1}\npre.code .inserted, code .inserted { background-color:\
+        \ #A3D289}\n\nspan.classifier {\n  font-family: sans-serif ;\n  font-style:\
+        \ oblique }\n\nspan.classifier-delimiter {\n  font-family: sans-serif ;\n\
+        \  font-weight: bold }\n\nspan.interpreted {\n  font-family: sans-serif }\n\
+        \nspan.option {\n  white-space: nowrap }\n\nspan.pre {\n  white-space: pre\
+        \ }\n\nspan.problematic, pre.problematic {\n  color: red }\n\nspan.section-subtitle\
+        \ {\n  /* font-size relative to parent (h1..h6 element) */\n  font-size: 80%\
+        \ }\n\ntable.citation {\n  border-left: solid 1px gray;\n  margin-left: 1px\
+        \ }\n\ntable.docinfo {\n  margin: 2em 4em }\n\ntable.docutils {\n  margin-top:\
+        \ 0.5em ;\n  margin-bottom: 0.5em }\n\ntable.footnote {\n  border-left: solid\
+        \ 1px black;\n  margin-left: 1px }\n\ntable.docutils td, table.docutils th,\n\
+        table.docinfo td, table.docinfo th {\n  padding-left: 0.5em ;\n  padding-right:\
+        \ 0.5em ;\n  vertical-align: top }\n\ntable.docutils th.field-name, table.docinfo\
+        \ th.docinfo-name {\n  font-weight: bold ;\n  text-align: left ;\n  white-space:\
+        \ nowrap ;\n  padding-left: 0 }\n\n/* \"booktabs\" style (no vertical lines)\
+        \ */\ntable.docutils.booktabs {\n  border: 0px;\n  border-top: 2px solid;\n\
+        \  border-bottom: 2px solid;\n  border-collapse: collapse;\n}\ntable.docutils.booktabs\
+        \ * {\n  border: 0px;\n}\ntable.docutils.booktabs th {\n  border-bottom: thin\
+        \ solid;\n  text-align: left;\n}\n\nh1 tt.docutils, h2 tt.docutils, h3 tt.docutils,\n\
+        h4 tt.docutils, h5 tt.docutils, h6 tt.docutils {\n  font-size: 100% }\n\n\
+        ul.auto-toc {\n  list-style-type: none }\n\n</style>\n</head>\n<body>\n<div\
+        \ class=\"document\">\n\n\n<a class=\"reference external image-reference\"\
+        \ href=\"https://odoo-community.org/get-involved?utm_source=readme\">\n<img\
+        \ alt=\"Odoo Community Association\" src=\"https://odoo-community.org/readme-banner-image\"\
+        \ />\n</a>\n<div class=\"section\" id=\"nf-e-abstract-models\">\n<h1>NF-e\
+        \ abstract models</h1>\n<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\
+        !! This file is generated by oca-gen-addon-readme !!\n!! changes will be overwritten.\
+        \                   !!\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\
+        !! source digest: sha256:aa191b6c250e3021888d863374b3bb5a8e8b951b9cffe5a858d01a010784580d\n\
+        !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->\n<p><a class=\"reference\
+        \ external image-reference\" href=\"https://odoo-community.org/page/development-status\"\
+        ><img alt=\"Mature\" src=\"https://img.shields.io/badge/maturity-Mature-brightgreen.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"http://www.gnu.org/licenses/lgpl-3.0-standalone.html\"\
+        ><img alt=\"License: LGPL-3\" src=\"https://img.shields.io/badge/license-LGPL--3-blue.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://github.com/OCA/l10n-brazil/tree/20.0/l10n_br_nfe_spec\"\
+        ><img alt=\"OCA/l10n-brazil\" src=\"https://img.shields.io/badge/github-OCA%2Fl10n--brazil-lightgray.png?logo=github\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://translation.odoo-community.org/projects/l10n-brazil-20-0/l10n-brazil-20-0-l10n_br_nfe_spec\"\
+        ><img alt=\"Translate me on Weblate\" src=\"https://img.shields.io/badge/weblate-Translate%20me-F47D42.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://runboat.odoo-community.org/builds?repo=OCA/l10n-brazil&amp;target_branch=20.0\"\
+        ><img alt=\"Try me on Runboat\" src=\"https://img.shields.io/badge/runboat-Try%20me-875A7B.png\"\
+        \ /></a></p>\n<p>Este m\xF3dulo \xE9 a funda\xE7\xE3o para a emiss\xE3o da\
+        \ Nota Fiscal Eletr\xF4nica\n(<tt class=\"docutils literal\"><span class=\"\
+        pre\">NF-e</span></tt> modelo <tt class=\"docutils literal\">55</tt> e <tt\
+        \ class=\"docutils literal\"><span class=\"pre\">NFC-e</span></tt> modelo\
+        \ <tt class=\"docutils literal\">65</tt>) no Odoo, fornecendo\numa estrutura\
+        \ de dados completa e fiel ao leiaute oficial 4.0 da SEFAZ.</p>\n<p>\xC9 importante\
+        \ entender que este m\xF3dulo atua como uma biblioteca de\nmodelos abstratos\
+        \ (mixins) e n\xE3o realiza a emiss\xE3o da NF-e por si s\xF3.\nSua finalidade\
+        \ \xE9 ser a base para um m\xF3dulo de implementa\xE7\xE3o, como o\n<tt class=\"\
+        docutils literal\">l10n_br_nfe</tt>, que \xE9 respons\xE1vel por mapear esses\
+        \ modelos nos\ndocumentos fiscais do Odoo (<tt class=\"docutils literal\"\
+        >l10n_br_fiscal.document</tt>) e comunicar-se\ncom os web services da SEFAZ.\
+        \ Esta arquitetura, que separa a estrutura\nde dados da l\xF3gica de emiss\xE3\
+        o, \xE9 a mesma utilizada com sucesso nos\noutros documentos fiscais eletr\xF4\
+        nicos da localiza\xE7\xE3o brasileira.</p>\n<div class=\"section\" id=\"estrutura-e-principais-conceitos-da-nf-e\"\
+        >\n<h2>Estrutura e Principais Conceitos da NF-e</h2>\n<p>O m\xF3dulo <tt class=\"\
+        docutils literal\">l10n_br_nfe_spec</tt> mapeia com precis\xE3o a complexa\
+        \ estrutura\nhier\xE1rquica da NF-e. Os conceitos mais importantes implementados\
+        \ s\xE3o:</p>\n<ul class=\"simple\">\n<li>Identifica\xE7\xE3o (<tt class=\"\
+        docutils literal\">ide</tt>): O cabe\xE7alho da nota, contendo informa\xE7\
+        \xF5es\ncomo modelo, s\xE9rie, n\xFAmero, datas, finalidade e tipo de opera\xE7\
+        \xE3o.</li>\n<li>Emitente e Destinat\xE1rio (<tt class=\"docutils literal\"\
+        >emit</tt>, <tt class=\"docutils literal\">dest</tt>): Modelos detalhados\
+        \ para\nos dados cadastrais completos do emissor e do recebedor da mercadoria.</li>\n\
+        <li>Itens da Nota (<tt class=\"docutils literal\">det</tt>): O cora\xE7\xE3\
+        o da NF-e, um grupo repet\xEDvel para\ncada produto ou servi\xE7o, contendo\
+        \ descri\xE7\xE3o, NCM, CFOP, quantidades e\nvalores.</li>\n<li>Impostos (<tt\
+        \ class=\"docutils literal\">imposto</tt>): Dentro de cada item, h\xE1 uma\
+        \ estrutura complexa\npara o detalhamento de todos os tributos incidentes\
+        \ (ICMS, IPI, PIS,\nCOFINS, etc.).</li>\n<li>Totais (<tt class=\"docutils\
+        \ literal\">total</tt>): Cont\xE9m o grupo ICMSTot com a consolida\xE7\xE3\
+        o de todas\nas bases de c\xE1lculo e valores de impostos da nota.</li>\n<li>Transporte\
+        \ (<tt class=\"docutils literal\">transp</tt>): Modelos para informar a modalidade\
+        \ do frete,\nos dados da transportadora, do ve\xEDculo e dos volumes transportados.</li>\n\
+        <li>Pagamento (<tt class=\"docutils literal\">pag</tt>): Estrutura para detalhar\
+        \ as formas de pagamento\n(detPag), incluindo informa\xE7\xF5es de cart\xF5\
+        es, PIX e boletos.</li>\n</ul>\n</div>\n<div class=\"section\" id=\"geracao-de-codigo-automatizada\"\
+        >\n<h2>Gera\xE7\xE3o de C\xF3digo Automatizada</h2>\n<p>A principal caracter\xED\
+        stica deste m\xF3dulo \xE9 que 100% dos seus modelos de\ndados Odoo s\xE3\
+        o gerados automaticamente a partir dos esquemas XSD\noficiais, publicados\
+        \ pelo Portal da NF-e. Essa gera\xE7\xE3o pelo\n<tt class=\"docutils literal\"\
+        ><span class=\"pre\">xsdata-odoo</span></tt> garante m\xE1xima fidelidade\
+        \ aos leiautes fiscais e\nagilidade na atualiza\xE7\xE3o para novas vers\xF5\
+        es.</p>\n<p>Embora os esquemas XSD oficiais da NF-e sejam publicados e mantidos\
+        \ no\nPortal da SEFAZ, a arquitetura deste projeto se apoia na biblioteca\n\
+        <tt class=\"docutils literal\">nfelib</tt> para a tarefa de serializa\xE7\xE3\
+        o dos dados em XML. Para\nfacilitar o processo de desenvolvimento e garantir\
+        \ a consist\xEAncia, a\npr\xF3pria <tt class=\"docutils literal\">nfelib</tt>\
+        \ armazena em seu reposit\xF3rio uma c\xF3pia atualizada\ndesses esquemas\
+        \ oficiais.</p>\n<p>Portanto, a pr\xE1tica recomendada para (re)gerar os modelos\
+        \ deste m\xF3dulo \xE9\nutilizar um clone local do reposit\xF3rio da <tt class=\"\
+        docutils literal\">nfelib</tt> como fonte para os\narquivos de esquema (.xsd),\
+        \ direcionando o comando do <tt class=\"docutils literal\"><span class=\"\
+        pre\">xsdata-odoo</span></tt>\npara o diret\xF3rio correspondente.</p>\n<p>Links:</p>\n\
+        <ul class=\"simple\">\n<li><a class=\"reference external\" href=\"https://github.com/akretion/xsdata-odoo\"\
+        >GitHub - akretion/xsdata-odoo: Odoo abstract model generator from xsd\nschemas\
+        \ using xsdata</a></li>\n<li><a class=\"reference external\" href=\"https://github.com/akretion/nfelib\"\
+        >GitHub - akretion/nfelib</a></li>\n</ul>\n<p>O comando utilizado para gerar\
+        \ os modelos da vers\xE3o 4.0 da NF-e foi:</p>\n<pre class=\"code bash literal-block\"\
+        >\ngit<span class=\"w\"> </span>clone<span class=\"w\"> </span>https://github.com/akretion/nfelib<span\
+        \ class=\"w\">\n</span><span class=\"nb\">cd</span><span class=\"w\"> </span>nfelib<span\
+        \ class=\"w\">\n</span><span class=\"nb\">export</span><span class=\"w\">\
+        \ </span><span class=\"nv\">XSDATA_SCHEMA</span><span class=\"o\">=</span>nfe<span\
+        \ class=\"w\">\n</span><span class=\"nb\">export</span><span class=\"w\">\
+        \ </span><span class=\"nv\">XSDATA_VERSION</span><span class=\"o\">=</span><span\
+        \ class=\"m\">40</span><span class=\"w\">\n</span><span class=\"nb\">export</span><span\
+        \ class=\"w\"> </span><span class=\"nv\">XSDATA_SKIP</span><span class=\"\
+        o\">=</span><span class=\"s2\">&quot;^ICMS.ICMS\\d+|^ICMS.ICMSSN\\d+&quot;</span><span\
+        \ class=\"w\">\n</span><span class=\"nb\">export</span><span class=\"w\">\
+        \ </span><span class=\"nv\">XSDATA_LANG</span><span class=\"o\">=</span><span\
+        \ class=\"s2\">&quot;portuguese&quot;</span><span class=\"w\">\n\n</span>xsdata<span\
+        \ class=\"w\"> </span>generate<span class=\"w\"> </span>nfelib/nfe/schemas/v4_0<span\
+        \ class=\"w\"> </span><span class=\"se\">\\\n</span><span class=\"w\">  </span>--package<span\
+        \ class=\"w\"> </span>nfelib.nfe.odoo.v4_0<span class=\"w\"> </span><span\
+        \ class=\"se\">\\\n</span><span class=\"w\">  </span>--output<span class=\"\
+        o\">=</span>odoo<span class=\"w\">\n\n</span>mv<span class=\"w\"> </span>nfelib/odoo/nfe/v4_0<span\
+        \ class=\"w\"> </span>&lt;caminho_do_odoo&gt;/l10n_br_nfe_spec/models/v4_0\n\
+        </pre>\n</div>\n<div class=\"section\" id=\"prefixo-dos-campos-e-versao\"\
+        >\n<h2>Prefixo dos campos e vers\xE3o</h2>\n<p>Com mais de 800 campos fiscais\
+        \ apenas na NF-e, com uma meia d\xFAzia de\ndocumentos fiscais complexos,\
+        \ com 3000 m\xF3dulos OCA, existiria um risco\nreal de conflito com os nomes\
+        \ de campos vindo dos esquemas. Al\xE9m disso,\ntemos v\xE1rias vers\xF5es\
+        \ da NFe, a 3.1, a 4.0 etc\u2026</p>\n<p>Nisso foi decidido que cada campo\
+        \ tem um prefixo composto do nome do\nschema e de alguns d\xEDgitos da vers\xE3\
+        o do esquema. No caso nfe40_. A\nescolha de 2 d\xEDgitos permite que uma atualiza\xE7\
+        \xE3o menor do esquema use os\nmesmos campos (e dados no banco ent\xE3o) e\
+        \ que um simples update Odoo\n(\u2013update=\u2026) consiga resolver a migra\xE7\
+        \xE3o. Enquanto que para uma\nmudan\xE7a maior como de 3.1 para 4.0, seria\
+        \ assumido de usar novos campos\ne novas tabelas (para os objetos n\xE3o Odoo)\
+        \ e que a lib nfelib iria\ntrabalhar com os campos da vers\xE3o maior do documento\
+        \ fiscal considerado.</p>\n</div>\n<div class=\"section\" id=\"o-tratamento-especifico-dos-impostos-icms-e-icmssn\"\
+        >\n<h2>O Tratamento Espec\xEDfico dos Impostos ICMS e ICMSSN</h2>\n<p>Um desafio\
+        \ particular na gera\xE7\xE3o dos modelos da NF-e \xE9 a forma como o\nICMS\
+        \ \xE9 estruturado no XSD oficial. O esquema define um grupo de tags\npara\
+        \ cada CST de ICMS (ex: ICMS00, ICMS10, ICMS40, etc.), muitos dos\nquais cont\xEA\
+        m campos com nomes id\xEAnticos (como vBC, pICMS, vICMS).</p>\n<p>Se todos\
+        \ esses grupos fossem gerados e injetados no mesmo modelo Odoo,\nocorreriam\
+        \ colis\xF5es de nomes de campos. Para resolver isso, o comando de\ngera\xE7\
+        \xE3o utiliza o par\xE2metro <tt class=\"docutils literal\">XSDATA_SKIP</tt>\
+        \ para ignorar explicitamente\nessas classes de imposto individuais.</p>\n\
+        <p>Essa abordagem \xE9 a ideal, pois a localiza\xE7\xE3o brasileira do Odoo,\
+        \ atrav\xE9s\ndo m\xF3dulo <tt class=\"docutils literal\">l10n_br_fiscal</tt>,\
+        \ j\xE1 possui um sistema robusto e gen\xE9rico\npara c\xE1lculo e representa\xE7\
+        \xE3o de impostos. Portanto, o mapeamento dos\ncampos de impostos para o XML\
+        \ \xE9 uma tarefa que exige uma l\xF3gica mais\nelaborada, sendo delegada\
+        \ ao m\xF3dulo de implementa\xE7\xE3o (<tt class=\"docutils literal\">l10n_br_nfe</tt>),\n\
+        que \xE9 o local apropriado para tais regras de neg\xF3cio.</p>\n<p><strong>Table\
+        \ of contents</strong></p>\n<div class=\"contents local topic\" id=\"contents\"\
+        >\n<ul class=\"simple\">\n<li><a class=\"reference internal\" href=\"#installation\"\
+        \ id=\"toc-entry-1\">Installation</a></li>\n<li><a class=\"reference internal\"\
+        \ href=\"#configuration\" id=\"toc-entry-2\">Configuration</a></li>\n<li><a\
+        \ class=\"reference internal\" href=\"#usage\" id=\"toc-entry-3\">Usage</a></li>\n\
+        <li><a class=\"reference internal\" href=\"#known-issues-roadmap\" id=\"toc-entry-4\"\
+        >Known issues / Roadmap</a></li>\n<li><a class=\"reference internal\" href=\"\
+        #bug-tracker\" id=\"toc-entry-5\">Bug Tracker</a></li>\n<li><a class=\"reference\
+        \ internal\" href=\"#credits\" id=\"toc-entry-6\">Credits</a></li>\n</ul>\n\
+        </div>\n<div class=\"section\" id=\"installation\">\n<h3><a class=\"toc-backref\"\
+        \ href=\"#toc-entry-1\">Installation</a></h3>\n</div>\n<div class=\"section\"\
+        \ id=\"configuration\">\n<h3><a class=\"toc-backref\" href=\"#toc-entry-2\"\
+        >Configuration</a></h3>\n</div>\n<div class=\"section\" id=\"usage\">\n<h3><a\
+        \ class=\"toc-backref\" href=\"#toc-entry-3\">Usage</a></h3>\n</div>\n<div\
+        \ class=\"section\" id=\"known-issues-roadmap\">\n<h3><a class=\"toc-backref\"\
+        \ href=\"#toc-entry-4\">Known issues / Roadmap</a></h3>\n</div>\n<div class=\"\
+        section\" id=\"bug-tracker\">\n<h3><a class=\"toc-backref\" href=\"#toc-entry-5\"\
+        >Bug Tracker</a></h3>\n<p>Bugs are tracked on <a class=\"reference external\"\
+        \ href=\"https://github.com/OCA/l10n-brazil/issues\">GitHub Issues</a>.\n\
+        In case of trouble, please check there if your issue has already been reported.\n\
+        If you spotted it first, help us to smash it by providing a detailed and welcomed\n\
+        <a class=\"reference external\" href=\"https://github.com/OCA/l10n-brazil/issues/new?body=module:%20l10n_br_nfe_spec%0Aversion:%2020.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**\"\
+        >feedback</a>.</p>\n<p>Do not contact contributors directly about support\
+        \ or help with technical issues.</p>\n</div>\n<div class=\"section\" id=\"\
+        credits\">\n<h3><a class=\"toc-backref\" href=\"#toc-entry-6\">Credits</a></h3>\n\
+        </div>\n</div>\n<div class=\"section\" id=\"authors\">\n<h2>Authors</h2>\n\
+        <ul class=\"simple\">\n<li>Akretion</li>\n</ul>\n</div>\n<div class=\"section\"\
+        \ id=\"contributors\">\n<h2>Contributors</h2>\n<ul class=\"simple\">\n<li><a\
+        \ class=\"reference external\" href=\"https://akretion.com/pt-BR\">Akretion</a>:<ul>\n\
+        <li>Rapha\xEBl Valyi &lt;<a class=\"reference external\" href=\"mailto:raphael.valyi&#64;akretion.com.br\"\
+        >raphael.valyi&#64;akretion.com.br</a>&gt;</li>\n</ul>\n</li>\n</ul>\n</div>\n\
+        <div class=\"section\" id=\"maintainers\">\n<h2>Maintainers</h2>\n<p>This\
+        \ module is maintained by the OCA.</p>\n<a class=\"reference external image-reference\"\
+        \ href=\"https://odoo-community.org\">\n<img alt=\"Odoo Community Association\"\
+        \ src=\"https://odoo-community.org/logo.png\" />\n</a>\n<p>OCA, or the Odoo\
+        \ Community Association, is a nonprofit organization whose\nmission is to\
+        \ support the collaborative development of Odoo features and\npromote its\
+        \ widespread use.</p>\n<p>Current <a class=\"reference external\" href=\"\
+        https://odoo-community.org/page/maintainer-role\">maintainer</a>:</p>\n<p><a\
+        \ class=\"reference external image-reference\" href=\"https://github.com/rvalyi\"\
+        ><img alt=\"rvalyi\" src=\"https://github.com/rvalyi.png?size=40px\" /></a></p>\n\
+        <p>This module is part of the <a class=\"reference external\" href=\"https://github.com/OCA/l10n-brazil/tree/20.0/l10n_br_nfe_spec\"\
+        >OCA/l10n-brazil</a> project on GitHub.</p>\n<p>You are welcome to contribute.\
+        \ To learn how please visit <a class=\"reference external\" href=\"https://odoo-community.org/page/Contribute\"\
+        >https://odoo-community.org/page/Contribute</a>.</p>\n</div>\n</div>\n</div>\n\
+        </body>\n</html>\n"
+      development_status: Mature
+      maintainers:
+      - rvalyi
+      name: NF-e abstract models
+      summary: NF-e abstract models generated by xsdata-odoo from the official xsd
     l10n_br_zip:
       author: Akretion, Odoo Community Association (OCA)
       depends:
