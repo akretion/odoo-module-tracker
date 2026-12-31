@@ -51,7 +51,6 @@ account-invoicing:
     - account_invoice_subscription_per_contact
     - account_invoice_tax_required
     - account_invoice_tree_currency
-    - account_invoice_triple_discount
     - account_move_auto_post_ref
     - portal_account_personal_data_only
     - sale_credit_note_reversal
@@ -83,6 +82,13 @@ ak-odoo-incubator:
     akretion: https://github.com/akretion/ak-odoo-incubator
   merges:
     - akretion 20.0
+bank-payment:
+  modules:
+    - account_payment_mode
+  remotes:
+    oca: https://github.com/oca/bank-payment
+  merges:
+    - oca 20.0
 bank-payment-alternative:
   modules:
     - account_payment_base_oca
@@ -233,6 +239,7 @@ helpdesk:
   modules:
     - helpdesk_mgmt
     - helpdesk_mgmt_project
+    - helpdesk_mgmt_rating
   remotes:
     oca: https://github.com/oca/helpdesk
   merges:
@@ -284,7 +291,11 @@ l10n-brazil:
     - l10n_br_fiscal_certificate
     - l10n_br_fiscal_edi
     - l10n_br_nfe_spec
+    - l10n_br_purchase
+    - l10n_br_qr_code_emv
+    - l10n_br_sale
     - l10n_br_zip
+    - spec_driven_model
   remotes:
     oca: https://github.com/oca/l10n-brazil
   merges:
@@ -313,6 +324,7 @@ mail:
     - mail_gateway
     - mail_gateway_telegram
     - mail_message_search
+    - mail_no_user_assign_notification
     - mail_partner_opt_out
     - mail_post_defer
     - mail_show_follower
@@ -440,6 +452,7 @@ partner-contact:
     - partner_firstname
     - partner_industry_secondary
     - partner_title
+    - partner_title_contacts
   remotes:
     oca: https://github.com/oca/partner-contact
   merges:
@@ -518,7 +531,9 @@ queue:
     - oca 20.0
 report-print-send:
   modules:
+    - base_report_to_label_printer
     - base_report_to_printer
+    - base_report_to_printer_cups
   remotes:
     oca: https://github.com/oca/report-print-send
   merges:
@@ -554,6 +569,7 @@ sale-workflow:
     - sale_order_type
     - sale_partner_delay
     - sale_partner_incoterm
+    - sale_partner_selectable_option
     - sales_team_security
   remotes:
     oca: https://github.com/oca/sale-workflow
@@ -650,7 +666,9 @@ stock-logistics-reservation:
     - oca 20.0
 stock-logistics-warehouse:
   modules:
+    - account_move_line_product
     - stock_demand_estimate
+    - stock_demand_estimate_matrix
     - stock_location_position
     - stock_picking_show_linked
     - stock_warehouse_calendar
