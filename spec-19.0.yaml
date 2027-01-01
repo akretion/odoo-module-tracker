@@ -110,10 +110,12 @@ account-invoicing:
   modules:
     - account_billing
     - account_global_discount
+    - account_invoice_analytic_search
     - account_invoice_auto_send_by_email
     - account_invoice_check_total
     - account_invoice_clearing
     - account_invoice_crm_tag
+    - account_invoice_custom_rounding
     - account_invoice_discount_amount
     - account_invoice_discount_date
     - account_invoice_fixed_discount
@@ -222,6 +224,7 @@ bank-payment:
     - account_payment_order
     - account_payment_order_grouped_output
     - account_payment_order_notification
+    - account_payment_order_return
     - account_payment_purchase
     - account_payment_purchase_stock
     - account_payment_sale
@@ -539,6 +542,7 @@ e-commerce:
     - website_sale_order_type
     - website_sale_partner_sale_contact
     - website_sale_product_accessory
+    - website_sale_product_accessory_hide_price
     - website_sale_product_attribute_filter_category
     - website_sale_product_attribute_filter_order
     - website_sale_product_attribute_value_filter_existing
@@ -1213,6 +1217,7 @@ partner-contact:
     - partner_shipping_policy
     - partner_stage
     - partner_store
+    - partner_street_city_search
     - partner_supplier_ref
     - partner_title
     - partner_title_contacts
@@ -1258,6 +1263,7 @@ pos:
     - pos_partner_birthdate
     - pos_printing_qztray
     - pos_product_display_default_code
+    - pos_restricted_customer_list
     - pos_sale_picking_keep
     - pos_session_sequence
   remotes:
@@ -1436,6 +1442,7 @@ purchase-workflow:
     - purchase_last_price_info
     - purchase_line_reassign
     - purchase_no_rfq
+    - purchase_open_qty
     - purchase_order_approved
     - purchase_order_archive
     - purchase_order_etd_eta
@@ -1505,6 +1512,7 @@ report-print-send:
     - base_report_to_printer_qztray
     - base_report_to_printer_websocket
     - printer_zpl2
+    - printing_auto_base
   remotes:
     oca: https://github.com/oca/report-print-send
   merges:
@@ -2048,6 +2056,11 @@ stock-logistics-workflow:
 stock-rma:
   modules:
     - rma
+    - rma_account
+    - rma_purchase
+    - rma_readonly
+    - rma_repair
+    - rma_sale
   remotes:
     forgeflow: https://github.com/forgeflow/stock-rma
   merges:
@@ -2179,6 +2192,7 @@ web:
     - web_chatter_position
     - web_company_color
     - web_company_context_highlight
+    - web_copy_confirm
     - web_dark_mode
     - web_date_format_numeric
     - web_dialog_size
