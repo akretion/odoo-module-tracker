@@ -26042,6 +26042,218 @@ oca:
       - rvalyi
       name: Brazilian Localization Sale
       summary: null
+    l10n_br_stock:
+      author: KMEE, Odoo Community Association (OCA)
+      depends:
+      - stock
+      - l10n_br_base
+      description: "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\
+        \ \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"\
+        http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n<meta\
+        \ http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n<meta\
+        \ name=\"generator\" content=\"Docutils: https://docutils.sourceforge.io/\"\
+        \ />\n<title>Brazilian Localization Warehouse</title>\n<style type=\"text/css\"\
+        >\n\n/*\n:Author: David Goodger (goodger@python.org)\n:Id: $Id: html4css1.css\
+        \ 9511 2024-01-13 09:50:07Z milde $\n:Copyright: This stylesheet has been\
+        \ placed in the public domain.\n\nDefault cascading style sheet for the HTML\
+        \ output of Docutils.\nDespite the name, some widely supported CSS2 features\
+        \ are used.\n\nSee https://docutils.sourceforge.io/docs/howto/html-stylesheets.html\
+        \ for how to\ncustomize this style sheet.\n*/\n\n/* used to remove borders\
+        \ from tables and images */\n.borderless, table.borderless td, table.borderless\
+        \ th {\n  border: 0 }\n\ntable.borderless td, table.borderless th {\n  /*\
+        \ Override padding for \"table.docutils td\" with \"! important\".\n     The\
+        \ right padding separates the table cells. */\n  padding: 0 0.5em 0 0 ! important\
+        \ }\n\n.first {\n  /* Override more specific margin styles with \"! important\"\
+        . */\n  margin-top: 0 ! important }\n\n.last, .with-subtitle {\n  margin-bottom:\
+        \ 0 ! important }\n\n.hidden {\n  display: none }\n\n.subscript {\n  vertical-align:\
+        \ sub;\n  font-size: smaller }\n\n.superscript {\n  vertical-align: super;\n\
+        \  font-size: smaller }\n\na.toc-backref {\n  text-decoration: none ;\n  color:\
+        \ black }\n\nblockquote.epigraph {\n  margin: 2em 5em ; }\n\ndl.docutils dd\
+        \ {\n  margin-bottom: 0.5em }\n\nobject[type=\"image/svg+xml\"], object[type=\"\
+        application/x-shockwave-flash\"] {\n  overflow: hidden;\n}\n\n/* Uncomment\
+        \ (and remove this text!) to get bold-faced definition list terms\ndl.docutils\
+        \ dt {\n  font-weight: bold }\n*/\n\ndiv.abstract {\n  margin: 2em 5em }\n\
+        \ndiv.abstract p.topic-title {\n  font-weight: bold ;\n  text-align: center\
+        \ }\n\ndiv.admonition, div.attention, div.caution, div.danger, div.error,\n\
+        div.hint, div.important, div.note, div.tip, div.warning {\n  margin: 2em ;\n\
+        \  border: medium outset ;\n  padding: 1em }\n\ndiv.admonition p.admonition-title,\
+        \ div.hint p.admonition-title,\ndiv.important p.admonition-title, div.note\
+        \ p.admonition-title,\ndiv.tip p.admonition-title {\n  font-weight: bold ;\n\
+        \  font-family: sans-serif }\n\ndiv.attention p.admonition-title, div.caution\
+        \ p.admonition-title,\ndiv.danger p.admonition-title, div.error p.admonition-title,\n\
+        div.warning p.admonition-title, .code .error {\n  color: red ;\n  font-weight:\
+        \ bold ;\n  font-family: sans-serif }\n\n/* Uncomment (and remove this text!)\
+        \ to get reduced vertical space in\n   compound paragraphs.\ndiv.compound\
+        \ .compound-first, div.compound .compound-middle {\n  margin-bottom: 0.5em\
+        \ }\n\ndiv.compound .compound-last, div.compound .compound-middle {\n  margin-top:\
+        \ 0.5em }\n*/\n\ndiv.dedication {\n  margin: 2em 5em ;\n  text-align: center\
+        \ ;\n  font-style: italic }\n\ndiv.dedication p.topic-title {\n  font-weight:\
+        \ bold ;\n  font-style: normal }\n\ndiv.figure {\n  margin-left: 2em ;\n \
+        \ margin-right: 2em }\n\ndiv.footer, div.header {\n  clear: both;\n  font-size:\
+        \ smaller }\n\ndiv.line-block {\n  display: block ;\n  margin-top: 1em ;\n\
+        \  margin-bottom: 1em }\n\ndiv.line-block div.line-block {\n  margin-top:\
+        \ 0 ;\n  margin-bottom: 0 ;\n  margin-left: 1.5em }\n\ndiv.sidebar {\n  margin:\
+        \ 0 0 0.5em 1em ;\n  border: medium outset ;\n  padding: 1em ;\n  background-color:\
+        \ #ffffee ;\n  width: 40% ;\n  float: right ;\n  clear: right }\n\ndiv.sidebar\
+        \ p.rubric {\n  font-family: sans-serif ;\n  font-size: medium }\n\ndiv.system-messages\
+        \ {\n  margin: 5em }\n\ndiv.system-messages h1 {\n  color: red }\n\ndiv.system-message\
+        \ {\n  border: medium outset ;\n  padding: 1em }\n\ndiv.system-message p.system-message-title\
+        \ {\n  color: red ;\n  font-weight: bold }\n\ndiv.topic {\n  margin: 2em }\n\
+        \nh1.section-subtitle, h2.section-subtitle, h3.section-subtitle,\nh4.section-subtitle,\
+        \ h5.section-subtitle, h6.section-subtitle {\n  margin-top: 0.4em }\n\nh1.title\
+        \ {\n  text-align: center }\n\nh2.subtitle {\n  text-align: center }\n\nhr.docutils\
+        \ {\n  width: 75% }\n\nimg.align-left, .figure.align-left, object.align-left,\
+        \ table.align-left {\n  clear: left ;\n  float: left ;\n  margin-right: 1em\
+        \ }\n\nimg.align-right, .figure.align-right, object.align-right, table.align-right\
+        \ {\n  clear: right ;\n  float: right ;\n  margin-left: 1em }\n\nimg.align-center,\
+        \ .figure.align-center, object.align-center {\n  display: block;\n  margin-left:\
+        \ auto;\n  margin-right: auto;\n}\n\ntable.align-center {\n  margin-left:\
+        \ auto;\n  margin-right: auto;\n}\n\n.align-left {\n  text-align: left }\n\
+        \n.align-center {\n  clear: both ;\n  text-align: center }\n\n.align-right\
+        \ {\n  text-align: right }\n\n/* reset inner alignment in figures */\ndiv.align-right\
+        \ {\n  text-align: inherit }\n\n/* div.align-center * { */\n/*   text-align:\
+        \ left } */\n\n.align-top    {\n  vertical-align: top }\n\n.align-middle {\n\
+        \  vertical-align: middle }\n\n.align-bottom {\n  vertical-align: bottom }\n\
+        \nol.simple, ul.simple {\n  margin-bottom: 1em }\n\nol.arabic {\n  list-style:\
+        \ decimal }\n\nol.loweralpha {\n  list-style: lower-alpha }\n\nol.upperalpha\
+        \ {\n  list-style: upper-alpha }\n\nol.lowerroman {\n  list-style: lower-roman\
+        \ }\n\nol.upperroman {\n  list-style: upper-roman }\n\np.attribution {\n \
+        \ text-align: right ;\n  margin-left: 50% }\n\np.caption {\n  font-style:\
+        \ italic }\n\np.credits {\n  font-style: italic ;\n  font-size: smaller }\n\
+        \np.label {\n  white-space: nowrap }\n\np.rubric {\n  font-weight: bold ;\n\
+        \  font-size: larger ;\n  color: maroon ;\n  text-align: center }\n\np.sidebar-title\
+        \ {\n  font-family: sans-serif ;\n  font-weight: bold ;\n  font-size: larger\
+        \ }\n\np.sidebar-subtitle {\n  font-family: sans-serif ;\n  font-weight: bold\
+        \ }\n\np.topic-title {\n  font-weight: bold }\n\npre.address {\n  margin-bottom:\
+        \ 0 ;\n  margin-top: 0 ;\n  font: inherit }\n\npre.literal-block, pre.doctest-block,\
+        \ pre.math, pre.code {\n  margin-left: 2em ;\n  margin-right: 2em }\n\npre.code\
+        \ .ln { color: gray; } /* line numbers */\npre.code, code { background-color:\
+        \ #eeeeee }\npre.code .comment, code .comment { color: #5C6576 }\npre.code\
+        \ .keyword, code .keyword { color: #3B0D06; font-weight: bold }\npre.code\
+        \ .literal.string, code .literal.string { color: #0C5404 }\npre.code .name.builtin,\
+        \ code .name.builtin { color: #352B84 }\npre.code .deleted, code .deleted\
+        \ { background-color: #DEB0A1}\npre.code .inserted, code .inserted { background-color:\
+        \ #A3D289}\n\nspan.classifier {\n  font-family: sans-serif ;\n  font-style:\
+        \ oblique }\n\nspan.classifier-delimiter {\n  font-family: sans-serif ;\n\
+        \  font-weight: bold }\n\nspan.interpreted {\n  font-family: sans-serif }\n\
+        \nspan.option {\n  white-space: nowrap }\n\nspan.pre {\n  white-space: pre\
+        \ }\n\nspan.problematic, pre.problematic {\n  color: red }\n\nspan.section-subtitle\
+        \ {\n  /* font-size relative to parent (h1..h6 element) */\n  font-size: 80%\
+        \ }\n\ntable.citation {\n  border-left: solid 1px gray;\n  margin-left: 1px\
+        \ }\n\ntable.docinfo {\n  margin: 2em 4em }\n\ntable.docutils {\n  margin-top:\
+        \ 0.5em ;\n  margin-bottom: 0.5em }\n\ntable.footnote {\n  border-left: solid\
+        \ 1px black;\n  margin-left: 1px }\n\ntable.docutils td, table.docutils th,\n\
+        table.docinfo td, table.docinfo th {\n  padding-left: 0.5em ;\n  padding-right:\
+        \ 0.5em ;\n  vertical-align: top }\n\ntable.docutils th.field-name, table.docinfo\
+        \ th.docinfo-name {\n  font-weight: bold ;\n  text-align: left ;\n  white-space:\
+        \ nowrap ;\n  padding-left: 0 }\n\n/* \"booktabs\" style (no vertical lines)\
+        \ */\ntable.docutils.booktabs {\n  border: 0px;\n  border-top: 2px solid;\n\
+        \  border-bottom: 2px solid;\n  border-collapse: collapse;\n}\ntable.docutils.booktabs\
+        \ * {\n  border: 0px;\n}\ntable.docutils.booktabs th {\n  border-bottom: thin\
+        \ solid;\n  text-align: left;\n}\n\nh1 tt.docutils, h2 tt.docutils, h3 tt.docutils,\n\
+        h4 tt.docutils, h5 tt.docutils, h6 tt.docutils {\n  font-size: 100% }\n\n\
+        ul.auto-toc {\n  list-style-type: none }\n\n</style>\n</head>\n<body>\n<div\
+        \ class=\"document\">\n\n\n<a class=\"reference external image-reference\"\
+        \ href=\"https://odoo-community.org/get-involved?utm_source=readme\">\n<img\
+        \ alt=\"Odoo Community Association\" src=\"https://odoo-community.org/readme-banner-image\"\
+        \ />\n</a>\n<div class=\"section\" id=\"brazilian-localization-warehouse\"\
+        >\n<h1>Brazilian Localization Warehouse</h1>\n<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\
+        !! This file is generated by oca-gen-addon-readme !!\n!! changes will be overwritten.\
+        \                   !!\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\
+        !! source digest: sha256:a2c346daa6625a14a3ca834be9323fb120f98d895eff22ec2a85d8a81618e3f9\n\
+        !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->\n<p><a class=\"reference\
+        \ external image-reference\" href=\"https://odoo-community.org/page/development-status\"\
+        ><img alt=\"Beta\" src=\"https://img.shields.io/badge/maturity-Beta-yellow.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"http://www.gnu.org/licenses/agpl-3.0-standalone.html\"\
+        ><img alt=\"License: AGPL-3\" src=\"https://img.shields.io/badge/license-AGPL--3-blue.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://github.com/OCA/l10n-brazil/tree/20.0/l10n_br_stock\"\
+        ><img alt=\"OCA/l10n-brazil\" src=\"https://img.shields.io/badge/github-OCA%2Fl10n--brazil-lightgray.png?logo=github\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://translation.odoo-community.org/projects/l10n-brazil-20-0/l10n-brazil-20-0-l10n_br_stock\"\
+        ><img alt=\"Translate me on Weblate\" src=\"https://img.shields.io/badge/weblate-Translate%20me-F47D42.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://runboat.odoo-community.org/builds?repo=OCA/l10n-brazil&amp;target_branch=20.0\"\
+        ><img alt=\"Try me on Runboat\" src=\"https://img.shields.io/badge/runboat-Try%20me-875A7B.png\"\
+        \ /></a></p>\n<p><strong>Portugu\xEAs</strong> Esse m\xF3dulo inclu\xED a\
+        \ possibilidade de pesquisar uma Ordem\nde Separa\xE7\xE3o(Stock Picking)\
+        \ por&nbsp;CNPJ/CPF,&nbsp;Raz\xE3o Social ou&nbsp;Inscri\xE7\xE3o\nEstadual.</p>\n\
+        <p><strong>English</strong> This module included the possibilite to search\
+        \ Stock Picking\nby &nbsp;CNPJ/CPF,&nbsp;Raz\xE3o Social or&nbsp;Inscri\xE7\
+        \xE3o Estadual.</p>\n<p><strong>Table of contents</strong></p>\n<div class=\"\
+        contents local topic\" id=\"contents\">\n<ul class=\"simple\">\n<li><a class=\"\
+        reference internal\" href=\"#installation\" id=\"toc-entry-1\">Installation</a></li>\n\
+        <li><a class=\"reference internal\" href=\"#configuration\" id=\"toc-entry-2\"\
+        >Configuration</a></li>\n<li><a class=\"reference internal\" href=\"#usage\"\
+        \ id=\"toc-entry-3\">Usage</a></li>\n<li><a class=\"reference internal\" href=\"\
+        #changelog\" id=\"toc-entry-4\">Changelog</a><ul>\n<li><a class=\"reference\
+        \ internal\" href=\"#section-1\" id=\"toc-entry-5\">20.0.1.0.0 (2026-12-30)</a></li>\n\
+        <li><a class=\"reference internal\" href=\"#section-2\" id=\"toc-entry-6\"\
+        >14.0.2.0.0 (2022-06-07)</a></li>\n<li><a class=\"reference internal\" href=\"\
+        #section-3\" id=\"toc-entry-7\">14.0.1.0.0 (2021-12-31)</a></li>\n</ul>\n\
+        </li>\n<li><a class=\"reference internal\" href=\"#bug-tracker\" id=\"toc-entry-8\"\
+        >Bug Tracker</a></li>\n<li><a class=\"reference internal\" href=\"#credits\"\
+        \ id=\"toc-entry-9\">Credits</a><ul>\n<li><a class=\"reference internal\"\
+        \ href=\"#authors\" id=\"toc-entry-10\">Authors</a></li>\n<li><a class=\"\
+        reference internal\" href=\"#contributors\" id=\"toc-entry-11\">Contributors</a></li>\n\
+        <li><a class=\"reference internal\" href=\"#maintainers\" id=\"toc-entry-12\"\
+        >Maintainers</a></li>\n</ul>\n</li>\n</ul>\n</div>\n<div class=\"section\"\
+        \ id=\"installation\">\n<h2><a class=\"toc-backref\" href=\"#toc-entry-1\"\
+        >Installation</a></h2>\n<p>This module depends on:</p>\n<ul class=\"simple\"\
+        >\n<li>l10n_br_base</li>\n<li>stock</li>\n</ul>\n</div>\n<div class=\"section\"\
+        \ id=\"configuration\">\n<h2><a class=\"toc-backref\" href=\"#toc-entry-2\"\
+        >Configuration</a></h2>\n<p><strong>Portugu\xEAs</strong> Esse modulo n\xE3\
+        o precisa de nenhuma configura\xE7\xE3o</p>\n<p><strong>English</strong> This\
+        \ module does not need any configuration.</p>\n</div>\n<div class=\"section\"\
+        \ id=\"usage\">\n<h2><a class=\"toc-backref\" href=\"#toc-entry-3\">Usage</a></h2>\n\
+        <p><strong>Portugu\xEAs</strong> Nas Ordens de Separa\xE7\xE3o \xE9 poss\xED\
+        vel Pesquisar por\npor&nbsp;CNPJ/CPF,&nbsp;Raz\xE3o Social ou&nbsp;Inscri\xE7\
+        \xE3o Estadual.</p>\n<p><strong>English</strong> In Stock Picking it\u2019\
+        s possible to search by &nbsp;CNPJ/CPF,&nbsp;Raz\xE3o\nSocial or&nbsp;Inscri\xE7\
+        \xE3o Estadual.</p>\n</div>\n<div class=\"section\" id=\"changelog\">\n<h2><a\
+        \ class=\"toc-backref\" href=\"#toc-entry-4\">Changelog</a></h2>\n<div class=\"\
+        section\" id=\"section-1\">\n<h3><a class=\"toc-backref\" href=\"#toc-entry-5\"\
+        >20.0.1.0.0 (2026-12-30)</a></h3>\n<ul class=\"simple\">\n<li>[MIG] Migra\xE7\
+        \xE3o para a vers\xE3o 20.</li>\n</ul>\n</div>\n<div class=\"section\" id=\"\
+        section-2\">\n<h3><a class=\"toc-backref\" href=\"#toc-entry-6\">14.0.2.0.0\
+        \ (2022-06-07)</a></h3>\n<ul class=\"simple\">\n<li>[REF] Renomeado campo\
+        \ Inscri\xE7\xE3o Estadual de ie para inscr_est.</li>\n</ul>\n</div>\n<div\
+        \ class=\"section\" id=\"section-3\">\n<h3><a class=\"toc-backref\" href=\"\
+        #toc-entry-7\">14.0.1.0.0 (2021-12-31)</a></h3>\n<ul class=\"simple\">\n<li>[MIG]\
+        \ Migra\xE7\xE3o para a vers\xE3o 14.0.</li>\n</ul>\n</div>\n</div>\n<div\
+        \ class=\"section\" id=\"bug-tracker\">\n<h2><a class=\"toc-backref\" href=\"\
+        #toc-entry-8\">Bug Tracker</a></h2>\n<p>Bugs are tracked on <a class=\"reference\
+        \ external\" href=\"https://github.com/OCA/l10n-brazil/issues\">GitHub Issues</a>.\n\
+        In case of trouble, please check there if your issue has already been reported.\n\
+        If you spotted it first, help us to smash it by providing a detailed and welcomed\n\
+        <a class=\"reference external\" href=\"https://github.com/OCA/l10n-brazil/issues/new?body=module:%20l10n_br_stock%0Aversion:%2020.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**\"\
+        >feedback</a>.</p>\n<p>Do not contact contributors directly about support\
+        \ or help with technical issues.</p>\n</div>\n<div class=\"section\" id=\"\
+        credits\">\n<h2><a class=\"toc-backref\" href=\"#toc-entry-9\">Credits</a></h2>\n\
+        <div class=\"section\" id=\"authors\">\n<h3><a class=\"toc-backref\" href=\"\
+        #toc-entry-10\">Authors</a></h3>\n<ul class=\"simple\">\n<li>KMEE</li>\n</ul>\n\
+        </div>\n<div class=\"section\" id=\"contributors\">\n<h3><a class=\"toc-backref\"\
+        \ href=\"#toc-entry-11\">Contributors</a></h3>\n<ul class=\"simple\">\n<li><a\
+        \ class=\"reference external\" href=\"https://kmee.com.br\">KMEE</a>:<ul>\n\
+        <li>Hendrix Costa</li>\n<li>Luis Felipe Mileo &lt;<a class=\"reference external\"\
+        \ href=\"mailto:mileo&#64;kmee.com.br\">mileo&#64;kmee.com.br</a>&gt;</li>\n\
+        </ul>\n</li>\n<li><a class=\"reference external\" href=\"https://escodoo.com.br\"\
+        >ESCODOO</a>:<ul>\n<li>Marcel Savegnago &lt;<a class=\"reference external\"\
+        \ href=\"mailto:marcel.savegnago&#64;escodoo.com.br\">marcel.savegnago&#64;escodoo.com.br</a>&gt;</li>\n\
+        </ul>\n</li>\n</ul>\n</div>\n<div class=\"section\" id=\"maintainers\">\n\
+        <h3><a class=\"toc-backref\" href=\"#toc-entry-12\">Maintainers</a></h3>\n\
+        <p>This module is maintained by the OCA.</p>\n<a class=\"reference external\
+        \ image-reference\" href=\"https://odoo-community.org\">\n<img alt=\"Odoo\
+        \ Community Association\" src=\"https://odoo-community.org/logo.png\" />\n\
+        </a>\n<p>OCA, or the Odoo Community Association, is a nonprofit organization\
+        \ whose\nmission is to support the collaborative development of Odoo features\
+        \ and\npromote its widespread use.</p>\n<p>This module is part of the <a class=\"\
+        reference external\" href=\"https://github.com/OCA/l10n-brazil/tree/20.0/l10n_br_stock\"\
+        >OCA/l10n-brazil</a> project on GitHub.</p>\n<p>You are welcome to contribute.\
+        \ To learn how please visit <a class=\"reference external\" href=\"https://odoo-community.org/page/Contribute\"\
+        >https://odoo-community.org/page/Contribute</a>.</p>\n</div>\n</div>\n</div>\n\
+        </div>\n</body>\n</html>\n"
+      development_status: null
+      maintainers: []
+      name: Brazilian Localization Warehouse
+      summary: null
     l10n_br_zip:
       author: Akretion, Odoo Community Association (OCA)
       depends:
@@ -39794,6 +40006,337 @@ oca:
       maintainers: []
       name: Partner Industry Secondary
       summary: Add secondary partner industries
+    partner_multi_relation:
+      author: Therp BV,Camptocamp,Open Eye Development,Odoo Community Association
+        (OCA)
+      depends:
+      - contacts
+      - sales_team
+      description: "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\
+        \ \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"\
+        http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n<meta\
+        \ http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n<meta\
+        \ name=\"generator\" content=\"Docutils: https://docutils.sourceforge.io/\"\
+        \ />\n<title>Partner Relations</title>\n<style type=\"text/css\">\n\n/*\n\
+        :Author: David Goodger (goodger@python.org)\n:Id: $Id: html4css1.css 9511\
+        \ 2024-01-13 09:50:07Z milde $\n:Copyright: This stylesheet has been placed\
+        \ in the public domain.\n\nDefault cascading style sheet for the HTML output\
+        \ of Docutils.\nDespite the name, some widely supported CSS2 features are\
+        \ used.\n\nSee https://docutils.sourceforge.io/docs/howto/html-stylesheets.html\
+        \ for how to\ncustomize this style sheet.\n*/\n\n/* used to remove borders\
+        \ from tables and images */\n.borderless, table.borderless td, table.borderless\
+        \ th {\n  border: 0 }\n\ntable.borderless td, table.borderless th {\n  /*\
+        \ Override padding for \"table.docutils td\" with \"! important\".\n     The\
+        \ right padding separates the table cells. */\n  padding: 0 0.5em 0 0 ! important\
+        \ }\n\n.first {\n  /* Override more specific margin styles with \"! important\"\
+        . */\n  margin-top: 0 ! important }\n\n.last, .with-subtitle {\n  margin-bottom:\
+        \ 0 ! important }\n\n.hidden {\n  display: none }\n\n.subscript {\n  vertical-align:\
+        \ sub;\n  font-size: smaller }\n\n.superscript {\n  vertical-align: super;\n\
+        \  font-size: smaller }\n\na.toc-backref {\n  text-decoration: none ;\n  color:\
+        \ black }\n\nblockquote.epigraph {\n  margin: 2em 5em ; }\n\ndl.docutils dd\
+        \ {\n  margin-bottom: 0.5em }\n\nobject[type=\"image/svg+xml\"], object[type=\"\
+        application/x-shockwave-flash\"] {\n  overflow: hidden;\n}\n\n/* Uncomment\
+        \ (and remove this text!) to get bold-faced definition list terms\ndl.docutils\
+        \ dt {\n  font-weight: bold }\n*/\n\ndiv.abstract {\n  margin: 2em 5em }\n\
+        \ndiv.abstract p.topic-title {\n  font-weight: bold ;\n  text-align: center\
+        \ }\n\ndiv.admonition, div.attention, div.caution, div.danger, div.error,\n\
+        div.hint, div.important, div.note, div.tip, div.warning {\n  margin: 2em ;\n\
+        \  border: medium outset ;\n  padding: 1em }\n\ndiv.admonition p.admonition-title,\
+        \ div.hint p.admonition-title,\ndiv.important p.admonition-title, div.note\
+        \ p.admonition-title,\ndiv.tip p.admonition-title {\n  font-weight: bold ;\n\
+        \  font-family: sans-serif }\n\ndiv.attention p.admonition-title, div.caution\
+        \ p.admonition-title,\ndiv.danger p.admonition-title, div.error p.admonition-title,\n\
+        div.warning p.admonition-title, .code .error {\n  color: red ;\n  font-weight:\
+        \ bold ;\n  font-family: sans-serif }\n\n/* Uncomment (and remove this text!)\
+        \ to get reduced vertical space in\n   compound paragraphs.\ndiv.compound\
+        \ .compound-first, div.compound .compound-middle {\n  margin-bottom: 0.5em\
+        \ }\n\ndiv.compound .compound-last, div.compound .compound-middle {\n  margin-top:\
+        \ 0.5em }\n*/\n\ndiv.dedication {\n  margin: 2em 5em ;\n  text-align: center\
+        \ ;\n  font-style: italic }\n\ndiv.dedication p.topic-title {\n  font-weight:\
+        \ bold ;\n  font-style: normal }\n\ndiv.figure {\n  margin-left: 2em ;\n \
+        \ margin-right: 2em }\n\ndiv.footer, div.header {\n  clear: both;\n  font-size:\
+        \ smaller }\n\ndiv.line-block {\n  display: block ;\n  margin-top: 1em ;\n\
+        \  margin-bottom: 1em }\n\ndiv.line-block div.line-block {\n  margin-top:\
+        \ 0 ;\n  margin-bottom: 0 ;\n  margin-left: 1.5em }\n\ndiv.sidebar {\n  margin:\
+        \ 0 0 0.5em 1em ;\n  border: medium outset ;\n  padding: 1em ;\n  background-color:\
+        \ #ffffee ;\n  width: 40% ;\n  float: right ;\n  clear: right }\n\ndiv.sidebar\
+        \ p.rubric {\n  font-family: sans-serif ;\n  font-size: medium }\n\ndiv.system-messages\
+        \ {\n  margin: 5em }\n\ndiv.system-messages h1 {\n  color: red }\n\ndiv.system-message\
+        \ {\n  border: medium outset ;\n  padding: 1em }\n\ndiv.system-message p.system-message-title\
+        \ {\n  color: red ;\n  font-weight: bold }\n\ndiv.topic {\n  margin: 2em }\n\
+        \nh1.section-subtitle, h2.section-subtitle, h3.section-subtitle,\nh4.section-subtitle,\
+        \ h5.section-subtitle, h6.section-subtitle {\n  margin-top: 0.4em }\n\nh1.title\
+        \ {\n  text-align: center }\n\nh2.subtitle {\n  text-align: center }\n\nhr.docutils\
+        \ {\n  width: 75% }\n\nimg.align-left, .figure.align-left, object.align-left,\
+        \ table.align-left {\n  clear: left ;\n  float: left ;\n  margin-right: 1em\
+        \ }\n\nimg.align-right, .figure.align-right, object.align-right, table.align-right\
+        \ {\n  clear: right ;\n  float: right ;\n  margin-left: 1em }\n\nimg.align-center,\
+        \ .figure.align-center, object.align-center {\n  display: block;\n  margin-left:\
+        \ auto;\n  margin-right: auto;\n}\n\ntable.align-center {\n  margin-left:\
+        \ auto;\n  margin-right: auto;\n}\n\n.align-left {\n  text-align: left }\n\
+        \n.align-center {\n  clear: both ;\n  text-align: center }\n\n.align-right\
+        \ {\n  text-align: right }\n\n/* reset inner alignment in figures */\ndiv.align-right\
+        \ {\n  text-align: inherit }\n\n/* div.align-center * { */\n/*   text-align:\
+        \ left } */\n\n.align-top    {\n  vertical-align: top }\n\n.align-middle {\n\
+        \  vertical-align: middle }\n\n.align-bottom {\n  vertical-align: bottom }\n\
+        \nol.simple, ul.simple {\n  margin-bottom: 1em }\n\nol.arabic {\n  list-style:\
+        \ decimal }\n\nol.loweralpha {\n  list-style: lower-alpha }\n\nol.upperalpha\
+        \ {\n  list-style: upper-alpha }\n\nol.lowerroman {\n  list-style: lower-roman\
+        \ }\n\nol.upperroman {\n  list-style: upper-roman }\n\np.attribution {\n \
+        \ text-align: right ;\n  margin-left: 50% }\n\np.caption {\n  font-style:\
+        \ italic }\n\np.credits {\n  font-style: italic ;\n  font-size: smaller }\n\
+        \np.label {\n  white-space: nowrap }\n\np.rubric {\n  font-weight: bold ;\n\
+        \  font-size: larger ;\n  color: maroon ;\n  text-align: center }\n\np.sidebar-title\
+        \ {\n  font-family: sans-serif ;\n  font-weight: bold ;\n  font-size: larger\
+        \ }\n\np.sidebar-subtitle {\n  font-family: sans-serif ;\n  font-weight: bold\
+        \ }\n\np.topic-title {\n  font-weight: bold }\n\npre.address {\n  margin-bottom:\
+        \ 0 ;\n  margin-top: 0 ;\n  font: inherit }\n\npre.literal-block, pre.doctest-block,\
+        \ pre.math, pre.code {\n  margin-left: 2em ;\n  margin-right: 2em }\n\npre.code\
+        \ .ln { color: gray; } /* line numbers */\npre.code, code { background-color:\
+        \ #eeeeee }\npre.code .comment, code .comment { color: #5C6576 }\npre.code\
+        \ .keyword, code .keyword { color: #3B0D06; font-weight: bold }\npre.code\
+        \ .literal.string, code .literal.string { color: #0C5404 }\npre.code .name.builtin,\
+        \ code .name.builtin { color: #352B84 }\npre.code .deleted, code .deleted\
+        \ { background-color: #DEB0A1}\npre.code .inserted, code .inserted { background-color:\
+        \ #A3D289}\n\nspan.classifier {\n  font-family: sans-serif ;\n  font-style:\
+        \ oblique }\n\nspan.classifier-delimiter {\n  font-family: sans-serif ;\n\
+        \  font-weight: bold }\n\nspan.interpreted {\n  font-family: sans-serif }\n\
+        \nspan.option {\n  white-space: nowrap }\n\nspan.pre {\n  white-space: pre\
+        \ }\n\nspan.problematic, pre.problematic {\n  color: red }\n\nspan.section-subtitle\
+        \ {\n  /* font-size relative to parent (h1..h6 element) */\n  font-size: 80%\
+        \ }\n\ntable.citation {\n  border-left: solid 1px gray;\n  margin-left: 1px\
+        \ }\n\ntable.docinfo {\n  margin: 2em 4em }\n\ntable.docutils {\n  margin-top:\
+        \ 0.5em ;\n  margin-bottom: 0.5em }\n\ntable.footnote {\n  border-left: solid\
+        \ 1px black;\n  margin-left: 1px }\n\ntable.docutils td, table.docutils th,\n\
+        table.docinfo td, table.docinfo th {\n  padding-left: 0.5em ;\n  padding-right:\
+        \ 0.5em ;\n  vertical-align: top }\n\ntable.docutils th.field-name, table.docinfo\
+        \ th.docinfo-name {\n  font-weight: bold ;\n  text-align: left ;\n  white-space:\
+        \ nowrap ;\n  padding-left: 0 }\n\n/* \"booktabs\" style (no vertical lines)\
+        \ */\ntable.docutils.booktabs {\n  border: 0px;\n  border-top: 2px solid;\n\
+        \  border-bottom: 2px solid;\n  border-collapse: collapse;\n}\ntable.docutils.booktabs\
+        \ * {\n  border: 0px;\n}\ntable.docutils.booktabs th {\n  border-bottom: thin\
+        \ solid;\n  text-align: left;\n}\n\nh1 tt.docutils, h2 tt.docutils, h3 tt.docutils,\n\
+        h4 tt.docutils, h5 tt.docutils, h6 tt.docutils {\n  font-size: 100% }\n\n\
+        ul.auto-toc {\n  list-style-type: none }\n\n</style>\n</head>\n<body>\n<div\
+        \ class=\"document\">\n\n\n<a class=\"reference external image-reference\"\
+        \ href=\"https://odoo-community.org/get-involved?utm_source=readme\">\n<img\
+        \ alt=\"Odoo Community Association\" src=\"https://odoo-community.org/readme-banner-image\"\
+        \ />\n</a>\n<div class=\"section\" id=\"partner-relations\">\n<h1>Partner\
+        \ Relations</h1>\n<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\
+        !! This file is generated by oca-gen-addon-readme !!\n!! changes will be overwritten.\
+        \                   !!\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\
+        !! source digest: sha256:2d3a38bba37464e39aa4de2066fe4abe931549be694be39d08c211ce491b9f7f\n\
+        !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->\n<p><a class=\"reference\
+        \ external image-reference\" href=\"https://odoo-community.org/page/development-status\"\
+        ><img alt=\"Beta\" src=\"https://img.shields.io/badge/maturity-Beta-yellow.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"http://www.gnu.org/licenses/agpl-3.0-standalone.html\"\
+        ><img alt=\"License: AGPL-3\" src=\"https://img.shields.io/badge/license-AGPL--3-blue.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://github.com/OCA/partner-contact/tree/20.0/partner_multi_relation\"\
+        ><img alt=\"OCA/partner-contact\" src=\"https://img.shields.io/badge/github-OCA%2Fpartner--contact-lightgray.png?logo=github\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://translation.odoo-community.org/projects/partner-contact-20-0/partner-contact-20-0-partner_multi_relation\"\
+        ><img alt=\"Translate me on Weblate\" src=\"https://img.shields.io/badge/weblate-Translate%20me-F47D42.png\"\
+        \ /></a> <a class=\"reference external image-reference\" href=\"https://runboat.odoo-community.org/builds?repo=OCA/partner-contact&amp;target_branch=20.0\"\
+        ><img alt=\"Try me on Runboat\" src=\"https://img.shields.io/badge/runboat-Try%20me-875A7B.png\"\
+        \ /></a></p>\n<p>This module aims to provide generic means to model relations\
+        \ between\npartners.</p>\n<p>Examples would be \u2018is sibling of\u2019 or\
+        \ \u2018is friend of\u2019, but also \u2018has\ncontract X with\u2019 or \u2018\
+        is assistant of\u2019. This way, you can encode your\nknowledge about your\
+        \ partners directly in your partner list.</p>\n<p><strong>Table of contents</strong></p>\n\
+        <div class=\"contents local topic\" id=\"contents\">\n<ul class=\"simple\"\
+        >\n<li><a class=\"reference internal\" href=\"#usage\" id=\"toc-entry-1\"\
+        >Usage</a><ul>\n<li><a class=\"reference internal\" href=\"#relation-types\"\
+        \ id=\"toc-entry-2\">Relation Types</a></li>\n<li><a class=\"reference internal\"\
+        \ href=\"#partner-types\" id=\"toc-entry-3\">Partner Types</a></li>\n<li><a\
+        \ class=\"reference internal\" href=\"#partner-categories\" id=\"toc-entry-4\"\
+        >Partner Categories</a></li>\n<li><a class=\"reference internal\" href=\"\
+        #reflexive\" id=\"toc-entry-5\">Reflexive</a></li>\n<li><a class=\"reference\
+        \ internal\" href=\"#symmetric\" id=\"toc-entry-6\">Symmetric</a></li>\n<li><a\
+        \ class=\"reference internal\" href=\"#invalid-relation-handling\" id=\"toc-entry-7\"\
+        >Invalid Relation Handling</a></li>\n<li><a class=\"reference internal\" href=\"\
+        #searching-partners-with-relations\" id=\"toc-entry-8\">Searching Partners\
+        \ With Relations</a></li>\n<li><a class=\"reference internal\" href=\"#searching-relations-from-partner-view\"\
+        \ id=\"toc-entry-9\">Searching Relations From Partner View</a></li>\n</ul>\n\
+        </li>\n<li><a class=\"reference internal\" href=\"#changelog\" id=\"toc-entry-10\"\
+        >Changelog</a><ul>\n<li><a class=\"reference internal\" href=\"#unreleased\"\
+        \ id=\"toc-entry-11\">20.0.1.0.0 (unreleased)</a><ul>\n<li><a class=\"reference\
+        \ internal\" href=\"#dynamic-selection-domains\" id=\"toc-entry-12\">Dynamic\
+        \ selection domains</a></li>\n<li><a class=\"reference internal\" href=\"\
+        #validation-and-test-compatibility\" id=\"toc-entry-13\">Validation and test\
+        \ compatibility</a></li>\n</ul>\n</li>\n</ul>\n</li>\n<li><a class=\"reference\
+        \ internal\" href=\"#bug-tracker\" id=\"toc-entry-14\">Bug Tracker</a></li>\n\
+        <li><a class=\"reference internal\" href=\"#credits\" id=\"toc-entry-15\"\
+        >Credits</a><ul>\n<li><a class=\"reference internal\" href=\"#authors\" id=\"\
+        toc-entry-16\">Authors</a></li>\n<li><a class=\"reference internal\" href=\"\
+        #contributors\" id=\"toc-entry-17\">Contributors</a></li>\n<li><a class=\"\
+        reference internal\" href=\"#maintainers\" id=\"toc-entry-18\">Maintainers</a></li>\n\
+        </ul>\n</li>\n</ul>\n</div>\n<div class=\"section\" id=\"usage\">\n<h2><a\
+        \ class=\"toc-backref\" href=\"#toc-entry-1\">Usage</a></h2>\n<div class=\"\
+        section\" id=\"relation-types\">\n<h3><a class=\"toc-backref\" href=\"#toc-entry-2\"\
+        >Relation Types</a></h3>\n<p>Before being able to use relations, you\u2019\
+        ll have define some first. Do\nthat in Contacts / Relations / Partner relations.</p>\n\
+        <p><img alt=\"image\" src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/relation_type_list.png\"\
+        \ /></p>\n<p>A relation type has a name for both sides.</p>\n<p><img alt=\"\
+        image1\" src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/relation_type_form_empty.png\"\
+        \ /></p>\n<p>To have an assistant-relation, you would name one side \u2018\
+        is assistant of\u2019\nand the other side \u2018has assistant\u2019.</p>\n\
+        <p><img alt=\"image2\" src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/relation_type_form_name_filled.png\"\
+        \ /></p>\n</div>\n<div class=\"section\" id=\"partner-types\">\n<h3><a class=\"\
+        toc-backref\" href=\"#toc-entry-3\">Partner Types</a></h3>\n<p>The Partner\
+        \ Type fields allow to constrain what type of partners can be\nused on the\
+        \ left and right sides of the relation.</p>\n<ul class=\"simple\">\n<li>In\
+        \ the example above, the assistant-relation only makes sense between\npeople,\
+        \ so you would choose \u2018Person\u2019 for both partner types.</li>\n</ul>\n\
+        <p><img alt=\"image3\" src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/relation_type_form_partner_type_filled.png\"\
+        \ /></p>\n<ul class=\"simple\">\n<li>For a relation \u2018is a competitor\
+        \ of\u2019, both sides would be companies.</li>\n<li>A relation \u2018has\
+        \ worked for\u2019 should have persons on the left side and\ncompanies on\
+        \ the right side.</li>\n</ul>\n<p>If you leave these fields empty, the relation\
+        \ is applicable to all types\nof partners.</p>\n</div>\n<div class=\"section\"\
+        \ id=\"partner-categories\">\n<h3><a class=\"toc-backref\" href=\"#toc-entry-4\"\
+        >Partner Categories</a></h3>\n<p>You may use categories (tags) to further\
+        \ specify the type of partners.</p>\n<p>You could for example enforce the\
+        \ \u2018is member of\u2019 relation to accept only\ncompanies with the label\
+        \ \u2018Organization\u2019 on the right side.</p>\n<p><img alt=\"image4\"\
+        \ src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/relation_type_form_category_filled.png\"\
+        \ /></p>\n</div>\n<div class=\"section\" id=\"reflexive\">\n<h3><a class=\"\
+        toc-backref\" href=\"#toc-entry-5\">Reflexive</a></h3>\n<p>A reflexive relation\
+        \ type allows a partner to be in relation with\nhimself.</p>\n<p>For example,\
+        \ the CEO of a company could be his own manager.</p>\n<p><img alt=\"image5\"\
+        \ src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/relation_type_reflexive.png\"\
+        \ /></p>\n</div>\n<div class=\"section\" id=\"symmetric\">\n<h3><a class=\"\
+        toc-backref\" href=\"#toc-entry-6\">Symmetric</a></h3>\n<p>A symetric relation\
+        \ has the same value for the left and right sides.</p>\n<p>For example, in\
+        \ a competitor relation, both companies are competitors of\neach other.</p>\n\
+        <p><img alt=\"image6\" src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/relation_type_symmetric.png\"\
+        \ /></p>\n</div>\n<div class=\"section\" id=\"invalid-relation-handling\"\
+        >\n<h3><a class=\"toc-backref\" href=\"#toc-entry-7\">Invalid Relation Handling</a></h3>\n\
+        <p>When the configuration of a relation type changes, some relations\nbetween\
+        \ 2 partners may become invalid.</p>\n<p>For example, if the left partner\
+        \ type is set to Person and a relation\nalready exists with a company on the\
+        \ right side, that relation becomes\ninvalid.</p>\n<p><img alt=\"image7\"\
+        \ src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/relation_type_invalid_handling.png\"\
+        \ /></p>\n<p>What happens with invalid relations is customizable on the relation\n\
+        type.</p>\n<p>4 possible behaviors are available:</p>\n<ul class=\"simple\"\
+        >\n<li>Do not allow change that will result in invalid relations</li>\n<li>Allow\
+        \ existing relations that do not fit changed conditions</li>\n<li>End relations\
+        \ per today, if they do not fit changed conditions</li>\n<li>Delete relations\
+        \ that do not fit changed conditions</li>\n</ul>\n</div>\n<div class=\"section\"\
+        \ id=\"searching-partners-with-relations\">\n<h3><a class=\"toc-backref\"\
+        \ href=\"#toc-entry-8\">Searching Partners With Relations</a></h3>\n<p>To\
+        \ search for existing relations, go to Contacts / Relations /\nRelations.</p>\n\
+        <p><img alt=\"image8\" src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/search_relation.png\"\
+        \ /></p>\n<p>To find all assistants in your database, fill in \u2018assistant\u2019\
+        \ and\nautocomplete will propose to search for this type of relation.</p>\n\
+        <p><img alt=\"image9\" src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/search_relation_2.png\"\
+        \ /></p>\n<p>Now if you want to find Colleen\u2019s assistant, you fill in\
+        \ \u2018Colleen\u2019 and\none of the proposals is to search for partners\
+        \ having a relation with\nColleen.</p>\n<p><img alt=\"image10\" src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/search_relation_3.png\"\
+        \ /></p>\n</div>\n<div class=\"section\" id=\"searching-relations-from-partner-view\"\
+        >\n<h3><a class=\"toc-backref\" href=\"#toc-entry-9\">Searching Relations\
+        \ From Partner View</a></h3>\n<p>A smart button is available on the partner\
+        \ form view to display the list\nof relations.</p>\n<p><img alt=\"image11\"\
+        \ src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/partner_form_view_smart_button.png\"\
+        \ /></p>\n<p><img alt=\"image12\" src=\"https://raw.githubusercontent.com/OCA/partner-contact/12.0/partner_multi_relation/static/description/partner_form_view_smart_button_2.png\"\
+        \ /></p>\n</div>\n</div>\n<div class=\"section\" id=\"changelog\">\n<h2><a\
+        \ class=\"toc-backref\" href=\"#toc-entry-10\">Changelog</a></h2>\n<div class=\"\
+        section\" id=\"unreleased\">\n<h3><a class=\"toc-backref\" href=\"#toc-entry-11\"\
+        >20.0.1.0.0 (unreleased)</a></h3>\n<div class=\"section\" id=\"dynamic-selection-domains\"\
+        >\n<h4><a class=\"toc-backref\" href=\"#toc-entry-12\">Dynamic selection domains</a></h4>\n\
+        <ul class=\"simple\">\n<li>Use computed <tt class=\"docutils literal\">fields.Json</tt>\
+        \ values for the left partner, right\npartner, and relation type domains.\
+        \ Assign a domain list directly,\nwithout <tt class=\"docutils literal\">json.dumps()</tt>.\
+        \ The form loads these fields invisibly and\nreferences them in its <tt class=\"\
+        docutils literal\">domain</tt> attributes.</li>\n<li>This replaces the earlier\
+        \ use of <tt class=\"docutils literal\">fields.Binary</tt> for domain lists.\n\
+        Odoo\u2019s <a class=\"reference external\" href=\"https://github.com/odoo/odoo/commit/3078021ca336f1e090891285f49e6ecf4d38a31a\"\
+        >commit\n3078021ca336f1e090891285f49e6ecf4d38a31a</a>\n(<tt class=\"docutils\
+        \ literal\">[IMP] orm, *: fields.Binary value is bytes</tt>, committed 23\
+        \ January\n2026) stopped accepting arbitrary Python values in Binary fields\
+        \ and\nmigrated core domain fields to JSON. The change is documented under\n\
+        <a class=\"reference external\" href=\"https://www.odoo.com/documentation/20.0/developer/reference/backend/orm/changelog.html#odoo-online-version-19-2\"\
+        >Odoo Online 19.2 in the ORM\nchangelog</a>\nand applies to Odoo 20.0, not\
+        \ to the earlier 19.0 stable branch.</li>\n<li>Declare dependencies on the\
+        \ relation type\u2019s partner-type and category\nrestrictions, and on each\
+        \ selected partner\u2019s company status and\ncategories. Cached domains now\
+        \ update when these properties change,\nnot only when a different type or\
+        \ partner is selected.</li>\n<li>Rely on computed domain fields for unsaved\
+        \ records as well as saved\nrecords. Remove their explicit defaults so the\
+        \ initial web onchange\ncomputes their values instead of protecting default\
+        \ values from\nrecomputation. Onchange methods retain compatibility warnings,\
+        \ but no\nlonger explicitly recompute domains or return the obsolete\n<tt\
+        \ class=\"docutils literal\">{&quot;domain&quot;: <span class=\"pre\">...}</span></tt>\
+        \ response. The web client obtains the domains from\nthe computed field values\
+        \ and XML attributes. See the <a class=\"reference external\" href=\"https://www.odoo.com/documentation/20.0/developer/reference/user_interface/view_architectures.html\"\
+        >view\narchitecture\ndocumentation</a>.</li>\n<li>Add regression tests for\
+        \ changing and clearing selections, changing\ntype restrictions or partner\
+        \ properties, and JSON domain values in the\nweb onchange response.</li>\n\
+        <li>Build and combine domains with <tt class=\"docutils literal\">Domain</tt>,\
+        \ <tt class=\"docutils literal\">&amp;</tt>, and <tt class=\"docutils literal\"\
+        >|</tt> throughout\nthe models, including search helpers, date-overlap validation,\
+        \ and\ninvalid-relation handling. Do not rely on list concatenation or\nimplicit\
+        \ domain truthiness. Convert domains to lists only for JSON\ndomain fields\
+        \ and action responses. Handle normalized date-search\nvalues by their operator\
+        \ rather than depending on the ORM\u2019s particular\ncollection implementation.</li>\n\
+        </ul>\n</div>\n<div class=\"section\" id=\"validation-and-test-compatibility\"\
+        >\n<h4><a class=\"toc-backref\" href=\"#toc-entry-13\">Validation and test\
+        \ compatibility</a></h4>\n<ul class=\"simple\">\n<li>Give company test and\
+        \ demo partners VAT values so stock Odoo 20\ncomputes their company status\
+        \ correctly, and align domain assertions\nwith JSON lists.</li>\n<li>Continue\
+        \ to use <tt class=\"docutils literal\">res.partner.is_company</tt> for all\
+        \ company/person\ndecisions, without assuming that a partner without VAT is\
+        \ a person.\nAdd regression coverage for another module classifying a VAT-exempt\n\
+        organisation as a company, on either side of a relation. This allows\nmodules\
+        \ such as <tt class=\"docutils literal\">partner_noncommercial</tt> to provide\
+        \ that\nclassification without becoming a dependency of\n<tt class=\"docutils\
+        \ literal\">partner_multi_relation</tt>.</li>\n</ul>\n</div>\n</div>\n</div>\n\
+        <div class=\"section\" id=\"bug-tracker\">\n<h2><a class=\"toc-backref\" href=\"\
+        #toc-entry-14\">Bug Tracker</a></h2>\n<p>Bugs are tracked on <a class=\"reference\
+        \ external\" href=\"https://github.com/OCA/partner-contact/issues\">GitHub\
+        \ Issues</a>.\nIn case of trouble, please check there if your issue has already\
+        \ been reported.\nIf you spotted it first, help us to smash it by providing\
+        \ a detailed and welcomed\n<a class=\"reference external\" href=\"https://github.com/OCA/partner-contact/issues/new?body=module:%20partner_multi_relation%0Aversion:%2020.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**\"\
+        >feedback</a>.</p>\n<p>Do not contact contributors directly about support\
+        \ or help with technical issues.</p>\n</div>\n<div class=\"section\" id=\"\
+        credits\">\n<h2><a class=\"toc-backref\" href=\"#toc-entry-15\">Credits</a></h2>\n\
+        <div class=\"section\" id=\"authors\">\n<h3><a class=\"toc-backref\" href=\"\
+        #toc-entry-16\">Authors</a></h3>\n<ul class=\"simple\">\n<li>Therp BV</li>\n\
+        <li>Camptocamp</li>\n<li>Open Eye Development</li>\n</ul>\n</div>\n<div class=\"\
+        section\" id=\"contributors\">\n<h3><a class=\"toc-backref\" href=\"#toc-entry-17\"\
+        >Contributors</a></h3>\n<ul class=\"simple\">\n<li>Holger Brunn &lt;<a class=\"\
+        reference external\" href=\"mailto:hbrunn&#64;therp.nl\">hbrunn&#64;therp.nl</a>&gt;</li>\n\
+        <li>Stefan Rijnhart &lt;<a class=\"reference external\" href=\"mailto:stefan&#64;therp.nl\"\
+        >stefan&#64;therp.nl</a>&gt;</li>\n<li>Ronald Portier &lt;<a class=\"reference\
+        \ external\" href=\"mailto:ronald&#64;therp.nl\">ronald&#64;therp.nl</a>&gt;</li>\n\
+        <li>Sandy Carter &lt;<a class=\"reference external\" href=\"mailto:sandy.carter&#64;savoirfairelinux.com\"\
+        >sandy.carter&#64;savoirfairelinux.com</a>&gt;</li>\n<li>Bruno Joliveau &lt;<a\
+        \ class=\"reference external\" href=\"mailto:bruno.joliveau&#64;savoirfairelinux.com\"\
+        >bruno.joliveau&#64;savoirfairelinux.com</a>&gt;</li>\n<li>Adriana Ierfino\
+        \ &lt;<a class=\"reference external\" href=\"mailto:adriana.ierfino&#64;savoirfairelinux.com\"\
+        >adriana.ierfino&#64;savoirfairelinux.com</a>&gt;</li>\n<li>Numigi (tm) and\
+        \ all its contributors (<a class=\"reference external\" href=\"https://bit.ly/numigiens\"\
+        >https://bit.ly/numigiens</a>)</li>\n<li>Radovan Skolnik &lt;<a class=\"reference\
+        \ external\" href=\"mailto:radovan&#64;skolnik.info\">radovan&#64;skolnik.info</a>&gt;,\
+        \ KEMA SK s.r.o.\n(<a class=\"reference external\" href=\"https://www.kema.sk\"\
+        >https://www.kema.sk</a>)</li>\n<li><a class=\"reference external\" href=\"\
+        https://www.dynapps.be\">DynApps NV</a>:<ul>\n<li>Raf Ven</li>\n</ul>\n</li>\n\
+        <li>Marcin Chech\u0142acz &lt;<a class=\"reference external\" href=\"mailto:marcin.chechlacz&#64;braintec.com\"\
+        >marcin.chechlacz&#64;braintec.com</a>&gt;</li>\n</ul>\n</div>\n<div class=\"\
+        section\" id=\"maintainers\">\n<h3><a class=\"toc-backref\" href=\"#toc-entry-18\"\
+        >Maintainers</a></h3>\n<p>This module is maintained by the OCA.</p>\n<a class=\"\
+        reference external image-reference\" href=\"https://odoo-community.org\">\n\
+        <img alt=\"Odoo Community Association\" src=\"https://odoo-community.org/logo.png\"\
+        \ />\n</a>\n<p>OCA, or the Odoo Community Association, is a nonprofit organization\
+        \ whose\nmission is to support the collaborative development of Odoo features\
+        \ and\npromote its widespread use.</p>\n<p>This module is part of the <a class=\"\
+        reference external\" href=\"https://github.com/OCA/partner-contact/tree/20.0/partner_multi_relation\"\
+        >OCA/partner-contact</a> project on GitHub.</p>\n<p>You are welcome to contribute.\
+        \ To learn how please visit <a class=\"reference external\" href=\"https://odoo-community.org/page/Contribute\"\
+        >https://odoo-community.org/page/Contribute</a>.</p>\n</div>\n</div>\n</div>\n\
+        </div>\n</body>\n</html>\n"
+      development_status: null
+      maintainers: []
+      name: Partner Relations
+      summary: null
     partner_title:
       author: Akretion,Odoo Community Association (OCA)
       depends:
